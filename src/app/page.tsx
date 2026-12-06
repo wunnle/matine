@@ -23,8 +23,8 @@ import {
   fmt,
   groupByDay,
   Icon,
-  longDay,
   rangeLabel,
+  relativeDay,
   useToday,
   Tile,
   type Group,
@@ -34,6 +34,7 @@ import { SearchButton } from "./search";
 /** One day: a heading, arrow controls, and a horizontally scrolled strip of tiles. */
 function DayRow({ iso, list }: { iso: string; list: Group[] }) {
   const strip = useRef<HTMLDivElement>(null);
+  const label = relativeDay(iso, useToday());
 
   // Scroll by most of a viewport so a nudge advances several tiles, not one.
   const scrollBy = (dir: -1 | 1) =>
@@ -43,7 +44,7 @@ function DayRow({ iso, list }: { iso: string; list: Group[] }) {
     <section>
       <div className="flex items-center justify-between gap-4">
         <h2 className="text-base font-semibold tracking-tight text-white sm:text-lg">
-          {longDay(iso)}
+          {label}
         </h2>
         {/* Pointer affordance only — the strip is scrollable and keyboard reachable without it */}
         <div className="hidden shrink-0 gap-2 sm:flex">
@@ -51,7 +52,7 @@ function DayRow({ iso, list }: { iso: string; list: Group[] }) {
             <button
               key={dir}
               onClick={() => scrollBy(dir)}
-              aria-label={dir === 1 ? `Later on ${longDay(iso)}` : `Earlier on ${longDay(iso)}`}
+              aria-label={dir === 1 ? `Later: ${label}` : `Earlier: ${label}`}
               className="flex h-9 w-9 items-center justify-center rounded-full text-neutral-300 ring-1 ring-white/15 transition hover:bg-white/5 hover:text-white"
             >
               <ChevronIcon dir={dir} />
@@ -78,8 +79,6 @@ function DayRow({ iso, list }: { iso: string; list: Group[] }) {
 
 export default function HomePage() {
   const [active, setActive] = useState<Category[]>(DEFAULT_CATEGORIES);
-  const isDefault =
-    active.length === DEFAULT_CATEGORIES.length && DEFAULT_CATEGORIES.every((c) => active.includes(c));
   const [mineOnly, setMineOnly] = useState(false);
   const today = useToday();
   const isBooked = useBooked();
@@ -228,17 +227,6 @@ export default function HomePage() {
             );
           })}
 
-          {(!isDefault || mineOnly) && (
-            <button
-              onClick={() => {
-                setActive(DEFAULT_CATEGORIES);
-                setMineOnly(false);
-              }}
-              className="text-sm text-neutral-500 underline underline-offset-4 hover:text-neutral-300"
-            >
-              reset
-            </button>
-          )}
         </div>
 
         <div className="mt-6 space-y-9">

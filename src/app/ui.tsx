@@ -36,6 +36,17 @@ export const longDay = (iso: string) => {
 };
 
 
+/** "Today" and "Tomorrow" for the next two days, the date after that. */
+export const relativeDay = (iso: string, today: string | null | undefined) => {
+  if (today) {
+    if (iso === today) return "Today";
+    const next = new Date(`${today}T12:00:00Z`);
+    next.setUTCDate(next.getUTCDate() + 1);
+    if (iso === next.toISOString().slice(0, 10)) return "Tomorrow";
+  }
+  return longDay(iso);
+};
+
 /** "8 – 14 September 2026", collapsing the month/year when both ends share one. */
 export const rangeLabel = (start: string, end: string) => {
   const sameMonth = start.slice(0, 7) === end.slice(0, 7);
@@ -138,6 +149,10 @@ export type Group = Ev[];
  * earliest — time only breaks ties. Booked state is per viewer (signed in, or
  * the owner's tickets), so it marks tiles but doesn't reorder the shared page.
  */
+const CATEGORY_RANK = Object.fromEntries(
+  (Object.keys(CATEGORY_META) as Category[]).map((c, i) => [c, i]),
+) as Record<Category, number>;
+
 export function groupByDay(events: Ev[], days: string[]): Map<string, Group[]> {
   const raw = new Map<string, Ev[]>(days.map((d) => [d, []]));
   for (const e of events) for (const d of e.days) raw.get(d)?.push(e);
@@ -158,8 +173,10 @@ export function groupByDay(events: Ev[], days: string[]): Map<string, Group[]> {
     // Within a group, the earliest session leads.
     for (const g of groups)
       g.sort((a, b) => (sessionTimes(a)[0] ?? "99:99").localeCompare(sessionTimes(b)[0] ?? "99:99"));
+    // Stage first, then the rest in filter-chip order; within a category, best rated, then earliest.
     groups.sort(
       (a, b) =>
+        CATEGORY_RANK[categoryOf(a[0].kind)] - CATEGORY_RANK[categoryOf(b[0].kind)] ||
         score(b[0]) - score(a[0]) ||
         first(a).localeCompare(first(b)),
     );
@@ -930,7 +947,7 @@ function TileBody({
           Card styling follows the TV launcher: a hairline edge and a wide soft shadow
           at rest; hover/focus lifts it and draws a white ring outside a small gap. */}
       <div
-        className={`relative aspect-[3/4] w-full overflow-hidden rounded-xl bg-neutral-900 ${
+        className={`relative aspect-[3/4] w-full overflow-hidden rounded-md bg-neutral-900 ${
           booked
             ? "shadow-[0_18px_40px_-14px_rgba(16,185,129,0.45)]"
             : "shadow-[0_0_0_1px_rgba(255,255,255,0.15),0_18px_40px_-14px_rgba(0,0,0,0.9)]"
@@ -961,7 +978,7 @@ function TileBody({
             {/* Drawn above the overlay so the border reads as inset, not outlined */}
             <span
               aria-hidden="true"
-              className="pointer-events-none absolute inset-0 rounded-xl ring-4 ring-inset ring-emerald-400"
+              className="pointer-events-none absolute inset-0 rounded-md ring-4 ring-inset ring-emerald-400"
             />
           </>
         )}
@@ -1048,7 +1065,7 @@ export function Tile({
   // on a panel with a thin white ring outside a small gap (no zoom). Padding is there at rest
   // too so nothing shifts. In a row, the tiles you're not pointing at dim.
   const className =
-    "group relative w-36 shrink-0 snap-start rounded-[20px] p-2 outline-white outline-offset-2 transition-[opacity,background-color] duration-150 ease-out focus:outline-none sm:w-60 " +
+    "group relative w-36 shrink-0 snap-start rounded-[10px] p-2 outline-white outline-offset-2 transition-[opacity,background-color] duration-150 ease-out focus:outline-none sm:w-60 " +
     "hover:z-10 hover:bg-neutral-800/80 hover:shadow-[0_24px_48px_-16px_rgba(0,0,0,0.9)] hover:outline-2 hover:outline-solid " +
     "focus-visible:z-10 focus-visible:bg-neutral-800/80 focus-visible:outline-2 focus-visible:outline-solid " +
     "group-has-[button:hover]/row:opacity-55 hover:!opacity-100";

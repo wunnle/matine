@@ -8,7 +8,7 @@
 
 import { useRouter } from "next/navigation";
 import { useEffect, useMemo, useRef, useState, useSyncExternalStore } from "react";
-import { categoryOf, CATEGORY_META, SHOWS, VENUES, type Show, type Venue } from "./data";
+import { categoryOf, CATEGORY_META, SHOWS, VENUE_ALIASES, VENUES, type Show, type Venue } from "./data";
 import { Icon, longDay, posterOf, score, useToday } from "./ui";
 import { kindLabel, useT } from "./i18n";
 import { useBooked } from "@/lib/booked";
@@ -44,7 +44,7 @@ const SHOW_INDEX = SHOWS.map((show) => {
         e.genre,
         e.director,
         ...(e.cast ?? []),
-        ...venues,
+        ...venues.flatMap((v) => [v, ...(VENUE_ALIASES[v!] ?? [])]),
         ...show.listings.map((l) => l.area),
       ]
         .filter(Boolean)
@@ -57,7 +57,7 @@ const SHOW_INDEX = SHOWS.map((show) => {
 const VENUE_INDEX = VENUES.map((venue) => ({
   venue,
   title: fold(venue.name),
-  hay: fold([venue.name, ...venue.areas].join(" ")),
+  hay: fold([venue.name, ...(VENUE_ALIASES[venue.name] ?? []), ...venue.areas].join(" ")),
 }));
 
 function SearchIcon({ className = "h-4 w-4" }: { className?: string }) {

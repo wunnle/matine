@@ -207,7 +207,24 @@ const EXTRA_DAYS = [...new Set(data.events.flatMap((e) => e.days))]
 
 export const ALL_DAYS = [...DAYS, ...EXTRA_DAYS].sort();
 
-export const EVENTS: Ev[] = data.events.map((e) => (isKids(e) ? { ...e, kind: "kids" } : e));
+/**
+ * Venues Biletinial lists separately that are really one building: the source
+ * name → the venue it belongs to and the hall it becomes there.
+ */
+const MERGED: Record<string, { venue: string; hall: string }> = {
+  "Caddebostan CKM Sineması": { venue: "Caddebostan Kültür Merkezi", hall: "Sinema" },
+};
+
+/** Other names people search a venue by. */
+export const VENUE_ALIASES: Record<string, string[]> = {
+  "Caddebostan Kültür Merkezi": ["CKM", "Caddebostan CKM"],
+};
+
+export const EVENTS: Ev[] = data.events.map((e) => {
+  const m = e.venue ? MERGED[e.venue.trim()] : undefined;
+  const out = m ? { ...e, venue: m.venue, hall: m.hall } : e;
+  return isKids(out) ? { ...out, kind: "kids" } : out;
+});
 export const CINEMAS = data.cinemas ?? [];
 
 export const SOURCES = data.sources ?? [];

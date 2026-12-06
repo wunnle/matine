@@ -11,6 +11,12 @@ const nextConfig: NextConfig = {
       { source: "/__/firebase/:path*", destination: `${FIREBASE}/__/firebase/:path*` },
     ];
   },
+  async redirects() {
+    // The CKM cinema is now a hall of the cultural centre (see MERGED in src/app/data.ts).
+    return [
+      { source: "/venue/caddebostan-ckm-sinemasi", destination: "/venue/caddebostan-kultur-merkezi", permanent: true },
+    ];
+  },
 };
 
 export default nextConfig;

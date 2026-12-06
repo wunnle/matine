@@ -23,7 +23,7 @@ const CONFIG = {
  * Whose tickets the payload's `owned` flags are: the daily job finds them in that person's email and
  * calendar, so only they see them as booked. Their Firebase uid (console → Authentication → Users).
  */
-export const OWNER_UID = "";
+export const OWNER_UID = "k9WU2Qh12zWjVEGSxJHL2H3Yx9O2";
 
 type Doc = { mark: Mark | null; at: number };
 

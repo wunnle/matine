@@ -155,24 +155,21 @@ export default function HomePage() {
       <div className="relative mx-auto max-w-[110rem]">
         <header className="flex flex-wrap items-end justify-between gap-x-8 gap-y-4">
           <div>
-            <p className="text-sm uppercase tracking-widest text-neutral-500">
-              {days.length > 0 ? rangeLabel(days[0], days[days.length - 1], lang) : t("nothingUpcoming")}
-            </p>
-            <h1 className="mt-1 font-[family-name:var(--font-marquee)] text-5xl font-semibold tracking-tight text-white sm:text-6xl">Matine</h1>
+            <h1 className="font-[family-name:var(--font-marquee)] text-5xl font-semibold tracking-tight text-white sm:text-6xl">Matine</h1>
             <p className="mt-2 max-w-xl text-[15px] text-neutral-400">
               {t("tagline", { city: META.city })}
             </p>
           </div>
 
           {/* Counts live in the header's dead right-hand space instead of another paragraph */}
-          <dl className="flex items-end gap-6 text-neutral-400">
+          <div className="sm:text-right">
+          <p className="mb-3 text-sm uppercase tracking-widest text-neutral-500">
+            {days.length > 0 ? rangeLabel(days[0], days[days.length - 1], lang) : t("nothingUpcoming")}
+          </p>
+          <dl className="flex items-end gap-6 text-neutral-400 sm:justify-end">
             <div>
               <dt className="text-xs uppercase tracking-wider text-neutral-500">{t("events")}</dt>
               <dd className="text-2xl font-semibold text-white">{upcoming.length}</dd>
-            </div>
-            <div>
-              <dt className="text-xs uppercase tracking-wider text-neutral-500">{t("days")}</dt>
-              <dd className="text-2xl font-semibold text-white">{days.length}</dd>
             </div>
             {META.lastUpdated && (
               <div>
@@ -183,6 +180,7 @@ export default function HomePage() {
               </div>
             )}
           </dl>
+          </div>
         </header>
 
         {META.excluded.length > 0 && (

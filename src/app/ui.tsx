@@ -1042,13 +1042,13 @@ export function Tile({
   const booked = group.some((o) => isBooked(o, day));
   const liked = !!show && isLiked(show.slug);
 
-  // Like the launcher's cards: hover/focus lifts the whole tile, poster and info,
-  // onto a panel with a white ring outside a small gap. Padding is there at rest
+  // Like the launcher's cards: hover/focus puts the whole tile, poster and info,
+  // on a panel with a thin white ring outside a small gap (no zoom). Padding is there at rest
   // too so nothing shifts. In a row, the tiles you're not pointing at dim.
   const className =
-    "group relative w-36 shrink-0 snap-start rounded-[20px] p-2 outline-white outline-offset-[3px] transition-[transform,opacity,background-color] duration-150 ease-out focus:outline-none sm:w-60 " +
-    "hover:z-10 hover:scale-[1.04] hover:bg-neutral-800/80 hover:shadow-[0_24px_48px_-16px_rgba(0,0,0,0.9)] hover:outline-4 hover:outline-solid " +
-    "focus-visible:z-10 focus-visible:scale-[1.04] focus-visible:bg-neutral-800/80 focus-visible:outline-4 focus-visible:outline-solid " +
+    "group relative w-36 shrink-0 snap-start rounded-[20px] p-2 outline-white outline-offset-2 transition-[opacity,background-color] duration-150 ease-out focus:outline-none sm:w-60 " +
+    "hover:z-10 hover:bg-neutral-800/80 hover:shadow-[0_24px_48px_-16px_rgba(0,0,0,0.9)] hover:outline-2 hover:outline-solid " +
+    "focus-visible:z-10 focus-visible:bg-neutral-800/80 focus-visible:outline-2 focus-visible:outline-solid " +
     "group-has-[button:hover]/row:opacity-55 hover:!opacity-100";
 
   // Every tile opens the detail view; the ticket link lives inside it, per venue.

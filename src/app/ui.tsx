@@ -39,9 +39,11 @@ export const longDay = (iso: string) => {
 /** "8 – 14 September 2026", collapsing the month/year when both ends share one. */
 export const rangeLabel = (start: string, end: string) => {
   const sameMonth = start.slice(0, 7) === end.slice(0, 7);
+  // A range across New Year needs both years, or "6 December" reads as 2027.
+  const sameYear = start.slice(0, 4) === end.slice(0, 4);
   const left = sameMonth
     ? fmt(start, { day: "numeric" })
-    : fmt(start, { day: "numeric", month: "long" });
+    : fmt(start, sameYear ? { day: "numeric", month: "long" } : { day: "numeric", month: "long", year: "numeric" });
   return `${left} – ${fmt(end, { day: "numeric", month: "long", year: "numeric" })}`;
 };
 

@@ -6944,32 +6944,6 @@
       "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/12-ofkeli-adammoda-2023121613195399098839d2148f3b474aa455a9cb673.jpeg"
     },
     {
-      "title": "Çatıya Tıklatma",
-      "days": [
-        "2026-12-29"
-      ],
-      "kind": "theatre",
-      "time": "20:30",
-      "venue": "Moda Sahnesi Büyük Salon",
-      "area": "Kadıköy",
-      "price": "831 ₺",
-      "url": "https://biletinial.com/tr-tr/tiyatro/catiya-tiklatma/18756220",
-      "availability": "available",
-      "source": "https://biletinial.com/tr-tr/tiyatro/catiya-tiklatma",
-      "description": "Uyarı:Oyun savaş, şiddet ve psikolojik olarak zorlayıcı temalar içermektedir ve oyunda yoğun sis kullanılmaktadır.\n\nBeş dakikada ne kadar uzağa koşabilirsiniz?\n\nFilistinli yazar ve oyuncu Khawla Ibraheem'in yazdığı, Nihal Yalçın'ın solo performansıyla sahneye taşınan Çatıya Tıklatma, savaşın gündelik hayatı nasıl yerle bir ettiğini gösteren çarpıcı bir anlatı. Adını, bombardımandan önce binaların tahliye edilmesi için çatılara yapılan ve bina sakinlerine yalnızca birkaç dakikalık kaçış süresi tanıyan \"uyarı vuruşu\"ndan alan oyun, Gazze'de yaşayan Meryem'in oğlunu kurtarabilmek için durmaksızın tekrarladığı kaçış provaları etrafında şekilleniyor.\n\nBir çantaya neler sığar, bir insan beş dakikada ne kadar uzağa koşabilir, kucağınızda bir çocuğun ağırlığını hissettiğinizde zaman nasıl akar? Savaş devam ederken çok geçmeden Meryem'in yaşamı, olası bir saldırı anını tekrar tekrar prova etmekten ibaret hâle gelir; her gün, henüz yaşanmamış bir felakete hazırlanarak geçer ve zaman, belirsiz bekleyiş ile kaçış hazırlığının birbirine karıştığı içinden çıkılmaz bir döngüye dönüşür.\n\nMizahla gerilimi, gündelik olanla felaketi aynı çizgide buluşturan oyun, bir insanın hayatta kalma mücadelesi üzerinden savaşta ölenlerin bir sayıdan ibaret olmadığını hatırlatıyor. Edinburgh Fringe'deki başarısının ardından New York Theatre Workshop ve Royal Court Theatre'da sahnelenen Çatıya Tıklatma, çağdaş tiyatronun en dikkat çekici solo oyunlarından biri olarak büyük politik anlatıların ardındaki insana dair olan hikâyeyi bir annenin gündelik yaşamı üzerinden sahneye taşıyor.\n\nFACT TİYATRO",
-      "director": "Ali Haydar Çataltepe, Dilara Vural",
-      "cast": [
-        "Nihal Yalçın"
-      ],
-      "castPhotos": {
-        "Nihal Yalçın": "https://b6s54eznn8xq.merlincdn.net/Uploads/People/575c9adc-ab19-4e28-927c-2d399866c6cf.jpg"
-      },
-      "genre": "Dram",
-      "duration": "PT95M",
-      "ageLimit": "16+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/catiya-tiklatma-202691104628652b7fbcb8224a21b886b849766d8c3e.jpg"
-    },
-    {
       "title": "Stand up Kadıköy Açık Mikrofon Gecesi",
       "days": [
         "2026-12-29"
@@ -11278,7 +11252,7 @@
     }
   ],
   "cinemas": [],
-  "omitted_records": 23,
+  "omitted_records": 24,
   "research_note": "Biletinial preferred venues swept by scripts/scrape.mjs on 2026-12-06. Regular cinema sessions are listed times; their price and seat availability are not verified. ",
   "sources": [
     {

@@ -277,10 +277,10 @@ export default function HomePage() {
             reveal ? "translate-y-0" : "-translate-y-full"
           }`}
         >
-          <div className="mx-auto flex max-w-[110rem] items-center gap-4 px-4 py-2.5 sm:px-8">
+          <div className="flex items-center justify-start gap-4 px-4 py-2.5 sm:px-8">
             <button
               onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
-              className="hidden shrink-0 font-[family-name:var(--font-marquee)] text-2xl text-[#f5f1ea] sm:block"
+              className="hidden shrink-0 text-left font-[family-name:var(--font-marquee)] text-2xl text-[#f5f1ea] [text-shadow:none] sm:block"
             >
               Matine
             </button>

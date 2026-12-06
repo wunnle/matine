@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import { useCallback, useMemo, useRef, useState } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState, type RefObject } from "react";
 import { useBooked, useLiked } from "@/lib/booked";
 import { KafagozFooter } from "./kafagoz-footer";
 import {
@@ -31,6 +31,36 @@ import {
 } from "./ui";
 import { SearchButton } from "./search";
 import { CATEGORY_LABEL, useT } from "./i18n";
+
+/**
+ * True while the compact filter bar should show: the in-place filters have
+ * scrolled out of view and the last move was a deliberate scroll up. A small
+ * jitter either way leaves it as it was; any real scroll down hides it.
+ */
+function useRevealOnScrollUp(anchor: RefObject<HTMLElement | null>) {
+  const [shown, setShown] = useState(false);
+  useEffect(() => {
+    let last = window.scrollY;
+    let up = 0; // distance scrolled up since the last downward move
+    const onScroll = () => {
+      const y = window.scrollY;
+      const d = y - last;
+      last = y;
+      const past = (anchor.current?.getBoundingClientRect().bottom ?? 0) < 0;
+      if (!past) return setShown(false);
+      if (d > 4) {
+        up = 0;
+        setShown(false);
+      } else if (d < 0) {
+        up -= d;
+        if (up > 24) setShown(true);
+      }
+    };
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
+  }, [anchor]);
+  return shown;
+}
 
 /** One day: a heading, arrow controls, and a horizontally scrolled strip of tiles. */
 function DayRow({ iso, list }: { iso: string; list: Group[] }) {
@@ -144,6 +174,51 @@ export default function HomePage() {
     return c;
   }, [upcoming]);
 
+  const filtersRef = useRef<HTMLDivElement>(null);
+  const reveal = useRevealOnScrollUp(filtersRef);
+
+  // Rendered twice: in place under the header, and on the bar that slides in on scroll-up.
+  const filters = (
+    <>
+      <SearchButton className="mr-2 shrink-0" />
+      {(mineCount > 0 || mineOnly) && (
+        <button
+          onClick={() => setMineOnly((v) => !v)}
+          aria-pressed={mineOnly}
+          className={`flex shrink-0 items-center gap-2 rounded-full px-4 py-2 text-sm font-medium ring-1 ring-inset transition ${
+            mineOnly
+              ? "bg-rose-400/10 text-rose-200 ring-rose-400/30"
+              : "bg-transparent text-neutral-400 ring-white/10 hover:text-white"
+          }`}
+        >
+          <svg viewBox="0 0 20 20" fill="currentColor" className={`h-4 w-4 ${mineOnly ? "" : "text-rose-400"}`} aria-hidden="true">
+            <path d="M10 16.5s-6.5-3.9-6.5-8.6A3.6 3.6 0 0 1 10 5.6a3.6 3.6 0 0 1 6.5 2.3c0 4.7-6.5 8.6-6.5 8.6Z" />
+          </svg>
+          {t("yours")}
+          <span className="text-neutral-500">{mineCount}</span>
+        </button>
+      )}
+      {CATEGORIES.map((c) => {
+        const on = active.includes(c);
+        return (
+          <button
+            key={c}
+            onClick={() => toggle(c)}
+            className={`flex shrink-0 items-center gap-2 rounded-full px-4 py-2 text-sm font-medium ring-1 ring-inset transition ${
+              on
+                ? CATEGORY_META[c].chip
+                : "bg-transparent text-neutral-400 ring-white/10 hover:text-white"
+            }`}
+          >
+            <Icon cat={c} className={`h-4 w-4 ${on ? "" : CATEGORY_META[c].text}`} />
+            {CATEGORY_LABEL[lang][c]}
+            <span className="text-neutral-500">{counts[c]}</span>
+          </button>
+        );
+      })}
+    </>
+  );
+
   return (
     <main className="relative min-h-screen overflow-hidden bg-neutral-950 px-4 py-10 text-neutral-200 sm:px-8 sm:py-14">
       {/* An empty auditorium behind the header: its black upper half carries the text, the red rows
@@ -191,44 +266,28 @@ export default function HomePage() {
           </p>
         )}
 
-        <div className="mt-8 flex flex-wrap items-center gap-2">
-          <SearchButton className="mr-2" />
-          {(mineCount > 0 || mineOnly) && (
-            <button
-              onClick={() => setMineOnly((v) => !v)}
-              aria-pressed={mineOnly}
-              className={`flex items-center gap-2 rounded-full px-4 py-2 text-sm font-medium ring-1 ring-inset transition ${
-                mineOnly
-                  ? "bg-rose-400/10 text-rose-200 ring-rose-400/30"
-                  : "bg-transparent text-neutral-400 ring-white/10 hover:text-white"
-              }`}
-            >
-              <svg viewBox="0 0 20 20" fill="currentColor" className={`h-4 w-4 ${mineOnly ? "" : "text-rose-400"}`} aria-hidden="true">
-                <path d="M10 16.5s-6.5-3.9-6.5-8.6A3.6 3.6 0 0 1 10 5.6a3.6 3.6 0 0 1 6.5 2.3c0 4.7-6.5 8.6-6.5 8.6Z" />
-              </svg>
-              {t("yours")}
-              <span className="text-neutral-500">{mineCount}</span>
-            </button>
-          )}
-          {CATEGORIES.map((c) => {
-            const on = active.includes(c);
-            return (
-              <button
-                key={c}
-                onClick={() => toggle(c)}
-                className={`flex items-center gap-2 rounded-full px-4 py-2 text-sm font-medium ring-1 ring-inset transition ${
-                  on
-                    ? CATEGORY_META[c].chip
-                    : "bg-transparent text-neutral-400 ring-white/10 hover:text-white"
-                }`}
-              >
-                <Icon cat={c} className={`h-4 w-4 ${on ? "" : CATEGORY_META[c].text}`} />
-                {CATEGORY_LABEL[lang][c]}
-                <span className="text-neutral-500">{counts[c]}</span>
-              </button>
-            );
-          })}
+        <div ref={filtersRef} className="mt-8 flex flex-wrap items-center gap-2">
+          {filters}
+        </div>
 
+        {/* The same filters on a bar that slides down when you scroll back up past them */}
+        <div
+          inert={!reveal}
+          className={`fixed inset-x-0 top-0 z-30 border-b border-white/10 bg-neutral-950/85 backdrop-blur-md transition-transform duration-300 ${
+            reveal ? "translate-y-0" : "-translate-y-full"
+          }`}
+        >
+          <div className="mx-auto flex max-w-[110rem] items-center gap-4 px-4 py-2.5 sm:px-8">
+            <button
+              onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
+              className="hidden shrink-0 font-[family-name:var(--font-marquee)] text-2xl text-[#f5f1ea] sm:block"
+            >
+              Matine
+            </button>
+            <div className="-my-1 flex min-w-0 flex-1 items-center gap-2 overflow-x-auto py-1 [scrollbar-width:none]">
+              {filters}
+            </div>
+          </div>
         </div>
 
         <div className="mt-6 space-y-9">

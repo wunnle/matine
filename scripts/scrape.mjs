@@ -194,6 +194,8 @@ function details(html) {
       .split(/\n\s*\n/)
       .map((p) => p.split("\n").filter(Boolean).join(" "))
       .filter(Boolean)
+      // Film pages end on a "buy your ticket now" line; it isn't about the film.
+      .filter((p) => !/biletinizi\s+(hemen\s+)?al[ıi]n/i.test(p))
       .join("\n\n");
     if (description) out.description = description;
     // A credit's names sit on its line or the lines after, up to the next label or blank line.
@@ -231,7 +233,13 @@ function details(html) {
   if (directors.length) out.director = directors.map((p) => p.name).join(", ");
   const fact = (label) =>
     clean(html.match(new RegExp(`<dt>${label}</dt>\\s*<dd>([\\s\\S]*?)</dd>`))?.[1]) || undefined;
-  const genre = fact("Etkinlik Türü") || fact("Türü");
+  const genre = fact("Etkinlik Türü") || fact("Film Türü") || fact("Türü");
+  // Film pages name the director in the hero instead of the crew list.
+  if (!out.director) {
+    const hero = html.match(/<p class="hero-v3__people">([\s\S]*?)<\/p>/)?.[1] || "";
+    const names = [...hero.matchAll(/Yönetmen:\s*([\s\S]*?)<\/span>/g)].map((m) => clean(m[1])).filter(Boolean);
+    if (names.length) out.director = names.join(", ");
+  }
   const minutes = fact("Süre")?.match(/(\d+)\s*dakika/)?.[1];
   const age = fact("Yaş Sınırı");
   if (genre) out.genre = genre;
@@ -344,12 +352,15 @@ async function cinemaVenue(c) {
     report.broken = true;
   }
   const sessions = [];
+  const info = new Map();
   for (const [href, { kind, title: linkTitle }] of links) {
     const url = BASE + href;
     try {
       const page = await get(href);
       const title = linkTitle || clean(page.match(/<h1[^>]*>([\s\S]*?)<\/h1>/)?.[1]);
       const image = pageImage(page);
+      // Synopsis, genre, runtime, age limit, director and cast, same as stage pages.
+      info.set(title, details(page));
       if (kind === "etkinlik") {
         // Event-style screenings carry their sessions inline, like theatre.
         for (const row of sessionRows(page)) {
@@ -418,6 +429,7 @@ async function cinemaVenue(c) {
       owned: false,
       ...(g.formats.size ? { formats: [...g.formats] } : {}),
       ...(g.verified ? {} : { note: "Session times listed; ticket price and seat availability not verified." }),
+      ...info.get(g.title),
       ...(g.image ? { image: g.image } : {}),
     };
   });

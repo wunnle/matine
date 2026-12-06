@@ -100,8 +100,11 @@ const KIND_CATEGORY: Record<string, Category> = {
  * title, a toddler age limit (4+ or under), or a Turkish dub, which in Kadıköy's cinemas means a
  * family film.
  */
+// "Aile" (family) only marks kids' shows on stage: Biletinial tags grown-up
+// comedies like Zor Baba 4 "Aile, Komedi", so films need animation or a low age limit.
 const isKids = (e: Ev) =>
-  /çocuk|aile|animasyon/i.test(e.genre ?? "") ||
+  /çocuk|animasyon/i.test(e.genre ?? "") ||
+  (e.kind !== "film" && /aile/i.test(e.genre ?? "")) ||
   /çocuk|masal/i.test(e.title) ||
   /^[0-4]\+/.test(e.ageLimit ?? "") ||
   (e.formats ?? []).some((f) => /dublaj/i.test(f));
@@ -126,13 +129,13 @@ export const CATEGORY_META: Record<
     ring: "ring-amber-400/40",
     card: "border-amber-400/15 bg-amber-400/[0.06] hover:border-amber-400/25 hover:bg-amber-400/[0.02]",
   },
-  comedy: {
-    label: "Stand-up",
-    dot: "bg-rose-400",
-    text: "text-rose-400",
-    chip: "bg-rose-400/10 text-rose-200 ring-rose-400/30",
-    ring: "ring-rose-400/40",
-    card: "border-rose-400/15 bg-rose-400/[0.06] hover:border-rose-400/25 hover:bg-rose-400/[0.02]",
+  screen: {
+    label: "Movies",
+    dot: "bg-sky-400",
+    text: "text-sky-400",
+    chip: "bg-sky-400/10 text-sky-200 ring-sky-400/30",
+    ring: "ring-sky-400/40",
+    card: "border-sky-400/15 bg-sky-400/[0.06] hover:border-sky-400/25 hover:bg-sky-400/[0.02]",
   },
   music: {
     label: "Music & festivals",
@@ -142,13 +145,13 @@ export const CATEGORY_META: Record<
     ring: "ring-violet-400/40",
     card: "border-violet-400/15 bg-violet-400/[0.06] hover:border-violet-400/25 hover:bg-violet-400/[0.02]",
   },
-  screen: {
-    label: "Screen",
-    dot: "bg-sky-400",
-    text: "text-sky-400",
-    chip: "bg-sky-400/10 text-sky-200 ring-sky-400/30",
-    ring: "ring-sky-400/40",
-    card: "border-sky-400/15 bg-sky-400/[0.06] hover:border-sky-400/25 hover:bg-sky-400/[0.02]",
+  comedy: {
+    label: "Stand-up",
+    dot: "bg-rose-400",
+    text: "text-rose-400",
+    chip: "bg-rose-400/10 text-rose-200 ring-rose-400/30",
+    ring: "ring-rose-400/40",
+    card: "border-rose-400/15 bg-rose-400/[0.06] hover:border-rose-400/25 hover:bg-rose-400/[0.02]",
   },
   kids: {
     label: "Kids",

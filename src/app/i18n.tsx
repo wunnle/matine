@@ -6,7 +6,7 @@
  * (the server snapshot), and a Turkish visitor's page switches on hydration.
  */
 
-import { useEffect, useSyncExternalStore } from "react";
+import { useEffect, useRef, useState, useSyncExternalStore } from "react";
 import type { Category } from "./data";
 
 export type Lang = "en" | "tr";
@@ -127,7 +127,7 @@ const en = {
 type Key = keyof typeof en;
 
 const tr: Record<Key, string> = {
-  tagline: "{city} sahnelerinde ve perdelerinde önümüzdeki iki ay.",
+  tagline: "{city} sahne ve perdelerinde önümüzdeki iki ay.",
   nothingUpcoming: "Yaklaşan etkinlik yok",
   events: "Etkinlik",
   days: "Gün",
@@ -260,16 +260,61 @@ export const kindLabel = (kind: string, lang: Lang) => KIND_LABEL[lang][kind.toL
 /** BCP 47 locale for dates and numbers. */
 export const LOCALE: Record<Lang, string> = { en: "en-GB", tr: "tr-TR" };
 
-/** The language toggle: shows the language you'd switch to. */
+const LANG_NAME: Record<Lang, string> = { en: "English", tr: "Türkçe" };
+
+/** The language picker: the active language, opening a menu of both. */
 export function LangToggle({ className = "" }: { className?: string }) {
-  const { lang, t } = useT();
+  const { lang } = useT();
+  const [open, setOpen] = useState(false);
+  const ref = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    if (!open) return;
+    const away = (ev: MouseEvent) => {
+      if (!ref.current?.contains(ev.target as Node)) setOpen(false);
+    };
+    const esc = (ev: KeyboardEvent) => ev.key === "Escape" && setOpen(false);
+    document.addEventListener("mousedown", away);
+    document.addEventListener("keydown", esc);
+    return () => {
+      document.removeEventListener("mousedown", away);
+      document.removeEventListener("keydown", esc);
+    };
+  }, [open]);
+
   return (
-    <button
-      onClick={() => setLang(lang === "en" ? "tr" : "en")}
-      lang={lang === "en" ? "tr" : "en"}
-      className={`rounded-full px-3 py-1.5 text-xs font-medium text-neutral-400 ring-1 ring-inset ring-white/10 transition hover:bg-white/10 hover:text-white ${className}`}
-    >
-      {t("language")}
-    </button>
+    <div ref={ref} className={`relative ${className}`}>
+      <button
+        onClick={() => setOpen((o) => !o)}
+        aria-haspopup="menu"
+        aria-expanded={open}
+        className="flex items-center gap-1 rounded-full py-1.5 pl-3 pr-2 text-xs font-medium text-neutral-300 ring-1 ring-inset ring-white/10 transition hover:bg-white/10 hover:text-white"
+      >
+        {LANG_NAME[lang]}
+        <svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true" className={`h-3.5 w-3.5 text-neutral-500 transition ${open ? "rotate-180" : ""}`}>
+          <path fillRule="evenodd" d="M5.2 7.2a.75.75 0 0 1 1.06 0L10 10.94l3.74-3.74a.75.75 0 1 1 1.06 1.06l-4.27 4.27a.75.75 0 0 1-1.06 0L5.2 8.26a.75.75 0 0 1 0-1.06Z" clipRule="evenodd" />
+        </svg>
+      </button>
+      {open && (
+        <div role="menu" className="absolute right-0 top-full z-50 mt-2 min-w-32 overflow-hidden rounded-xl bg-neutral-900 py-1 shadow-xl ring-1 ring-white/10">
+          {(["en", "tr"] as const).map((l) => (
+            <button
+              key={l}
+              role="menuitemradio"
+              aria-checked={l === lang}
+              lang={l}
+              onClick={() => {
+                setLang(l);
+                setOpen(false);
+              }}
+              className={`flex w-full items-center justify-between gap-3 px-3 py-2 text-left text-sm transition hover:bg-white/10 ${l === lang ? "text-white" : "text-neutral-400"}`}
+            >
+              {LANG_NAME[l]}
+              {l === lang && <span aria-hidden="true" className="text-amber-400">✓</span>}
+            </button>
+          ))}
+        </div>
+      )}
+    </div>
   );
 }

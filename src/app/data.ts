@@ -37,6 +37,10 @@ export type Ev = {
   imdbUrl?: string;
   imdbRating?: string;
   imdbVotes?: number;
+  /** Plays, from tiyatrolar.com.tr (scripts/tiyatrolar.mjs): audience score out of 10. */
+  tiyatrolarUrl?: string;
+  tiyatrolarRating?: number;
+  tiyatrolarVotes?: number;
   availability?: string;
   /** Poster from the source listing. Present on roughly half the payload. */
   image?: string;

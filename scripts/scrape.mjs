@@ -14,6 +14,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { enrichFilms } from "./tmdb.mjs";
+import { enrichPlays } from "./tiyatrolar.mjs";
 
 const BASE = "https://biletinial.com";
 const UA =
@@ -583,6 +584,7 @@ for (const e of scraped) {
 }
 
 const tmdbReport = await enrichFilms(scraped);
+const playsReport = await enrichPlays(scraped);
 
 // A venue whose sweep broke keeps its previous records rather than vanishing.
 const brokenVenues = venueReports.filter((r) => r.broken).map((r) => lower(r.venue));
@@ -657,6 +659,7 @@ for (const r of venueReports)
   console.log(`  ${r.broken ? "BROKEN " : ""}${r.venue}: ${r.productions} listed, ${r.sessions} sessions, ${r.soldOut} sold out/unavailable`);
 console.log(`Added ${added.length} · Removed ${removed.length}`);
 console.log(tmdbReport);
+console.log(playsReport);
 if (strippedOwned.length)
   console.log(`Dropped owned records (tickets go in the private file, see scripts/push-tickets.mjs):\n${strippedOwned.map((t) => `  ${t}`).join("\n")}`);
 if (added.length) console.log(`New:\n${added.slice(0, 40).map(line).join("\n")}${added.length > 40 ? `\n  …and ${added.length - 40} more` : ""}`);

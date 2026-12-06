@@ -86,16 +86,111 @@
       "genreEn": "Comedy"
     },
     {
+      "title": "Bütün Çılgınlar Sever Beni",
+      "days": [
+        "2026-12-06"
+      ],
+      "kind": "theatre",
+      "time": "19:30",
+      "venue": "Moda Sahnesi",
+      "hall": "Büyük Salon",
+      "area": "Kadıköy",
+      "price": "720 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/butun-cilginlar-sever-beni/18693133",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/butun-cilginlar-sever-beni",
+      "description": "Bütün Çılgınlar Sever Beni Tiyatro Oyunu\n\nTek perde\n\nİki eski arkadaş Yosif ve Angel yıllar sonra yeniden karşılaşırlar. Fakat iki arkadaş birbirlerine kırgındırlar. Yosif kendisi evlendikten sonra Angel’in uzaklaştığını, Angel ise evlendikten sonra Yosif’in çok değiştiğini söylerler. Aralarındaki bu diyalog daha sonrasında Yosif’in evliliği ve Maria’ya uzanır. Yıllar sonra bu bu buluşmanın arkasındaki sis perdesi aralanır.\n\nMaria’nın son derece kusursuzluğu ve sadakati Yosif’i rahatsız eder ve zihninde onu kemirmeye başlayan düşünceler başlar. Bu noktada Yosif korkunç bir plan yapar. Angel’dan karısını ‘baştan çıkarmasını’ ister. Eğer Maria’a Angel’a karşılık verirse şüpheleri doğrulanacak, çıkmazsa yersiz çıkacaktır. Yosif planın gerçeklemesi için Angel ile Maria’yı baş başa bırakır.\n\nEvliliğin sınırları ve yapısı üzerine konuşmaya başlarlar. Yosif geri döndüğünde ne olup bittiğini anlamak ister ve provokatif davranışlar ve sözlerle anlamaya çalışır.\n\nTam olarak istediğini alamayan Yosif planını daha detaylandırarak tekrar baş başa bırakır. Angel, Yosif’in anlattığı gibi Maria’ya yaklaşır fakat Maria geri çekilerek dostluğun değerini vurgular. İstediğini yine alamayan Yosif bir adım daha ileri gider ve son planını artık fiziksel bir koreografi şeklinde anlatır ve yapmasını ister.\n\nGerilimin arttığı bu sahnede Maria kontrolü eline alır ve Yosif ile Angel için beklenmedik bir sonu hazırlar. Erkek egosu, evlilik, dostluk, aşk, kıskançlık ve ihanetin iç içe geçtiği ironi rahatsız ederken hem de güldürmeye davet ediyor.",
+      "cast": [
+        "Mert Fırat",
+        "Öznur Serçeler",
+        "Çağlar Yalçınkaya"
+      ],
+      "castPhotos": {
+        "Mert Fırat": "https://b6s54eznn8xq.merlincdn.net/Uploads/People/86bd3887d2a1431ea200bb5c420cd69b.jpg",
+        "Öznur Serçeler": "https://b6s54eznn8xq.merlincdn.net/Uploads/People/320a3dc6-51e5-4fbd-bc2b-d98c263033a6.jpg",
+        "Çağlar Yalçınkaya": "https://b6s54eznn8xq.merlincdn.net/Uploads/People/a3216037-ec2b-41bb-b68e-98c4f7c7279d.jpg"
+      },
+      "director": "Kemal Aydoğan",
+      "genre": "Komedi",
+      "duration": "PT80M",
+      "ageLimit": "12+",
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/butun-cilginlar-sever-beni-202692115055cebd55077f284c2ea92bd460208bf32e.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/butun-cilginlar-sever-beni"
+    },
+    {
+      "title": "99 Problem",
+      "days": [
+        "2026-12-06"
+      ],
+      "kind": "theatre",
+      "time": "20:00",
+      "venue": "Caddebostan Kültür Merkezi",
+      "hall": "A Salonu",
+      "area": "Kadıköy",
+      "price": "392 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/99-problem/18835599",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/99-problem",
+      "description": "99 Problem Tiyatro Oyunu\n\n“En güzeli de ne biliyor musun?\n\nHer şeyi yapabilirim hissi…\n\nAşk gibi…\n\nNe olacaksa şimdi olsun…\n\nKapıyı çalacağım…\n\nCevabı alacağım…\n\nEvet, teşekkürler.\n\nŞimdi havadan sudan konuşalım biraz, olur mu?”\n\nBir adam konuşuyor.\n\nKontrol onda sanıyorsun.\n\nDeğil.\n\nBu bir anlatı değil.\n\nKapı çalacak.\n\nCevap gelecek.\n\nHazır mısın?\n\n“Canlı ama tehlikeli.”\n\nCümleler hızlandıkça gerçek kayıyor, zemin sessizce çatlıyor. İnteraktif oyun seyircinin katkısıyla sürprizli bir şekilde yön değiştiriyor.",
+      "genre": "Dram, İnteraktif Oyun",
+      "ageLimit": "16+",
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/99-problem-20262262010132bc445b25124402492d09f7e144610a2.jpg"
+    },
+    {
+      "title": "Olağanüstü Bir Gece",
+      "days": [
+        "2026-12-06"
+      ],
+      "kind": "theatre",
+      "time": "20:00",
+      "venue": "Kadıköy Barış Manço Kültür Merkezi",
+      "hall": "Kültür Merkezi",
+      "area": "Kadıköy",
+      "price": "784 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/olaganustu-bir-gece/18863097",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/olaganustu-bir-gece",
+      "description": "Olağanüstü Bir Gece Tiyatro Oyunu\n\nBir gecede değişen bir hayatın hikâyesini anlatan bu özel oyun; insanın yalnızlığına, tutkularına, kaybettiklerine ve yeniden hissetme arzusuna çarpıcı bir şekilde ışık tutuyor. Stefan Zweig’ın zamansız anlatımı; sahnede kimi zaman duygusal, kimi zaman ironik, kimi zaman da şaşırtıcı derecede eğlenceli bir atmosfer yaratıyor.\n\nTek kişilik performansıyla Barbaros Uzunöner, seyirciyi sıradan bir gecenin içinde başlayan olağanüstü bir yolculuğa davet ediyor. İç dünyamızın karanlık ve tuhaf taraflarını aynı anda hissettiren bu oyun; hem düşündüren hem de güçlü bir sahne deneyimi yaşatan etkileyici bir tiyatro gecesi sunuyor.\n\nBazı geceler insanın hayatını değiştirir…\n\nBu gece onlardan biri olabilir.",
+      "cast": [
+        "Barbaros Uzunöner"
+      ],
+      "genre": "Dram",
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/olaganustu-bir-gece-202651619482554a3b287ac9f4476abd2dae6becab8ee.jpg",
+      "director": "Barbaros Uzunöner",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/olaganustu-bir-gece"
+    },
+    {
+      "title": "Sesler - Salih Bademci",
+      "days": [
+        "2026-12-06"
+      ],
+      "kind": "theatre",
+      "time": "20:00",
+      "venue": "DasDas Ataşehir",
+      "area": "Ataşehir",
+      "price": "1.150 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/sesler-salih-bademci/18621108",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/sesler-salih-bademci",
+      "description": "Sesler - Salih Bademci Tiyatro Oyunu\n\nSahnede genç bir adam, bize özel bir ilgi alanından bahsediyor: sesler.\n\nDoğrudan bizimle konuşuyor. Sanki bir sunum yapar gibi.\n\nSahnenin merkezindeki uzun masa adeta teknik bir merkez gibi. Birtakım aletler, cihazlar, objeler, fotoğraflar, kayıtlar…\n\nSeslerin onun için nasıl bir etkiye sahip olduğundan bahsediyor.\n\nÇocukluğundan başlayarak, bu konudaki ilgisinin nasıl geliştiğini paylaşıyor bizimle.\n\nAnlattığı şeyler çok kişiselmiş gibi geliyor en başta.\n\nAma anlatı ilerledikçe, seslerin ortak hafızamızda ne kadar önemli bir yeri olduğunu fark ediyoruz.\n\nOnunla birlikte biz de işitiyoruz anlattığı sesleri. Sadece kulaklarımızla değil. Hafızamızla, duygularımızla, sezgilerimizle işitiyoruz.\n\nDaha önce hiç duymadığımız sesleri bile adeta \"hatırlıyoruz\".\n\nŞimdiki sesler, çocukluğumuzdaki sesler, yüzyıllar öncesinde var olmuş sesler. Hepsi birleşiyor, ayrışıyor, çarpışıyor, başkalaşıyor, birlikte bizi bir yolculuğa çıkarıyor.\n\nGenç adam, yaşadığı şehrin seslerinin peşine düşüyor, biz de onu takip ediyoruz.\n\nKişisel tarih, hep birlikte paylaştığımız ortak bir tarihe dönüşüyor.\n\nİşittiklerimiz sayesinde, unuttuklarımızla yüzleşiyoruz, kanıksadıklarımızı fark ediyoruz, yanından geçip gittiklerimizi dinliyoruz, . . .\n\nBir şehirle yeniden tanışıyoruz.",
+      "director": "Mehmet Birkiye",
+      "cast": [
+        "Salih Bademci"
+      ],
+      "castPhotos": {
+        "Salih Bademci": "https://b6s54eznn8xq.merlincdn.net/Uploads/People/7dd6c810-7d90-4672-8735-ef9da1d9025f.jpg"
+      },
+      "genre": "Anlatı",
+      "ageLimit": "8+",
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/sesler-salih-bademci-202596142029591985ab928422196f27959cbddfb8a.jpg"
+    },
+    {
       "days": [
         "2026-12-06"
       ],
       "title": "Artakalan",
       "kind": "film",
-      "time": "18:40, 20:30",
-      "times": [
-        "18:40",
-        "20:30"
-      ],
+      "time": "20:30",
       "venue": "Kadıköy Sineması",
       "area": "Kadıköy",
       "price": "price unavailable",
@@ -141,158 +236,6 @@
       "genreEn": "Drama"
     },
     {
-      "days": [
-        "2026-12-06"
-      ],
-      "title": "Karanlıkta Islık Çalanlar",
-      "kind": "film",
-      "time": "19:00",
-      "venue": "Caddebostan CKM Sineması",
-      "area": "Kadıköy",
-      "price": "price unavailable",
-      "url": "https://biletinial.com/tr-tr/sinema/karanlikta-islik-calanlar?cinemaBranchId=8773",
-      "availability": "listed",
-      "formats": [
-        "Türkçe"
-      ],
-      "note": "Session times listed; ticket price and seat availability not verified.",
-      "description": "Karanlıkta Islık Çalanlar filmi , gelecek kaygıları ve yarım kalmış hayalleriyle mücadele eden bir ailenin, doğaüstü bir ziyaretçinin ortaya çıkmasıyla değişen hayatını anlatıyor.\n\nDoğa Tarihi Müzesi’nden yeni emekli olan Melih, yeni hayatına uyum sağlamaya çalışırken giderek büyüyen bir boşluk hissini ailesinden gizler. Eşi Suzan geçmişte gerçekleştiremediği hayallerini kızı üzerinden yaşatmaya çalışırken, işsiz bir yazar olan Toprak ise geleceğini yurt dışında kurmanın planlarını yapmaktadır. Melih’in karşısına beklenmedik biçimde doğaüstü bir ziyaretçinin çıkmasıyla ailenin zaten kırılgan olan dengesi değişir. Çok geçmeden üçü de geride bıraktıkları hayaller, kaçırdıkları fırsatlar ve seçmedikleri hayatların hayaletleriyle yüzleşmek zorunda kalır. Filmin yönetmenliğini Pınar Yorgancıoğlu üstleniyor.",
-      "cast": [
-        "Müfit Kayacan",
-        "Hülya Gülşen Irmak",
-        "İnci Sefa Cingöz",
-        "S. Emrah Özdemir",
-        "Ayşenil Şamlıoğlu",
-        "Meral Çetinkaya",
-        "Kartal Can Ermiş",
-        "Nilgün Türksever Görgü",
-        "Altuğ Görgü"
-      ],
-      "castPhotos": {
-        "Müfit Kayacan": "https://b6s54eznn8xq.merlincdn.net/Uploads/People/e9bdc512-690e-42d5-b961-bc71254169b3.jpg",
-        "Hülya Gülşen Irmak": "https://b6s54eznn8xq.merlincdn.net/Uploads/People/a03d79d3-a047-4286-8a3d-de475246e1f0.jpg",
-        "İnci Sefa Cingöz": "https://b6s54eznn8xq.merlincdn.net/Uploads/People/02dc19dd-cf30-4f42-9cdc-3d9257b29b64.jpg",
-        "S. Emrah Özdemir": "https://b6s54eznn8xq.merlincdn.net/Uploads/People/c3d9a85b-faa5-4fec-a198-3668a1e7b2b9.jpg",
-        "Ayşenil Şamlıoğlu": "https://b6s54eznn8xq.merlincdn.net/Uploads/People/a95a310c-b8bb-48a3-aa17-df2bb415b6b4.jpg",
-        "Meral Çetinkaya": "https://b6s54eznn8xq.merlincdn.net/Uploads/People/fe52e41e-486c-4030-85a4-3597fdafde3b.jpg",
-        "Nilgün Türksever Görgü": "https://b6s54eznn8xq.merlincdn.net/Uploads/People/649cb08ffa4b4000b409d8f690c27153.jpg",
-        "Altuğ Görgü": "https://b6s54eznn8xq.merlincdn.net/Uploads/People/65354271a4c54c04ad0a70aac7fcffe4.jpg"
-      },
-      "director": "Pınar Yorgancıoğlu, Jonas Raphael Schneider",
-      "genre": "Dram",
-      "duration": "PT107M",
-      "ageLimit": "13+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/karanlikta-islik-calanlar-2026113011316e902ecf6b8f6404eb054eed901af46a7.png",
-      "trailer": "https://www.youtube.com/watch?v=uazqo6TAslk",
-      "imdbId": "tt38941846",
-      "imdbUrl": "https://www.imdb.com/title/tt38941846/",
-      "imdbRating": "7.1",
-      "imdbYear": 2026,
-      "englishTitle": "Those Who Whistle After Dark",
-      "tmdbId": 1580542,
-      "overviewEn": "A supernatural encounter burdens the recently retired Mr. Melih with an existential awakening. Soon he, his wife, and their daughter are all haunted by the \"ghosts\" of lost opportunities, abandoned dreams, and alternate possibilities -- literally...",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/w8uwvSqn2mzrS9ggYiSryjD1NPR.jpg",
-      "poster": "https://image.tmdb.org/t/p/w500/1fi1uYgvhQU9fHbPCEogdLYM0HS.jpg",
-      "genreEn": "Drama, Comedy, Fantasy"
-    },
-    {
-      "title": "Bütün Çılgınlar Sever Beni",
-      "days": [
-        "2026-12-06"
-      ],
-      "kind": "theatre",
-      "time": "19:30",
-      "venue": "Moda Sahnesi",
-      "hall": "Büyük Salon",
-      "area": "Kadıköy",
-      "price": "720 ₺",
-      "url": "https://biletinial.com/tr-tr/tiyatro/butun-cilginlar-sever-beni/18693133",
-      "availability": "available",
-      "source": "https://biletinial.com/tr-tr/tiyatro/butun-cilginlar-sever-beni",
-      "description": "Bütün Çılgınlar Sever Beni Tiyatro Oyunu\n\nTek perde\n\nİki eski arkadaş Yosif ve Angel yıllar sonra yeniden karşılaşırlar. Fakat iki arkadaş birbirlerine kırgındırlar. Yosif kendisi evlendikten sonra Angel’in uzaklaştığını, Angel ise evlendikten sonra Yosif’in çok değiştiğini söylerler. Aralarındaki bu diyalog daha sonrasında Yosif’in evliliği ve Maria’ya uzanır. Yıllar sonra bu bu buluşmanın arkasındaki sis perdesi aralanır.\n\nMaria’nın son derece kusursuzluğu ve sadakati Yosif’i rahatsız eder ve zihninde onu kemirmeye başlayan düşünceler başlar. Bu noktada Yosif korkunç bir plan yapar. Angel’dan karısını ‘baştan çıkarmasını’ ister. Eğer Maria’a Angel’a karşılık verirse şüpheleri doğrulanacak, çıkmazsa yersiz çıkacaktır. Yosif planın gerçeklemesi için Angel ile Maria’yı baş başa bırakır.\n\nEvliliğin sınırları ve yapısı üzerine konuşmaya başlarlar. Yosif geri döndüğünde ne olup bittiğini anlamak ister ve provokatif davranışlar ve sözlerle anlamaya çalışır.\n\nTam olarak istediğini alamayan Yosif planını daha detaylandırarak tekrar baş başa bırakır. Angel, Yosif’in anlattığı gibi Maria’ya yaklaşır fakat Maria geri çekilerek dostluğun değerini vurgular. İstediğini yine alamayan Yosif bir adım daha ileri gider ve son planını artık fiziksel bir koreografi şeklinde anlatır ve yapmasını ister.\n\nGerilimin arttığı bu sahnede Maria kontrolü eline alır ve Yosif ile Angel için beklenmedik bir sonu hazırlar. Erkek egosu, evlilik, dostluk, aşk, kıskançlık ve ihanetin iç içe geçtiği ironi rahatsız ederken hem de güldürmeye davet ediyor.",
-      "cast": [
-        "Mert Fırat",
-        "Öznur Serçeler",
-        "Çağlar Yalçınkaya"
-      ],
-      "castPhotos": {
-        "Mert Fırat": "https://b6s54eznn8xq.merlincdn.net/Uploads/People/86bd3887d2a1431ea200bb5c420cd69b.jpg",
-        "Öznur Serçeler": "https://b6s54eznn8xq.merlincdn.net/Uploads/People/320a3dc6-51e5-4fbd-bc2b-d98c263033a6.jpg",
-        "Çağlar Yalçınkaya": "https://b6s54eznn8xq.merlincdn.net/Uploads/People/a3216037-ec2b-41bb-b68e-98c4f7c7279d.jpg"
-      },
-      "director": "Kemal Aydoğan",
-      "genre": "Komedi",
-      "duration": "PT80M",
-      "ageLimit": "12+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/butun-cilginlar-sever-beni-202692115055cebd55077f284c2ea92bd460208bf32e.jpg"
-    },
-    {
-      "title": "99 Problem",
-      "days": [
-        "2026-12-06"
-      ],
-      "kind": "theatre",
-      "time": "20:00",
-      "venue": "Caddebostan Kültür Merkezi",
-      "hall": "A Salonu",
-      "area": "Kadıköy",
-      "price": "392 ₺",
-      "url": "https://biletinial.com/tr-tr/tiyatro/99-problem/18835599",
-      "availability": "available",
-      "source": "https://biletinial.com/tr-tr/tiyatro/99-problem",
-      "description": "99 Problem Tiyatro Oyunu\n\n“En güzeli de ne biliyor musun?\n\nHer şeyi yapabilirim hissi…\n\nAşk gibi…\n\nNe olacaksa şimdi olsun…\n\nKapıyı çalacağım…\n\nCevabı alacağım…\n\nEvet, teşekkürler.\n\nŞimdi havadan sudan konuşalım biraz, olur mu?”\n\nBir adam konuşuyor.\n\nKontrol onda sanıyorsun.\n\nDeğil.\n\nBu bir anlatı değil.\n\nKapı çalacak.\n\nCevap gelecek.\n\nHazır mısın?\n\n“Canlı ama tehlikeli.”\n\nCümleler hızlandıkça gerçek kayıyor, zemin sessizce çatlıyor. İnteraktif oyun seyircinin katkısıyla sürprizli bir şekilde yön değiştiriyor.",
-      "genre": "Dram, İnteraktif Oyun",
-      "ageLimit": "16+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/99-problem-20262262010132bc445b25124402492d09f7e144610a2.jpg"
-    },
-    {
-      "title": "Olağanüstü Bir Gece",
-      "days": [
-        "2026-12-06"
-      ],
-      "kind": "theatre",
-      "time": "20:00",
-      "venue": "Kadıköy Barış Manço Kültür Merkezi",
-      "hall": "Kültür Merkezi",
-      "area": "Kadıköy",
-      "price": "784 ₺",
-      "url": "https://biletinial.com/tr-tr/tiyatro/olaganustu-bir-gece/18863097",
-      "availability": "available",
-      "source": "https://biletinial.com/tr-tr/tiyatro/olaganustu-bir-gece",
-      "description": "Olağanüstü Bir Gece Tiyatro Oyunu\n\nBir gecede değişen bir hayatın hikâyesini anlatan bu özel oyun; insanın yalnızlığına, tutkularına, kaybettiklerine ve yeniden hissetme arzusuna çarpıcı bir şekilde ışık tutuyor. Stefan Zweig’ın zamansız anlatımı; sahnede kimi zaman duygusal, kimi zaman ironik, kimi zaman da şaşırtıcı derecede eğlenceli bir atmosfer yaratıyor.\n\nTek kişilik performansıyla Barbaros Uzunöner, seyirciyi sıradan bir gecenin içinde başlayan olağanüstü bir yolculuğa davet ediyor. İç dünyamızın karanlık ve tuhaf taraflarını aynı anda hissettiren bu oyun; hem düşündüren hem de güçlü bir sahne deneyimi yaşatan etkileyici bir tiyatro gecesi sunuyor.\n\nBazı geceler insanın hayatını değiştirir…\n\nBu gece onlardan biri olabilir.",
-      "cast": [
-        "Barbaros Uzunöner"
-      ],
-      "genre": "Dram",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/olaganustu-bir-gece-202651619482554a3b287ac9f4476abd2dae6becab8ee.jpg",
-      "director": "Barbaros Uzunöner"
-    },
-    {
-      "title": "Sesler - Salih Bademci",
-      "days": [
-        "2026-12-06"
-      ],
-      "kind": "theatre",
-      "time": "20:00",
-      "venue": "DasDas Ataşehir",
-      "area": "Ataşehir",
-      "price": "1.150 ₺",
-      "url": "https://biletinial.com/tr-tr/tiyatro/sesler-salih-bademci/18621108",
-      "availability": "available",
-      "source": "https://biletinial.com/tr-tr/tiyatro/sesler-salih-bademci",
-      "description": "Sesler - Salih Bademci Tiyatro Oyunu\n\nSahnede genç bir adam, bize özel bir ilgi alanından bahsediyor: sesler.\n\nDoğrudan bizimle konuşuyor. Sanki bir sunum yapar gibi.\n\nSahnenin merkezindeki uzun masa adeta teknik bir merkez gibi. Birtakım aletler, cihazlar, objeler, fotoğraflar, kayıtlar…\n\nSeslerin onun için nasıl bir etkiye sahip olduğundan bahsediyor.\n\nÇocukluğundan başlayarak, bu konudaki ilgisinin nasıl geliştiğini paylaşıyor bizimle.\n\nAnlattığı şeyler çok kişiselmiş gibi geliyor en başta.\n\nAma anlatı ilerledikçe, seslerin ortak hafızamızda ne kadar önemli bir yeri olduğunu fark ediyoruz.\n\nOnunla birlikte biz de işitiyoruz anlattığı sesleri. Sadece kulaklarımızla değil. Hafızamızla, duygularımızla, sezgilerimizle işitiyoruz.\n\nDaha önce hiç duymadığımız sesleri bile adeta \"hatırlıyoruz\".\n\nŞimdiki sesler, çocukluğumuzdaki sesler, yüzyıllar öncesinde var olmuş sesler. Hepsi birleşiyor, ayrışıyor, çarpışıyor, başkalaşıyor, birlikte bizi bir yolculuğa çıkarıyor.\n\nGenç adam, yaşadığı şehrin seslerinin peşine düşüyor, biz de onu takip ediyoruz.\n\nKişisel tarih, hep birlikte paylaştığımız ortak bir tarihe dönüşüyor.\n\nİşittiklerimiz sayesinde, unuttuklarımızla yüzleşiyoruz, kanıksadıklarımızı fark ediyoruz, yanından geçip gittiklerimizi dinliyoruz, . . .\n\nBir şehirle yeniden tanışıyoruz.",
-      "director": "Mehmet Birkiye",
-      "cast": [
-        "Salih Bademci"
-      ],
-      "castPhotos": {
-        "Salih Bademci": "https://b6s54eznn8xq.merlincdn.net/Uploads/People/7dd6c810-7d90-4672-8735-ef9da1d9025f.jpg"
-      },
-      "genre": "Anlatı",
-      "ageLimit": "8+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/sesler-salih-bademci-202596142029591985ab928422196f27959cbddfb8a.jpg"
-    },
-    {
       "title": "Bu Hikaye Senden Uzun Osman",
       "days": [
         "2026-12-06"
@@ -317,7 +260,8 @@
       "genre": "Dram",
       "duration": "PT80M",
       "ageLimit": "12+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/bu-hikaye-senden-uzun-osman-20261261503541ded16149524800894ad9eff23f0a5d.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/bu-hikaye-senden-uzun-osman-20261261503541ded16149524800894ad9eff23f0a5d.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/bu-hikye-senden-uzun-osman"
     },
     {
       "title": "Kadıköy Komedi Gecesi",
@@ -364,7 +308,8 @@
       "director": "Vahap Şen, Kıvanç Erdoğan",
       "genre": "Kara Komedi",
       "ageLimit": "16+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/kayip-el-20261051124633dcb02effa1409099c2614e5044bfd6.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/kayip-el-20261051124633dcb02effa1409099c2614e5044bfd6.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/kayip-el-2"
     },
     {
       "title": "Oradan Bakınca Mutluyuz",
@@ -392,7 +337,8 @@
       "director": "Özen Yula",
       "genre": "Komedi",
       "ageLimit": "12+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/oradan-bakinca-mutluyuz-20261123202116aef6c49ee91e4b8cb797be9c93d51568.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/oradan-bakinca-mutluyuz-20261123202116aef6c49ee91e4b8cb797be9c93d51568.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/oradan-bakinca-mutluyuz"
     },
     {
       "days": [
@@ -1273,7 +1219,10 @@
       "genre": "Komedi, Trajedi, Dram",
       "duration": "PT80M",
       "ageLimit": "15+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/herkes-kocama-benziyor-20261012152825432ae0f7b7944c2597c17a47ebb20ead.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/herkes-kocama-benziyor-20261012152825432ae0f7b7944c2597c17a47ebb20ead.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/herkes-kocama-benziyor-1",
+      "tiyatrolarRating": 8.6,
+      "tiyatrolarVotes": 1481
     },
     {
       "title": "Olağanüstü Bir Gece",
@@ -1295,7 +1244,8 @@
       ],
       "genre": "Dram",
       "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/olaganustu-bir-gece-202651619482554a3b287ac9f4476abd2dae6becab8ee.jpg",
-      "director": "Barbaros Uzunöner"
+      "director": "Barbaros Uzunöner",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/olaganustu-bir-gece"
     },
     {
       "title": "Özel Bir Rica",
@@ -1326,7 +1276,10 @@
       "genre": "Komedi",
       "duration": "PT75M",
       "ageLimit": "12+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/ozel-bir-rica-20269301314258603391089d7481da6570cae6e64db78.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/ozel-bir-rica-20269301314258603391089d7481da6570cae6e64db78.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/ozel-bir-rica",
+      "tiyatrolarRating": 8.3,
+      "tiyatrolarVotes": 15
     },
     {
       "days": [
@@ -2097,7 +2050,10 @@
       "genre": "Dram",
       "duration": "PT70M",
       "ageLimit": "16+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/52-hertz-20261015161429c55bfc99f843458698f00efbf1371632.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/52-hertz-20261015161429c55bfc99f843458698f00efbf1371632.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/hertz-52",
+      "tiyatrolarRating": 6.8,
+      "tiyatrolarVotes": 35
     },
     {
       "title": "Bozkır - Payidar Muhtar",
@@ -2121,7 +2077,10 @@
         "Doğukan Polat": "https://b6s54eznn8xq.merlincdn.net/Uploads/People/1bbca793-f5e7-4723-b3c8-f15d6af34c5e.jpg"
       },
       "genre": "Komedi",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/bozkir-20264181931165fdffe0771e047c492d8f3f3159870a6.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/bozkir-20264181931165fdffe0771e047c492d8f3f3159870a6.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/bozkir",
+      "tiyatrolarRating": 7.3,
+      "tiyatrolarVotes": 23
     },
     {
       "title": "Dışarıda Hiçbir Şey Var! \"Bir Yaşama Sanatı Gösterisi\"",
@@ -2177,7 +2136,8 @@
       "director": "Vahap Şen, Kıvanç Erdoğan",
       "genre": "Kara Komedi",
       "ageLimit": "16+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/kayip-el-20261051124633dcb02effa1409099c2614e5044bfd6.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/kayip-el-20261051124633dcb02effa1409099c2614e5044bfd6.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/kayip-el-2"
     },
     {
       "title": "Stand up Kadıköy Açık Mikrofon Gecesi",
@@ -2935,7 +2895,10 @@
       "genre": "Komedi",
       "duration": "PT80M",
       "ageLimit": "6+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/hirsizlar-2026106145254621a2fd1d5964dc5ab92106bcc07483f.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/hirsizlar-2026106145254621a2fd1d5964dc5ab92106bcc07483f.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/hirsizlar",
+      "tiyatrolarRating": 7.5,
+      "tiyatrolarVotes": 35
     },
     {
       "title": "Kayıp El",
@@ -2964,7 +2927,8 @@
       "director": "Vahap Şen, Kıvanç Erdoğan",
       "genre": "Kara Komedi",
       "ageLimit": "16+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/kayip-el-20261051124633dcb02effa1409099c2614e5044bfd6.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/kayip-el-20261051124633dcb02effa1409099c2614e5044bfd6.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/kayip-el-2"
     },
     {
       "title": "Nilgün Belgün Aşk ve Komedi",
@@ -3042,7 +3006,10 @@
       "genre": "Komedi",
       "duration": "PT120M",
       "ageLimit": "13+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/zengin-mutfagi-2021123011125.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/zengin-mutfagi-2021123011125.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/zengin-mutfagi-1",
+      "tiyatrolarRating": 7.7,
+      "tiyatrolarVotes": 1311
     },
     {
       "title": "Berk Karan Stand Up",
@@ -3767,7 +3734,10 @@
         "Erdi Güçlü"
       ],
       "genre": "Dram",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/uzun-mesafe-kosucusunun-yalnizligi-2026428153722694224b1d0274664ba5be15108d10671.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/uzun-mesafe-kosucusunun-yalnizligi-2026428153722694224b1d0274664ba5be15108d10671.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/uzun-mesafe-kosucusunun-yalnizligi",
+      "tiyatrolarRating": 8.1,
+      "tiyatrolarVotes": 27
     },
     {
       "days": [
@@ -3849,7 +3819,10 @@
       "genre": "Dram",
       "duration": "PT80M",
       "ageLimit": "12+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/ben-fidel-202652316315308c497048d0747e38d0f900291ca770b.jpeg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/ben-fidel-202652316315308c497048d0747e38d0f900291ca770b.jpeg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/ben-fidel",
+      "tiyatrolarRating": 8.7,
+      "tiyatrolarVotes": 26
     },
     {
       "title": "Kadıköy Komedi Gecesi",
@@ -3895,7 +3868,8 @@
       "genre": "Dram",
       "duration": "PT105M",
       "ageLimit": "18+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/babami-kim-oldurdu-2023218162015.jpeg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/babami-kim-oldurdu-2023218162015.jpeg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/babami-kim-oldurdu"
     },
     {
       "days": [
@@ -3975,7 +3949,10 @@
         "Fatih Koyunoğlu",
         "Özge Özberk",
         "Barış Yıldız"
-      ]
+      ],
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/dus-payi",
+      "tiyatrolarRating": 8.1,
+      "tiyatrolarVotes": 54
     },
     {
       "title": "Karmakarışık",
@@ -4049,7 +4026,10 @@
       "genre": "Kara Komedi",
       "duration": "PT120M",
       "ageLimit": "8+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/profesyonel-tiyatro-oyunu-20269111349204c9ae71138ac4da0bad0c832ad71c8a8.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/profesyonel-tiyatro-oyunu-20269111349204c9ae71138ac4da0bad0c832ad71c8a8.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/profesyonel-3",
+      "tiyatrolarRating": 8.8,
+      "tiyatrolarVotes": 60
     },
     {
       "title": "Stand Up Kadıköy Komedi Gecesi",
@@ -4239,7 +4219,8 @@
       ],
       "director": "Özlem Erkan",
       "genre": "Dram",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/bir-delinin-hatira-defteri-tiyatro-dairesi-20261062029599db703e74f954eb2b94dfd89bac81ccd.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/bir-delinin-hatira-defteri-tiyatro-dairesi-20261062029599db703e74f954eb2b94dfd89bac81ccd.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/bir-delinin-hatira-defteri-11"
     },
     {
       "title": "Bulaşıkçılar",
@@ -4271,7 +4252,10 @@
       },
       "genre": "Kara Komedi",
       "ageLimit": "9+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/bulasikcilar-20261141041755ee9ca384dd4bc6bcc18963480e7d3c.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/bulasikcilar-20261141041755ee9ca384dd4bc6bcc18963480e7d3c.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/bulasikcilar-2",
+      "tiyatrolarRating": 6.7,
+      "tiyatrolarVotes": 123
     },
     {
       "title": "Çiftler Çiftler",
@@ -4353,7 +4337,10 @@
       "genre": "Dram",
       "duration": "PT80M",
       "ageLimit": "18+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/suruklenmis-20262201013255f464db597504bf3ad4cebb7c8623288.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/suruklenmis-20262201013255f464db597504bf3ad4cebb7c8623288.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/suruklenmis",
+      "tiyatrolarRating": 7.5,
+      "tiyatrolarVotes": 156
     },
     {
       "title": "Şirreti Evcilleştirmek",
@@ -4421,7 +4408,10 @@
       "genre": "Dram",
       "duration": "PT75M",
       "ageLimit": "12+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/yerma-tiyatro-2026312135323088146a40d90409591701e72423cf1e8.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/yerma-tiyatro-2026312135323088146a40d90409591701e72423cf1e8.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/yerma",
+      "tiyatrolarRating": 7.7,
+      "tiyatrolarVotes": 58
     },
     {
       "title": "Kadıköy Komedi Gecesi",
@@ -4596,7 +4586,8 @@
       "cast": [
         "Elif Uçar",
         "Özlem Nişancı"
-      ]
+      ],
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/daga-kusen-tavsan"
     },
     {
       "title": "Burak Onurlu Oyunlu Şarkılar Çocuk Konseri",
@@ -4844,7 +4835,10 @@
       "genre": "Trajedi, Dram",
       "duration": "PT80M",
       "ageLimit": "12+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/evlilikte-ufak-tefek-cinayetler-aysa-202582815335bb8692fb95974464b9f68e0095f62f9e.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/evlilikte-ufak-tefek-cinayetler-aysa-202582815335bb8692fb95974464b9f68e0095f62f9e.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/evlilikte-ufak-tefek-cinayetler-3",
+      "tiyatrolarRating": 7.3,
+      "tiyatrolarVotes": 46
     },
     {
       "title": "Geceyarısı Hayaleti",
@@ -4877,7 +4871,8 @@
       },
       "genre": "Gerilim",
       "ageLimit": "13+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/geceyarisi-hayaleti-20261027225546c292a119b48485d8f6084ff47e622c3.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/geceyarisi-hayaleti-20261027225546c292a119b48485d8f6084ff47e622c3.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/geceyarisi-hayaleti"
     },
     {
       "title": "Hype Pro vs Freak Impro: Tarafını Seç",
@@ -4915,7 +4910,8 @@
       "genre": "Komedi",
       "duration": "PT75M",
       "ageLimit": "16+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/kaydirmali-asklar-20264241546508b3c8c9a237b4ee887a25bc1001aec41.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/kaydirmali-asklar-20264241546508b3c8c9a237b4ee887a25bc1001aec41.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/kaydirmali-asklar"
     },
     {
       "title": "Şirreti Evcilleştirmek",
@@ -5026,7 +5022,8 @@
       "genre": "İnteraktif Çocuk Oyunu",
       "duration": "PT40M",
       "ageLimit": "4+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/bir-sesin-pesinde-202610113572335006e08262b4f7c8285683b81b68a57.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/bir-sesin-pesinde-202610113572335006e08262b4f7c8285683b81b68a57.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/bir-sesin-pesinde"
     },
     {
       "days": [
@@ -5119,7 +5116,8 @@
       "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/konusan-resim-20261024144139092e2b2d50a4641ac6e4d03ea239ccb.jpg",
       "cast": [
         "Ahmet İren Yağmur Arıkan"
-      ]
+      ],
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/konusan-resim"
     },
     {
       "title": "Bir Sesin Peşinde",
@@ -5150,7 +5148,8 @@
       "genre": "İnteraktif Çocuk Oyunu",
       "duration": "PT40M",
       "ageLimit": "4+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/bir-sesin-pesinde-202610113572335006e08262b4f7c8285683b81b68a57.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/bir-sesin-pesinde-202610113572335006e08262b4f7c8285683b81b68a57.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/bir-sesin-pesinde"
     },
     {
       "title": "Mars'a Yolculuk",
@@ -5311,7 +5310,8 @@
       },
       "genre": "Gerilim",
       "ageLimit": "13+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/geceyarisi-hayaleti-20261027225546c292a119b48485d8f6084ff47e622c3.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/geceyarisi-hayaleti-20261027225546c292a119b48485d8f6084ff47e622c3.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/geceyarisi-hayaleti"
     },
     {
       "days": [
@@ -5360,7 +5360,8 @@
       "genre": "Komedi",
       "duration": "PT110M",
       "ageLimit": "13+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/ask-hikayen-dusmus-20221228185351.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/ask-hikayen-dusmus-20221228185351.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/ask-hikayen-dusmus"
     },
     {
       "title": "Kadıköy Falan Stand Up Gecesi",
@@ -5423,7 +5424,10 @@
       },
       "genre": "Stand up",
       "duration": "PT90M",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/ozgur-turhan-yepyenisi-2026130175056babb6b85a98147238ce997fcc8092e0f.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/ozgur-turhan-yepyenisi-2026130175056babb6b85a98147238ce997fcc8092e0f.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/ozgur-turhan-yepyenisi",
+      "tiyatrolarRating": 9.1,
+      "tiyatrolarVotes": 15
     },
     {
       "title": "Pınar Fidan Stand Up",
@@ -5547,7 +5551,8 @@
       "genre": "Kara Komedi",
       "duration": "PT90M",
       "ageLimit": "18+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/diksin-buyuk-sans-202498101341861bfccbb7c7484ebb67536d75d15efc.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/diksin-buyuk-sans-202498101341861bfccbb7c7484ebb67536d75d15efc.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/diksin-buyuk-sans"
     },
     {
       "title": "Eşyanın Tabiatı",
@@ -5576,7 +5581,10 @@
       "genre": "Kara Komedi",
       "duration": "PT60M",
       "ageLimit": "15+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/esyanin-tabiati-202510210135916acb8c53ba488689a81fba566cb765.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/esyanin-tabiati-202510210135916acb8c53ba488689a81fba566cb765.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/esyanin-tabiati",
+      "tiyatrolarRating": 6.1,
+      "tiyatrolarVotes": 85
     },
     {
       "title": "İlker Ayrık’la Gerçekler Acıdır",
@@ -5602,7 +5610,8 @@
       "genre": "Komedi",
       "duration": "PT120M",
       "ageLimit": "18+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/ilker-ayrikla-gercekler-acidir-202611513419b614ad82bb1d4c6f9e257f7cec55f19c.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/ilker-ayrikla-gercekler-acidir-202611513419b614ad82bb1d4c6f9e257f7cec55f19c.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/ilker-ayrikla-gercekler-acidir"
     },
     {
       "title": "Kirli Sepeti",
@@ -5629,7 +5638,10 @@
         "Aziz Aslan": "https://b6s54eznn8xq.merlincdn.net/Uploads/People/68e4fb1427844d5e82f25a3a77dd63f5.jpg"
       },
       "genre": "Komedi",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/kirli-sepeti-2025101415171a96fe4c71ff34696aa6571b71897a834.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/kirli-sepeti-2025101415171a96fe4c71ff34696aa6571b71897a834.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/kirli-sepeti",
+      "tiyatrolarRating": 6.6,
+      "tiyatrolarVotes": 21
     },
     {
       "title": "Özel Hayatlar",
@@ -5661,7 +5673,8 @@
       "genre": "Romantik Komedi",
       "duration": "PT100M",
       "ageLimit": "12+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/ozel-hayatlar-2026123162159f62a921f07134528beebfdc79ff7031c.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/ozel-hayatlar-2026123162159f62a921f07134528beebfdc79ff7031c.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/ozel-hayatlar-1"
     },
     {
       "title": "Teklif",
@@ -5688,7 +5701,8 @@
         "Rüştü Onur Atilla": "https://b6s54eznn8xq.merlincdn.net/Uploads/People/1fc04834-263f-44a8-937c-08fc7bf958d1.jpg"
       },
       "genre": "Komedi, Gerilim, Gizem",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/teklif-2026111813940a1ceabcc6b04fa49488c383599a2a0f.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/teklif-2026111813940a1ceabcc6b04fa49488c383599a2a0f.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/teklif-1"
     },
     {
       "days": [
@@ -5782,7 +5796,8 @@
       "genre": "Kara Komedi, İnteraktif Oyun",
       "duration": "PT70M",
       "ageLimit": "16+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/basarisiz-tiyatro-oyunu-20261113105737861d8a0c75d24faa88e0f4d585f8f196.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/basarisiz-tiyatro-oyunu-20261113105737861d8a0c75d24faa88e0f4d585f8f196.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/basarisiz"
     },
     {
       "title": "Alper Kul - Çok Tatlı Bi Hikaye",
@@ -5822,7 +5837,8 @@
       "genre": "Komedi",
       "duration": "PT65M",
       "ageLimit": "16+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/her-seyden-once-hicbir-yerde-2026918141813a5298da3ae824c4d89366c85d15b9b26.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/her-seyden-once-hicbir-yerde-2026918141813a5298da3ae824c4d89366c85d15b9b26.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/her-seyden-once-hicbir-yerde"
     },
     {
       "title": "Hizmetçiler",
@@ -5851,7 +5867,8 @@
       "genre": "Dram",
       "duration": "PT85M",
       "ageLimit": "15+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/hizmetciler-202542163235a68f95e8c0d4b28904ac177870d0f47.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/hizmetciler-202542163235a68f95e8c0d4b28904ac177870d0f47.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/hizmetciler-7"
     },
     {
       "title": "Kuyucaklı Yusuf",
@@ -5877,7 +5894,8 @@
       "genre": "Dram",
       "duration": "PT70M",
       "ageLimit": "10+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/kuyucakli-yusuf-entropi-sirius-2026121142310f54b78416beb4091b964921143eb8626.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/kuyucakli-yusuf-entropi-sirius-2026121142310f54b78416beb4091b964921143eb8626.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/kuyucakli-yusuf-3"
     },
     {
       "title": "Nilgün Belgün Aşk ve Komedi",
@@ -6047,7 +6065,8 @@
       "genre": "Trajedi",
       "duration": "PT100M",
       "ageLimit": "16+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/macbeth-moda-sahnesi-202411410643d923fcd44fac4dc98898eb737709422e.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/macbeth-moda-sahnesi-202411410643d923fcd44fac4dc98898eb737709422e.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/macbeth-9"
     },
     {
       "title": "Pişman Olmazsın.com",
@@ -6098,7 +6117,10 @@
       },
       "director": "İrfan Kangı",
       "genre": "Komedi",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/ruh-salatasi-202682711429e09fb8f894e4044b83cdabda8864ff3.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/ruh-salatasi-202682711429e09fb8f894e4044b83cdabda8864ff3.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/ruh-salatasi",
+      "tiyatrolarRating": 7.7,
+      "tiyatrolarVotes": 11
     },
     {
       "title": "Sanatçısı Belirsiz",
@@ -6163,7 +6185,8 @@
       "genre": "Psikolojik Dram",
       "duration": "PT110M",
       "ageLimit": "13+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/ucurtmanin-kuyrugu-tiyatro-oyunu-20261011134227bf845dc27e1b4c138f741f1a6b370bae.png"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/ucurtmanin-kuyrugu-tiyatro-oyunu-20261011134227bf845dc27e1b4c138f741f1a6b370bae.png",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/ucurtmanin-kuyrugu-5"
     },
     {
       "days": [
@@ -6282,7 +6305,8 @@
       "genre": "Dram",
       "duration": "PT60M",
       "ageLimit": "18+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/bluescat-2026514917264a31e4b9100f4077b472e30d19106df8.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/bluescat-2026514917264a31e4b9100f4077b472e30d19106df8.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/bluescat"
     },
     {
       "title": "Geceyarısı Hayaleti",
@@ -6315,7 +6339,8 @@
       },
       "genre": "Gerilim",
       "ageLimit": "13+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/geceyarisi-hayaleti-20261027225546c292a119b48485d8f6084ff47e622c3.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/geceyarisi-hayaleti-20261027225546c292a119b48485d8f6084ff47e622c3.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/geceyarisi-hayaleti"
     },
     {
       "title": "Hadi Öldürsene Canikom",
@@ -6346,7 +6371,10 @@
       "genre": "Komedi",
       "duration": "PT70M",
       "ageLimit": "13+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/hadi-oldursene-canikom-tiyatro-oyunu-2026316125547374f54101b3c4bad8ba9d90340df019c.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/hadi-oldursene-canikom-tiyatro-oyunu-2026316125547374f54101b3c4bad8ba9d90340df019c.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/hadi-oldursene-canikom-5",
+      "tiyatrolarRating": 7.6,
+      "tiyatrolarVotes": 42
     },
     {
       "title": "Simyacı",
@@ -6374,7 +6402,10 @@
       "genre": "Fantastik",
       "duration": "PT75M",
       "ageLimit": "10+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/simyaci-202699211135cf1a1ccc002b4ac08c5952014149af2d.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/simyaci-202699211135cf1a1ccc002b4ac08c5952014149af2d.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/simyaci-1",
+      "tiyatrolarRating": 3.5,
+      "tiyatrolarVotes": 17
     },
     {
       "title": "Stand Up Kadıköy Komedi Gecesi",
@@ -6418,7 +6449,10 @@
       "director": "Yiğit Sertdemir",
       "genre": "Dram",
       "duration": "PT80M",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/uykusuz-bir-ruya-salim-20261061339278e4a4fba9b3341b5a0cd8e14f33e1316.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/uykusuz-bir-ruya-salim-20261061339278e4a4fba9b3341b5a0cd8e14f33e1316.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/uykusuz-bir-ruya-salim",
+      "tiyatrolarRating": 7.6,
+      "tiyatrolarVotes": 584
     },
     {
       "title": "Kukla Kabare - Canlı Show",
@@ -6593,7 +6627,8 @@
       "genre": "Kara Komedi",
       "duration": "PT70M",
       "ageLimit": "16+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/herkes-farkli-olur-2026120154136acef332df28142c2b8eb77312c344b5b.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/herkes-farkli-olur-2026120154136acef332df28142c2b8eb77312c344b5b.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/herkes-farkli-olur"
     },
     {
       "title": "Doğu Ekspresinde Cinayet",
@@ -6643,7 +6678,10 @@
       "genre": "Polisiye",
       "duration": "PT120M",
       "ageLimit": "13+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/dogu-ekspresinde-cinayet-2026828173908ecb8a69230248f5a162a9303eaa8c14.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/dogu-ekspresinde-cinayet-2026828173908ecb8a69230248f5a162a9303eaa8c14.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/dogu-ekspresinde-cinayet",
+      "tiyatrolarRating": 8.1,
+      "tiyatrolarVotes": 140
     },
     {
       "title": "Hayri Fitler",
@@ -6669,7 +6707,10 @@
       "genre": "Komedi",
       "duration": "PT110M",
       "ageLimit": "16+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/hayri-fitler-202683104657862b57cde09e4aae9568c45a0daa9d27.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/hayri-fitler-202683104657862b57cde09e4aae9568c45a0daa9d27.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/hayri-fitler-2",
+      "tiyatrolarRating": 9.7,
+      "tiyatrolarVotes": 28
     },
     {
       "title": "Kaç Baba Kaç",
@@ -6713,7 +6754,10 @@
       "genre": "Komedi",
       "duration": "PT130M",
       "ageLimit": "12+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/kac-baba-kac-tiyatro-oyunu-2026928172033eaddd9889468416d8fa1a890a82a072a.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/kac-baba-kac-tiyatro-oyunu-2026928172033eaddd9889468416d8fa1a890a82a072a.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/kac-baba-kac-1",
+      "tiyatrolarRating": 7.5,
+      "tiyatrolarVotes": 73
     },
     {
       "title": "Konken Partisi",
@@ -6742,7 +6786,10 @@
       "genre": "Komedi",
       "duration": "PT100M",
       "ageLimit": "12+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/konken-partisi-20251223174318630f035dbd444a9eac72dcee7a3a5fbb.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/konken-partisi-20251223174318630f035dbd444a9eac72dcee7a3a5fbb.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/konken-partisi",
+      "tiyatrolarRating": 7.7,
+      "tiyatrolarVotes": 60
     },
     {
       "title": "Kadıköy Komedi Gecesi",
@@ -6946,7 +6993,8 @@
       "genre": "Çocuk Müzikali",
       "duration": "PT60M",
       "ageLimit": "3+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/jingle-bells-yeni-yil-muzikali-2025251530407639396c922f49d391b4783973e1c3e5.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/jingle-bells-yeni-yil-muzikali-2025251530407639396c922f49d391b4783973e1c3e5.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/jingle-bells-yeni-yil-muzikali"
     },
     {
       "title": "Veda Baladı",
@@ -6969,7 +7017,8 @@
       "genre": "Trajedi",
       "duration": "PT80M",
       "ageLimit": "13+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/veda-baladi-tiyatro-oyunu-2025105192931e5be1949ccdf49c0bd264906341ab9b7.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/veda-baladi-tiyatro-oyunu-2025105192931e5be1949ccdf49c0bd264906341ab9b7.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/veda-baladi"
     },
     {
       "title": "Burak Ekinci Stand Up",
@@ -7055,7 +7104,10 @@
       "genre": "Polisiye",
       "duration": "PT120M",
       "ageLimit": "13+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/dogu-ekspresinde-cinayet-2026828173908ecb8a69230248f5a162a9303eaa8c14.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/dogu-ekspresinde-cinayet-2026828173908ecb8a69230248f5a162a9303eaa8c14.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/dogu-ekspresinde-cinayet",
+      "tiyatrolarRating": 8.1,
+      "tiyatrolarVotes": 140
     },
     {
       "title": "Meçhul Paşa",
@@ -7085,7 +7137,8 @@
       "genre": "Komedi, Dram",
       "duration": "PT120M",
       "ageLimit": "12+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/b94518d8b24145bfb3b5c41420674c9d.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/b94518d8b24145bfb3b5c41420674c9d.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/mechul-pasa-1"
     },
     {
       "title": "Takıntılar",
@@ -7108,7 +7161,8 @@
       "director": "Burçhan Göze",
       "genre": "Müzikli Oyun",
       "duration": "PT110M",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/takintilar-2026918151539c4dea49f33104451afb10e407720cb3d.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/takintilar-2026918151539c4dea49f33104451afb10e407720cb3d.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/takintilar-1"
     },
     {
       "title": "Kadıköy Komedi Gecesi",
@@ -7330,7 +7384,10 @@
       "director": "Kemal Aydoğan",
       "genre": "Dram",
       "ageLimit": "18+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/ortbas-20261131794e21a75c779c949d781615ca1e0c57439.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/ortbas-20261131794e21a75c779c949d781615ca1e0c57439.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/ortbas",
+      "tiyatrolarRating": 4.9,
+      "tiyatrolarVotes": 16
     },
     {
       "title": "Swans",
@@ -7407,7 +7464,10 @@
       "genre": "Polisiye",
       "duration": "PT120M",
       "ageLimit": "13+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/dogu-ekspresinde-cinayet-2026828173908ecb8a69230248f5a162a9303eaa8c14.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/dogu-ekspresinde-cinayet-2026828173908ecb8a69230248f5a162a9303eaa8c14.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/dogu-ekspresinde-cinayet",
+      "tiyatrolarRating": 8.1,
+      "tiyatrolarVotes": 140
     },
     {
       "title": "Sandalyeler",
@@ -7435,7 +7495,8 @@
       "genre": "Absürt",
       "duration": "PT60M",
       "ageLimit": "13+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/sandalyeler-20268251133368cb307c6174d4e109d50836ef709d19b.png"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/sandalyeler-20268251133368cb307c6174d4e109d50836ef709d19b.png",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/sandalyeler"
     },
     {
       "title": "İsmail Nuri - Stand Up (Yeni Gösteri)",
@@ -7586,7 +7647,10 @@
       "director": "Kemal Aydoğan",
       "genre": "Dram",
       "ageLimit": "18+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/ortbas-20261131794e21a75c779c949d781615ca1e0c57439.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/ortbas-20261131794e21a75c779c949d781615ca1e0c57439.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/ortbas",
+      "tiyatrolarRating": 4.9,
+      "tiyatrolarVotes": 16
     },
     {
       "title": "Düş Payı",
@@ -7612,7 +7676,10 @@
         "Fatih Koyunoğlu",
         "Özge Özberk",
         "Barış Yıldız"
-      ]
+      ],
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/dus-payi",
+      "tiyatrolarRating": 8.1,
+      "tiyatrolarVotes": 54
     },
     {
       "title": "Kadıköy Komedi Gecesi",
@@ -7741,7 +7808,8 @@
       "director": "Ömer İvedi",
       "genre": "Dram",
       "duration": "PT50M",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/woyzeck-tiyatro-oyunu-202692410305836a5062ee82348259305aac2a0707a9b.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/woyzeck-tiyatro-oyunu-202692410305836a5062ee82348259305aac2a0707a9b.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/woyzeck-4"
     },
     {
       "title": "Her Şey Biraz Yalan",
@@ -7772,7 +7840,10 @@
       "genre": "Kara Komedi",
       "duration": "PT90M",
       "ageLimit": "16+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/her-sey-biraz-yalan-202610151341335a4129452afc4eacb3158f28d4bde59a.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/her-sey-biraz-yalan-202610151341335a4129452afc4eacb3158f28d4bde59a.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/her-sey-biraz-yalan",
+      "tiyatrolarRating": 8.6,
+      "tiyatrolarVotes": 12
     },
     {
       "title": "Herkes Kocama Benziyor",
@@ -7799,7 +7870,10 @@
       "genre": "Komedi, Trajedi, Dram",
       "duration": "PT80M",
       "ageLimit": "15+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/herkes-kocama-benziyor-20261012152825432ae0f7b7944c2597c17a47ebb20ead.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/herkes-kocama-benziyor-20261012152825432ae0f7b7944c2597c17a47ebb20ead.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/herkes-kocama-benziyor-1",
+      "tiyatrolarRating": 8.6,
+      "tiyatrolarVotes": 1481
     },
     {
       "title": "Soytarılar",
@@ -7832,7 +7906,8 @@
       "genre": "Komedi",
       "duration": "PT75M",
       "ageLimit": "10+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/soytarilar-tiyatro-oyunu-20266162022662bb99a45fc14c8a8ed3063f63cb5fb8.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/soytarilar-tiyatro-oyunu-20266162022662bb99a45fc14c8a8ed3063f63cb5fb8.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/soytarilar-3"
     },
     {
       "title": "Cantada Duo",
@@ -7992,7 +8067,8 @@
       "genre": "Komedi, Stand up",
       "duration": "PT75M",
       "ageLimit": "16+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/ali-congun-adliye-cayi-stand-up-20261125165231a6af01ad87b64a7086a57fa88b573856.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/ali-congun-adliye-cayi-stand-up-20261125165231a6af01ad87b64a7086a57fa88b573856.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/ali-congun-adliye-cayi-stand-up"
     },
     {
       "title": "Ali Poyrazoğlu 'Şıngır Şıngır Beyoğlu",
@@ -8047,7 +8123,10 @@
       "genre": "Komedi",
       "duration": "PT100M",
       "ageLimit": "12+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/konken-partisi-20251223174318630f035dbd444a9eac72dcee7a3a5fbb.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/konken-partisi-20251223174318630f035dbd444a9eac72dcee7a3a5fbb.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/konken-partisi",
+      "tiyatrolarRating": 7.7,
+      "tiyatrolarVotes": 60
     },
     {
       "title": "Stand up Kadıköy Açık Mikrofon Gecesi",
@@ -8097,7 +8176,10 @@
       "genre": "Kara Komedi",
       "duration": "PT90M",
       "ageLimit": "12+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/veda-yemegi-20261161338426d092be005474ad088fd7bbd233684ee.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/veda-yemegi-20261161338426d092be005474ad088fd7bbd233684ee.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/veda-yemegi-1",
+      "tiyatrolarRating": 8,
+      "tiyatrolarVotes": 92
     },
     {
       "days": [
@@ -8191,7 +8273,10 @@
       "genre": "Performatif Tiyatro",
       "duration": "PT65M",
       "ageLimit": "16+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/on-ikinci-ev-202321816542.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/on-ikinci-ev-202321816542.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/on-ikinci-ev",
+      "tiyatrolarRating": 8,
+      "tiyatrolarVotes": 103
     },
     {
       "title": "Başarısız",
@@ -8214,7 +8299,8 @@
       "genre": "Kara Komedi, İnteraktif Oyun",
       "duration": "PT70M",
       "ageLimit": "16+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/basarisiz-tiyatro-oyunu-20261113105737861d8a0c75d24faa88e0f4d585f8f196.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/basarisiz-tiyatro-oyunu-20261113105737861d8a0c75d24faa88e0f4d585f8f196.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/basarisiz"
     },
     {
       "title": "Anadolu Ateşi",
@@ -8238,7 +8324,10 @@
       },
       "genre": "Dans Gösterisi",
       "ageLimit": "6+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/anadolu-atesi-2025328114736b73d28381c3547138dca3f91485d01b6.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/anadolu-atesi-2025328114736b73d28381c3547138dca3f91485d01b6.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/anadolu-atesi",
+      "tiyatrolarRating": 7.9,
+      "tiyatrolarVotes": 76
     },
     {
       "title": "Anlatanadam",
@@ -8298,7 +8387,10 @@
       "director": "Muharrem Özcan",
       "genre": "Dram",
       "ageLimit": "12+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/baba-aysa-202673014265680148d61d474689bae9163567373fee.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/baba-aysa-202673014265680148d61d474689bae9163567373fee.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/baba-6",
+      "tiyatrolarRating": 8.8,
+      "tiyatrolarVotes": 516
     },
     {
       "title": "Celile (Nazım Hikmet'in Annesi)",
@@ -8351,7 +8443,10 @@
       "genre": "Stand up",
       "duration": "PT75M",
       "ageLimit": "18+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/seda-yuz-stand-up-20241228153248309f96d1cae94bae9ebd34a5726748cb.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/seda-yuz-stand-up-20241228153248309f96d1cae94bae9ebd34a5726748cb.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/seda-yuz-stand-up",
+      "tiyatrolarRating": 8.1,
+      "tiyatrolarVotes": 54
     },
     {
       "title": "Seyfi Bey",
@@ -8378,7 +8473,10 @@
       "genre": "Dram",
       "duration": "PT90M",
       "ageLimit": "16+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/seyfi-bey-20249111416500c1c3ece25f9464a878ca70fc2e325be.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/seyfi-bey-20249111416500c1c3ece25f9464a878ca70fc2e325be.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/seyfi-bey",
+      "tiyatrolarRating": 7.5,
+      "tiyatrolarVotes": 203
     },
     {
       "title": "Stand up Kadıköy Açık Mikrofon Gecesi",
@@ -8426,7 +8524,10 @@
       "genre": "Dram",
       "duration": "PT80M",
       "ageLimit": "18+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/suruklenmis-20262201013255f464db597504bf3ad4cebb7c8623288.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/suruklenmis-20262201013255f464db597504bf3ad4cebb7c8623288.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/suruklenmis",
+      "tiyatrolarRating": 7.5,
+      "tiyatrolarVotes": 156
     },
     {
       "title": "Zeytinyağlı Yaprak Sarması",
@@ -8453,7 +8554,10 @@
       "genre": "Dram, Tek Kişilik Oyun",
       "duration": "PT75M",
       "ageLimit": "13+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/zeytinyagli-yaprak-sarmasi-202510519145a728252710204dca855a7ffe9c2af99f.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/zeytinyagli-yaprak-sarmasi-202510519145a728252710204dca855a7ffe9c2af99f.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/zeytinyagli-yaprak-sarmasi",
+      "tiyatrolarRating": 7.2,
+      "tiyatrolarVotes": 47
     },
     {
       "days": [
@@ -8603,7 +8707,10 @@
       "director": "Muharrem Özcan",
       "genre": "Dram",
       "ageLimit": "12+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/baba-aysa-202673014265680148d61d474689bae9163567373fee.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/baba-aysa-202673014265680148d61d474689bae9163567373fee.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/baba-6",
+      "tiyatrolarRating": 8.8,
+      "tiyatrolarVotes": 516
     },
     {
       "title": "Othello",
@@ -8641,7 +8748,8 @@
       "genre": "Trajedi",
       "duration": "PT140M",
       "ageLimit": "12+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/othello-202495131465d1eb48411014420930f8465e7464672.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/othello-202495131465d1eb48411014420930f8465e7464672.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/othello-5"
     },
     {
       "title": "Stand Up Kadıköy Komedi Gecesi",
@@ -8787,7 +8895,8 @@
       "genre": "Psikolojik Dram",
       "duration": "PT60M",
       "ageLimit": "13+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/aydede-2026427173638706b07a2a3454ef0b7179d2cadeba32e.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/aydede-2026427173638706b07a2a3454ef0b7179d2cadeba32e.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/aydede"
     },
     {
       "title": "Tarlabaşı'nda Bir Kumarbaz",
@@ -8886,7 +8995,8 @@
       "genre": "Dram",
       "duration": "PT105M",
       "ageLimit": "18+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/bir-kadinin-kavgalari-ve-donusumleri-202510295836f19fc49b5b8546f28f9c5d252f0f7c05.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/bir-kadinin-kavgalari-ve-donusumleri-202510295836f19fc49b5b8546f28f9c5d252f0f7c05.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/bir-kadinin-kavgalari-ve-donusumleri"
     },
     {
       "title": "BOVARY - Bir Madam Bovary Yankısı",
@@ -8939,7 +9049,10 @@
       "genre": "Trajedi, Dram",
       "duration": "PT80M",
       "ageLimit": "12+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/evlilikte-ufak-tefek-cinayetler-aysa-202582815335bb8692fb95974464b9f68e0095f62f9e.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/evlilikte-ufak-tefek-cinayetler-aysa-202582815335bb8692fb95974464b9f68e0095f62f9e.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/evlilikte-ufak-tefek-cinayetler-3",
+      "tiyatrolarRating": 7.3,
+      "tiyatrolarVotes": 46
     },
     {
       "title": "Fırat Tanış ile Gelin Tanış Olalım",
@@ -8985,7 +9098,8 @@
         "Rüştü Onur Atilla": "https://b6s54eznn8xq.merlincdn.net/Uploads/People/1fc04834-263f-44a8-937c-08fc7bf958d1.jpg"
       },
       "genre": "Komedi, Gerilim, Gizem",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/teklif-2026111813940a1ceabcc6b04fa49488c383599a2a0f.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/teklif-2026111813940a1ceabcc6b04fa49488c383599a2a0f.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/teklif-1"
     },
     {
       "title": "Kadıköy Komedi Gecesi",
@@ -9074,7 +9188,8 @@
       "genre": "Müzikli Oyun",
       "duration": "PT50M",
       "ageLimit": "3+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/kucuk-prens-ve-arkadaslari-deniz-2025820927302ac9994e568a4696a79215885b4b85fd.jpeg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/kucuk-prens-ve-arkadaslari-deniz-2025820927302ac9994e568a4696a79215885b4b85fd.jpeg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/kucuk-prens-ve-arkadaslari"
     },
     {
       "title": "Sihirli Kütüphane",
@@ -9106,7 +9221,8 @@
       "genre": "Çocuk Müzikali",
       "duration": "PT45M",
       "ageLimit": "3+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/sihirli-kutuphane-202510241345192d13426ab46440ceb5dca2b8a0aa6dcd.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/sihirli-kutuphane-202510241345192d13426ab46440ceb5dca2b8a0aa6dcd.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/sihirli-kutuphane"
     },
     {
       "title": "Timecraft Çocuk Tiyatro Oyunu",
@@ -9183,7 +9299,8 @@
       "genre": "Müzikli Oyun",
       "duration": "PT50M",
       "ageLimit": "3+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/kucuk-prens-ve-arkadaslari-deniz-2025820927302ac9994e568a4696a79215885b4b85fd.jpeg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/kucuk-prens-ve-arkadaslari-deniz-2025820927302ac9994e568a4696a79215885b4b85fd.jpeg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/kucuk-prens-ve-arkadaslari"
     },
     {
       "title": "Sihirli Kütüphane",
@@ -9215,7 +9332,8 @@
       "genre": "Çocuk Müzikali",
       "duration": "PT45M",
       "ageLimit": "3+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/sihirli-kutuphane-202510241345192d13426ab46440ceb5dca2b8a0aa6dcd.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/sihirli-kutuphane-202510241345192d13426ab46440ceb5dca2b8a0aa6dcd.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/sihirli-kutuphane"
     },
     {
       "title": "Timecraft Çocuk Tiyatro Oyunu",
@@ -9292,7 +9410,8 @@
       "genre": "Dram",
       "duration": "PT105M",
       "ageLimit": "18+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/bir-kadinin-kavgalari-ve-donusumleri-202510295836f19fc49b5b8546f28f9c5d252f0f7c05.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/bir-kadinin-kavgalari-ve-donusumleri-202510295836f19fc49b5b8546f28f9c5d252f0f7c05.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/bir-kadinin-kavgalari-ve-donusumleri"
     },
     {
       "title": "Çözülme",
@@ -9316,7 +9435,8 @@
       "genre": "Komedi, Absürt",
       "duration": "PT65M",
       "ageLimit": "18+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/cozulme-20261289212038a314315a564244a74f87eced444484.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/cozulme-20261289212038a314315a564244a74f87eced444484.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/cozulme"
     },
     {
       "title": "Kadıköy Komedi Gecesi",
@@ -9379,7 +9499,10 @@
       "genre": "Trajedi, Dram",
       "duration": "PT90M",
       "ageLimit": "12+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/12-numarali-adam-20245141433474ae605ecebac4329a72ff4d61bb71a20.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/12-numarali-adam-20245141433474ae605ecebac4329a72ff4d61bb71a20.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/12-numarali-adam",
+      "tiyatrolarRating": 7.5,
+      "tiyatrolarVotes": 157
     },
     {
       "title": "Ahiret Live",
@@ -9427,7 +9550,8 @@
       "genre": "Dram",
       "duration": "PT105M",
       "ageLimit": "18+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/bir-kadinin-kavgalari-ve-donusumleri-202510295836f19fc49b5b8546f28f9c5d252f0f7c05.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/bir-kadinin-kavgalari-ve-donusumleri-202510295836f19fc49b5b8546f28f9c5d252f0f7c05.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/bir-kadinin-kavgalari-ve-donusumleri"
     },
     {
       "title": "Fındıkkıran Bale",
@@ -9471,7 +9595,8 @@
       "genre": "Dram",
       "duration": "PT65M",
       "ageLimit": "12+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/kefaret-tiyatro-oyunu-202510811142b5610a11eb6a41d5a89a5c418163c6a1.png"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/kefaret-tiyatro-oyunu-202510811142b5610a11eb6a41d5a89a5c418163c6a1.png",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/kefaret"
     },
     {
       "title": "Kadıköy Komedi Gecesi",
@@ -9618,7 +9743,8 @@
       "genre": "Çocuk Oyunu",
       "duration": "PT40M",
       "ageLimit": "3+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/kucuk-kara-balik-20221212172546.png"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/kucuk-kara-balik-20221212172546.png",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/kucuk-kara-balik-2"
     },
     {
       "title": "Oliver Twist",
@@ -9652,7 +9778,8 @@
       "genre": "Müzikal, Çocuk Oyunu",
       "duration": "PT45M",
       "ageLimit": "4-17",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/024e3bbcf1954ebcaa913e43a51f0a29.webp"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/024e3bbcf1954ebcaa913e43a51f0a29.webp",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/oliver-twist"
     },
     {
       "title": "Brave Stars Çocuk Tiyatro Oyunu",
@@ -9742,7 +9869,8 @@
       "genre": "Çocuk Oyunu",
       "duration": "PT40M",
       "ageLimit": "3+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/kucuk-kara-balik-20221212172546.png"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/kucuk-kara-balik-20221212172546.png",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/kucuk-kara-balik-2"
     },
     {
       "title": "Oliver Twist",
@@ -9776,7 +9904,8 @@
       "genre": "Müzikal, Çocuk Oyunu",
       "duration": "PT45M",
       "ageLimit": "4-17",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/024e3bbcf1954ebcaa913e43a51f0a29.webp"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/024e3bbcf1954ebcaa913e43a51f0a29.webp",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/oliver-twist"
     },
     {
       "title": "Bir Kadının Kavgaları ve Dönüşümleri",
@@ -9803,7 +9932,8 @@
       "genre": "Dram",
       "duration": "PT105M",
       "ageLimit": "18+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/bir-kadinin-kavgalari-ve-donusumleri-202510295836f19fc49b5b8546f28f9c5d252f0f7c05.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/bir-kadinin-kavgalari-ve-donusumleri-202510295836f19fc49b5b8546f28f9c5d252f0f7c05.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/bir-kadinin-kavgalari-ve-donusumleri"
     },
     {
       "title": "Othello! Seyircili İntikam Provası",
@@ -9873,7 +10003,10 @@
       "genre": "Dram",
       "duration": "PT65M",
       "ageLimit": "13+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/hicbiri-bizim-sucumuz-degil-2026831104450c8e59e8c2531414b8feec77177cc69d3.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/hicbiri-bizim-sucumuz-degil-2026831104450c8e59e8c2531414b8feec77177cc69d3.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/hicbiri-bizim-sucumuz-degil",
+      "tiyatrolarRating": 8.2,
+      "tiyatrolarVotes": 23
     },
     {
       "title": "İsmail Nuri - Stand Up (Yeni Gösteri)",
@@ -9936,7 +10069,8 @@
       },
       "genre": "Dram",
       "duration": "PT70M",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/98lik-kiyamet-202592317351634c9c5e5811d4232bf53ddb2b673f38f.png"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/98lik-kiyamet-202592317351634c9c5e5811d4232bf53ddb2b673f38f.png",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/98lik-kiyamet"
     },
     {
       "title": "Kadıköy Komedi Gecesi",
@@ -10012,7 +10146,10 @@
       "genre": "Politik Dram",
       "duration": "PT70M",
       "ageLimit": "12+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/12-ofkeli-adammoda-2023121613195399098839d2148f3b474aa455a9cb673.jpeg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/12-ofkeli-adammoda-2023121613195399098839d2148f3b474aa455a9cb673.jpeg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/12-ofkeli-adam",
+      "tiyatrolarRating": 8.1,
+      "tiyatrolarVotes": 19
     },
     {
       "title": "Stand up Kadıköy Açık Mikrofon Gecesi",
@@ -10068,7 +10205,8 @@
       "genre": "Bale, Dans Gösterisi",
       "duration": "PT50M",
       "ageLimit": "3-6",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/findikkiranin-sihirli-dunyasi-202591913576b772298e7edf4c25a2ad4c83e9232501.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/findikkiranin-sihirli-dunyasi-202591913576b772298e7edf4c25a2ad4c83e9232501.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/findikkiranin-sihirli-dunyasi"
     },
     {
       "title": "Bozkır - Payidar Muhtar",
@@ -10093,7 +10231,10 @@
         "Doğukan Polat": "https://b6s54eznn8xq.merlincdn.net/Uploads/People/1bbca793-f5e7-4723-b3c8-f15d6af34c5e.jpg"
       },
       "genre": "Komedi",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/bozkir-20264181931165fdffe0771e047c492d8f3f3159870a6.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/bozkir-20264181931165fdffe0771e047c492d8f3f3159870a6.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/bozkir",
+      "tiyatrolarRating": 7.3,
+      "tiyatrolarVotes": 23
     },
     {
       "title": "Fındıkkıran Bale",
@@ -10130,7 +10271,8 @@
       "genre": "Bale, Dans Gösterisi",
       "duration": "PT50M",
       "ageLimit": "3-6",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/findikkiranin-sihirli-dunyasi-202591913576b772298e7edf4c25a2ad4c83e9232501.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/findikkiranin-sihirli-dunyasi-202591913576b772298e7edf4c25a2ad4c83e9232501.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/findikkiranin-sihirli-dunyasi"
     },
     {
       "title": "Stand up Kadıköy Açık Mikrofon Gecesi",
@@ -10219,7 +10361,8 @@
       "genre": "Çocuk Oyunu",
       "duration": "PT50M",
       "ageLimit": "2+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/keloglan-fabula-20261023111701ad7e7b1313d4eaaa18b8d54c9f213a8.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/keloglan-fabula-20261023111701ad7e7b1313d4eaaa18b8d54c9f213a8.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/keloglan-1"
     },
     {
       "title": "Zifarya'nın Gecesi",
@@ -10241,7 +10384,10 @@
       "genre": "Talk Show, Doğaçlama, Pandomim",
       "duration": "PT90M",
       "ageLimit": "18+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/zifarya-20269281345369d2e823f24f243968379a0079d8d0ebc.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/zifarya-20269281345369d2e823f24f243968379a0079d8d0ebc.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/zifaryanin-gecesi",
+      "tiyatrolarRating": 10,
+      "tiyatrolarVotes": 10
     },
     {
       "title": "Kadıköy Komedi Gecesi",
@@ -10342,7 +10488,8 @@
       "genre": "Komedi, Absürt",
       "duration": "PT70M",
       "ageLimit": "9+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/dosya-no-krgz-202627-t1r4n-20261011153491b5bb66fefc24f2ea9a5a4219f15d9c9.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/dosya-no-krgz-202627-t1r4n-20261011153491b5bb66fefc24f2ea9a5a4219f15d9c9.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/dosya-no-krgz-202627-t1r4n"
     },
     {
       "title": "Fındıkkıran Bale",
@@ -10389,7 +10536,10 @@
       "genre": "Dram",
       "duration": "PT90M",
       "ageLimit": "18+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/bazi-kotu-aliskanliklarin-politik-tarihi-202635133632b884a8da80ef466ab44ccabe5232a5fd.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/bazi-kotu-aliskanliklarin-politik-tarihi-202635133632b884a8da80ef466ab44ccabe5232a5fd.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/bazi-kotu-aliskanliklarin-politik-tarihi",
+      "tiyatrolarRating": 8.1,
+      "tiyatrolarVotes": 77
     },
     {
       "title": "Kadıköy Komedi Gecesi",
@@ -10432,7 +10582,8 @@
       "genre": "Trajedi, Dram",
       "duration": "PT60M",
       "ageLimit": "16+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/dansozfade-2026115144027e4f2751c94dc4ca1a9b5c486c2d72af1.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/dansozfade-2026115144027e4f2751c94dc4ca1a9b5c486c2d72af1.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/dansoz"
     },
     {
       "title": "Çok Küçük Bir İhtimalin Hikayesi",
@@ -10453,7 +10604,10 @@
       "genre": "Komedi, Dram",
       "duration": "PT95M",
       "ageLimit": "13+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/cok-kucuk-bir-ihtimalin-hikayesi-20261111201138e9b4ef389ce249d88079fe6325f138d5.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/cok-kucuk-bir-ihtimalin-hikayesi-20261111201138e9b4ef389ce249d88079fe6325f138d5.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/cok-kucuk-bir-ihtimalin-hikayesi",
+      "tiyatrolarRating": 8.1,
+      "tiyatrolarVotes": 68
     },
     {
       "title": "Stand up Kadıköy Açık Mikrofon Gecesi",
@@ -10515,7 +10669,10 @@
       },
       "genre": "Stand up",
       "duration": "PT90M",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/ozgur-turhan-yepyenisi-2026130175056babb6b85a98147238ce997fcc8092e0f.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/ozgur-turhan-yepyenisi-2026130175056babb6b85a98147238ce997fcc8092e0f.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/ozgur-turhan-yepyenisi",
+      "tiyatrolarRating": 9.1,
+      "tiyatrolarVotes": 15
     },
     {
       "title": "Elizabeth Costello",
@@ -10547,7 +10704,10 @@
       "genre": "Dram",
       "duration": "PT90M",
       "ageLimit": "13+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/elizabeth-costello-2026107920205ce8b24440c54038835272f9ead58153.png"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/elizabeth-costello-2026107920205ce8b24440c54038835272f9ead58153.png",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/elizabeth-costello",
+      "tiyatrolarRating": 7.1,
+      "tiyatrolarVotes": 61
     },
     {
       "title": "Fındıkkıran Bale",
@@ -10597,7 +10757,10 @@
       "genre": "Kara Komedi",
       "duration": "PT120M",
       "ageLimit": "8+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/profesyonel-tiyatro-oyunu-20269111349204c9ae71138ac4da0bad0c832ad71c8a8.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/profesyonel-tiyatro-oyunu-20269111349204c9ae71138ac4da0bad0c832ad71c8a8.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/profesyonel-3",
+      "tiyatrolarRating": 8.8,
+      "tiyatrolarVotes": 60
     },
     {
       "title": "Stand up Kadıköy Açık Mikrofon Gecesi",
@@ -10642,7 +10805,10 @@
       "genre": "Dram",
       "duration": "PT70M",
       "ageLimit": "12+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/vakit-tamam-abbas-20251211422986ab374b30e146d48230d6efd8766aa9.png"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/vakit-tamam-abbas-20251211422986ab374b30e146d48230d6efd8766aa9.png",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/vakit-tamam-abbas",
+      "tiyatrolarRating": 7.6,
+      "tiyatrolarVotes": 78
     },
     {
       "title": "Ben Deli Miyim?",
@@ -10672,7 +10838,8 @@
       "genre": "Kara Komedi",
       "duration": "PT75M",
       "ageLimit": "13+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/ben-deli-miyim-20268261141293f50b5b712394fe28fa0e59f027e0049.png"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/ben-deli-miyim-20268261141293f50b5b712394fe28fa0e59f027e0049.png",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/ben-deli-miyim"
     },
     {
       "title": "Bir Delinin Hatıra Defteri",
@@ -10694,7 +10861,8 @@
       ],
       "director": "Özlem Erkan",
       "genre": "Dram",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/bir-delinin-hatira-defteri-tiyatro-dairesi-20261062029599db703e74f954eb2b94dfd89bac81ccd.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/bir-delinin-hatira-defteri-tiyatro-dairesi-20261062029599db703e74f954eb2b94dfd89bac81ccd.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/bir-delinin-hatira-defteri-11"
     },
     {
       "title": "Doğu Ekspresinde Cinayet",
@@ -10744,7 +10912,10 @@
       "genre": "Polisiye",
       "duration": "PT120M",
       "ageLimit": "13+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/dogu-ekspresinde-cinayet-2026828173908ecb8a69230248f5a162a9303eaa8c14.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/dogu-ekspresinde-cinayet-2026828173908ecb8a69230248f5a162a9303eaa8c14.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/dogu-ekspresinde-cinayet",
+      "tiyatrolarRating": 8.1,
+      "tiyatrolarVotes": 140
     },
     {
       "title": "Özel Hayatlar",
@@ -10776,7 +10947,8 @@
       "genre": "Romantik Komedi",
       "duration": "PT100M",
       "ageLimit": "12+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/ozel-hayatlar-2026123162159f62a921f07134528beebfdc79ff7031c.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/ozel-hayatlar-2026123162159f62a921f07134528beebfdc79ff7031c.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/ozel-hayatlar-1"
     },
     {
       "title": "Stand Up Kadıköy Komedi Gecesi",
@@ -10820,7 +10992,10 @@
       "genre": "Stand up",
       "duration": "PT80M",
       "ageLimit": "18+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/lesli-karavil-ile-stand-up-gosterisi-20251028165434c4d26068d38b477f81f1fd17a056a72c.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/lesli-karavil-ile-stand-up-gosterisi-20251028165434c4d26068d38b477f81f1fd17a056a72c.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/lesli-karavil-stand-up",
+      "tiyatrolarRating": 8.9,
+      "tiyatrolarVotes": 16
     },
     {
       "title": "7 Kocalı Hürmüz Müzikali",
@@ -10864,7 +11039,10 @@
       },
       "genre": "Müzikal, Kabare",
       "ageLimit": "6+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/7-kocali-hurmuz-muzikali-20261111203137c135576d25545e39f635901faa1f3ad.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/7-kocali-hurmuz-muzikali-20261111203137c135576d25545e39f635901faa1f3ad.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/7-kocali-hurmuz-muzikali",
+      "tiyatrolarRating": 7.4,
+      "tiyatrolarVotes": 46
     },
     {
       "title": "Doğu Ekspresinde Cinayet",
@@ -10914,7 +11092,10 @@
       "genre": "Polisiye",
       "duration": "PT120M",
       "ageLimit": "13+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/dogu-ekspresinde-cinayet-2026828173908ecb8a69230248f5a162a9303eaa8c14.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/dogu-ekspresinde-cinayet-2026828173908ecb8a69230248f5a162a9303eaa8c14.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/dogu-ekspresinde-cinayet",
+      "tiyatrolarRating": 8.1,
+      "tiyatrolarVotes": 140
     },
     {
       "title": "Elma Labrador Çimen",
@@ -10943,7 +11124,10 @@
       "genre": "Dram",
       "duration": "PT75M",
       "ageLimit": "12+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/elma-labrador-cimen-202610131540375e6a9caf053646ab93a13d9e039767bc.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/elma-labrador-cimen-202610131540375e6a9caf053646ab93a13d9e039767bc.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/elma-labrador-cimen",
+      "tiyatrolarRating": 7.7,
+      "tiyatrolarVotes": 276
     },
     {
       "title": "Özgür Turhan - Yepyenisi",
@@ -10967,7 +11151,10 @@
       },
       "genre": "Stand up",
       "duration": "PT90M",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/ozgur-turhan-yepyenisi-2026130175056babb6b85a98147238ce997fcc8092e0f.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/ozgur-turhan-yepyenisi-2026130175056babb6b85a98147238ce997fcc8092e0f.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/ozgur-turhan-yepyenisi",
+      "tiyatrolarRating": 9.1,
+      "tiyatrolarVotes": 15
     },
     {
       "title": "Soytarılar",
@@ -11000,7 +11187,8 @@
       "genre": "Komedi",
       "duration": "PT75M",
       "ageLimit": "10+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/soytarilar-tiyatro-oyunu-20266162022662bb99a45fc14c8a8ed3063f63cb5fb8.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/soytarilar-tiyatro-oyunu-20266162022662bb99a45fc14c8a8ed3063f63cb5fb8.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/soytarilar-3"
     },
     {
       "title": "Verona Çıkmazı",
@@ -11029,7 +11217,10 @@
       "genre": "Müzikli İnteraktif Komedi",
       "duration": "PT120M",
       "ageLimit": "13+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/verona-cikmazi-20261020134330b6f46d4b78194ceaa7d95104456d8799.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/verona-cikmazi-20261020134330b6f46d4b78194ceaa7d95104456d8799.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/verona-cikmazi",
+      "tiyatrolarRating": 7.7,
+      "tiyatrolarVotes": 146
     },
     {
       "title": "Kadıköy Komedi Gecesi",
@@ -11136,7 +11327,10 @@
       "genre": "Dram",
       "duration": "PT95M",
       "ageLimit": "16+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/catiya-tiklatma-202691104628652b7fbcb8224a21b886b849766d8c3e.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/catiya-tiklatma-202691104628652b7fbcb8224a21b886b849766d8c3e.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/catiya-tiklatma",
+      "tiyatrolarRating": 8.9,
+      "tiyatrolarVotes": 156
     },
     {
       "title": "Şey(H) Ben Artık Komik Değilim",
@@ -11200,7 +11394,10 @@
       "genre": "Dram",
       "duration": "PT95M",
       "ageLimit": "16+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/catiya-tiklatma-202691104628652b7fbcb8224a21b886b849766d8c3e.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/catiya-tiklatma-202691104628652b7fbcb8224a21b886b849766d8c3e.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/catiya-tiklatma",
+      "tiyatrolarRating": 8.9,
+      "tiyatrolarVotes": 156
     },
     {
       "title": "Geceyarısı Hayaleti",
@@ -11233,7 +11430,8 @@
       },
       "genre": "Gerilim",
       "ageLimit": "13+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/geceyarisi-hayaleti-20261027225546c292a119b48485d8f6084ff47e622c3.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/geceyarisi-hayaleti-20261027225546c292a119b48485d8f6084ff47e622c3.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/geceyarisi-hayaleti"
     },
     {
       "title": "Mahşer-i Cümbüş",
@@ -11267,7 +11465,10 @@
       "genre": "Doğaçlama",
       "duration": "PT90M",
       "ageLimit": "12+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/mahseri-cumbus-20261231530243269de48333c4a3dadc3314d5391a1bf.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/mahseri-cumbus-20261231530243269de48333c4a3dadc3314d5391a1bf.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/mahser-i-cumbus",
+      "tiyatrolarRating": 7.6,
+      "tiyatrolarVotes": 206
     },
     {
       "title": "The Imperial Russian Ballet Company / Swan Lake-Kuğu Gölü Balesi",
@@ -11350,7 +11551,8 @@
       "genre": "Müzikal, Çocuk Oyunu",
       "duration": "PT60M",
       "ageLimit": "3+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/agustos-bocegi-ile-karinca-muzikali-202681092439051dae4387d94072846077721c28fe61.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/agustos-bocegi-ile-karinca-muzikali-202681092439051dae4387d94072846077721c28fe61.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/agustos-bocegi-ile-karinca-muzikali"
     },
     {
       "title": "Sihirli Kütüphane",
@@ -11382,7 +11584,8 @@
       "genre": "Çocuk Müzikali",
       "duration": "PT45M",
       "ageLimit": "3+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/sihirli-kutuphane-202510241345192d13426ab46440ceb5dca2b8a0aa6dcd.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/sihirli-kutuphane-202510241345192d13426ab46440ceb5dca2b8a0aa6dcd.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/sihirli-kutuphane"
     },
     {
       "title": "Ağustos Böceği ile Karınca Müzikali",
@@ -11401,7 +11604,8 @@
       "genre": "Müzikal, Çocuk Oyunu",
       "duration": "PT60M",
       "ageLimit": "3+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/agustos-bocegi-ile-karinca-muzikali-202681092439051dae4387d94072846077721c28fe61.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/agustos-bocegi-ile-karinca-muzikali-202681092439051dae4387d94072846077721c28fe61.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/agustos-bocegi-ile-karinca-muzikali"
     },
     {
       "title": "Elma Labrador Çimen",
@@ -11430,7 +11634,10 @@
       "genre": "Dram",
       "duration": "PT75M",
       "ageLimit": "12+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/elma-labrador-cimen-202610131540375e6a9caf053646ab93a13d9e039767bc.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/elma-labrador-cimen-202610131540375e6a9caf053646ab93a13d9e039767bc.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/elma-labrador-cimen",
+      "tiyatrolarRating": 7.7,
+      "tiyatrolarVotes": 276
     },
     {
       "title": "Pişman Olmazsın.com",
@@ -11476,7 +11683,10 @@
       "genre": "Dram, Romantik Komedi, Bilim Kurgu",
       "duration": "PT70M",
       "ageLimit": "16+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/takimyildizlari-2026124154655305aa7a1399f4f4a89b2588c33582d0c.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/takimyildizlari-2026124154655305aa7a1399f4f4a89b2588c33582d0c.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/takimyildizlari",
+      "tiyatrolarRating": 7.6,
+      "tiyatrolarVotes": 135
     },
     {
       "title": "Elma Labrador Çimen",
@@ -11505,7 +11715,10 @@
       "genre": "Dram",
       "duration": "PT75M",
       "ageLimit": "12+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/elma-labrador-cimen-202610131540375e6a9caf053646ab93a13d9e039767bc.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/elma-labrador-cimen-202610131540375e6a9caf053646ab93a13d9e039767bc.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/elma-labrador-cimen",
+      "tiyatrolarRating": 7.7,
+      "tiyatrolarVotes": 276
     },
     {
       "title": "The Imperial Russian Ballet Company / Swan Lake-Kuğu Gölü Balesi",
@@ -11553,7 +11766,10 @@
       "genre": "Komedi",
       "duration": "PT120M",
       "ageLimit": "12+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/iki-bekar-20269111363499beb26242864766aea87e938e6bc9e7.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/iki-bekar-20269111363499beb26242864766aea87e938e6bc9e7.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/iki-bekar",
+      "tiyatrolarRating": 7.5,
+      "tiyatrolarVotes": 245
     },
     {
       "title": "Kirli Sepeti",
@@ -11581,7 +11797,10 @@
         "Aziz Aslan": "https://b6s54eznn8xq.merlincdn.net/Uploads/People/68e4fb1427844d5e82f25a3a77dd63f5.jpg"
       },
       "genre": "Komedi",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/kirli-sepeti-2025101415171a96fe4c71ff34696aa6571b71897a834.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/kirli-sepeti-2025101415171a96fe4c71ff34696aa6571b71897a834.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/kirli-sepeti",
+      "tiyatrolarRating": 6.6,
+      "tiyatrolarVotes": 21
     },
     {
       "title": "Kötü Bir Gün",
@@ -11610,7 +11829,10 @@
       "genre": "Kara Komedi",
       "duration": "PT80M",
       "ageLimit": "13+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/kotu-bir-gun-202637135130042737557c8b46a38088a722e34efc79.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/kotu-bir-gun-202637135130042737557c8b46a38088a722e34efc79.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/kotu-bir-gun",
+      "tiyatrolarRating": 7.2,
+      "tiyatrolarVotes": 85
     },
     {
       "title": "Kadıköy Komedi Gecesi",
@@ -11680,7 +11902,10 @@
       "director": "İrfan Kangı",
       "genre": "Komedi",
       "ageLimit": "13+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/kadin-kafasi-epizot-202410221553768c4fb9dbefb4be99fd9c80bdc09d03b.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/kadin-kafasi-epizot-202410221553768c4fb9dbefb4be99fd9c80bdc09d03b.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/kadin-kafasi",
+      "tiyatrolarRating": 7.4,
+      "tiyatrolarVotes": 103
     },
     {
       "title": "Bahar Noktası Soruşturması",
@@ -11715,7 +11940,10 @@
       },
       "director": "Aysel Yıldırım, Cüneyt Yalaz, Dilan Kurhan, İlker Yasin Keskin, Metin Göksel, Sevilay Saral",
       "genre": "Komedi",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/bahar-noktasi-sorusturmasi-20261015161055de77efe656f640c7936176aae6cd3de4.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/bahar-noktasi-sorusturmasi-20261015161055de77efe656f640c7936176aae6cd3de4.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/bahar-noktasi-sorusturmasi",
+      "tiyatrolarRating": 8.2,
+      "tiyatrolarVotes": 38
     },
     {
       "title": "Oradan Bakınca Mutluyuz",
@@ -11742,7 +11970,8 @@
       "director": "Özen Yula",
       "genre": "Komedi",
       "ageLimit": "12+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/oradan-bakinca-mutluyuz-20261123202116aef6c49ee91e4b8cb797be9c93d51568.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/oradan-bakinca-mutluyuz-20261123202116aef6c49ee91e4b8cb797be9c93d51568.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/oradan-bakinca-mutluyuz"
     },
     {
       "title": "Seyfi Bey",
@@ -11769,7 +11998,10 @@
       "genre": "Dram",
       "duration": "PT90M",
       "ageLimit": "16+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/seyfi-bey-20249111416500c1c3ece25f9464a878ca70fc2e325be.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/seyfi-bey-20249111416500c1c3ece25f9464a878ca70fc2e325be.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/seyfi-bey",
+      "tiyatrolarRating": 7.5,
+      "tiyatrolarVotes": 203
     },
     {
       "title": "Stand up Kadıköy Açık Mikrofon Gecesi",
@@ -11815,7 +12047,8 @@
       "genre": "Dram",
       "duration": "PT105M",
       "ageLimit": "18+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/babami-kim-oldurdu-2023218162015.jpeg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/babami-kim-oldurdu-2023218162015.jpeg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/babami-kim-oldurdu"
     },
     {
       "title": "Jurnal",
@@ -11871,7 +12104,10 @@
       },
       "director": "İrfan Kangı",
       "genre": "Komedi",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/ruh-salatasi-202682711429e09fb8f894e4044b83cdabda8864ff3.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/ruh-salatasi-202682711429e09fb8f894e4044b83cdabda8864ff3.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/ruh-salatasi",
+      "tiyatrolarRating": 7.7,
+      "tiyatrolarVotes": 11
     },
     {
       "title": "Stand up Kadıköy Açık Mikrofon Gecesi",
@@ -11972,7 +12208,8 @@
       "genre": "Dram",
       "duration": "PT105M",
       "ageLimit": "18+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/babami-kim-oldurdu-2023218162015.jpeg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/babami-kim-oldurdu-2023218162015.jpeg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/babami-kim-oldurdu"
     },
     {
       "title": "Pişman Olmazsın.com",
@@ -12076,7 +12313,10 @@
       },
       "genre": "Müzikal, Kabare",
       "ageLimit": "6+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/7-kocali-hurmuz-muzikali-20261111203137c135576d25545e39f635901faa1f3ad.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/7-kocali-hurmuz-muzikali-20261111203137c135576d25545e39f635901faa1f3ad.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/7-kocali-hurmuz-muzikali",
+      "tiyatrolarRating": 7.4,
+      "tiyatrolarVotes": 46
     },
     {
       "title": "Geceyarısı Hayaleti",
@@ -12109,7 +12349,8 @@
       },
       "genre": "Gerilim",
       "ageLimit": "13+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/geceyarisi-hayaleti-20261027225546c292a119b48485d8f6084ff47e622c3.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/geceyarisi-hayaleti-20261027225546c292a119b48485d8f6084ff47e622c3.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/geceyarisi-hayaleti"
     },
     {
       "title": "İclal Aydın Ama Değil, RAĞMEN",
@@ -12163,7 +12404,10 @@
       "genre": "Komedi",
       "duration": "PT100M",
       "ageLimit": "12+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/konken-partisi-20251223174318630f035dbd444a9eac72dcee7a3a5fbb.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/konken-partisi-20251223174318630f035dbd444a9eac72dcee7a3a5fbb.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/konken-partisi",
+      "tiyatrolarRating": 7.7,
+      "tiyatrolarVotes": 60
     },
     {
       "title": "Swan Lake (Kuğu Gölü Balesi)",
@@ -12283,7 +12527,8 @@
       "genre": "Komedi",
       "duration": "PT120M",
       "ageLimit": "8+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/cok-guzel-hareketler-2-202610212015127879238657734b618ca4572b6e0720d2.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/cok-guzel-hareketler-2-202610212015127879238657734b618ca4572b6e0720d2.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/cok-guzel-hareketler-2"
     },
     {
       "title": "Şirreti Evcilleştirmek",
@@ -12383,7 +12628,8 @@
       "genre": "Komedi",
       "duration": "PT120M",
       "ageLimit": "8+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/cok-guzel-hareketler-2-202610212015127879238657734b618ca4572b6e0720d2.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/cok-guzel-hareketler-2-202610212015127879238657734b618ca4572b6e0720d2.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/cok-guzel-hareketler-2"
     },
     {
       "title": "Dönüşüm - Franz Kafka",
@@ -12459,7 +12705,10 @@
       "genre": "Polisiye",
       "duration": "PT120M",
       "ageLimit": "13+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/dogu-ekspresinde-cinayet-2026828173908ecb8a69230248f5a162a9303eaa8c14.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/dogu-ekspresinde-cinayet-2026828173908ecb8a69230248f5a162a9303eaa8c14.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/dogu-ekspresinde-cinayet",
+      "tiyatrolarRating": 8.1,
+      "tiyatrolarVotes": 140
     },
     {
       "title": "Şirreti Evcilleştirmek",
@@ -12652,7 +12901,10 @@
       "genre": "Dram",
       "duration": "PT120M",
       "ageLimit": "16+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/84-90-62-74-old-fools-20269201115561f246ab3640d4866b101113574a0f273.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/84-90-62-74-old-fools-20269201115561f246ab3640d4866b101113574a0f273.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/84-90-62-74-old-fools",
+      "tiyatrolarRating": 8.9,
+      "tiyatrolarVotes": 1360
     },
     {
       "title": "Doğu Ekspresinde Cinayet",
@@ -12702,7 +12954,10 @@
       "genre": "Polisiye",
       "duration": "PT120M",
       "ageLimit": "13+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/dogu-ekspresinde-cinayet-2026828173908ecb8a69230248f5a162a9303eaa8c14.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/dogu-ekspresinde-cinayet-2026828173908ecb8a69230248f5a162a9303eaa8c14.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/dogu-ekspresinde-cinayet",
+      "tiyatrolarRating": 8.1,
+      "tiyatrolarVotes": 140
     },
     {
       "title": "Ölü'n Bizi Ayırana Dek",
@@ -12730,7 +12985,10 @@
       "genre": "Komedi",
       "duration": "PT160M",
       "ageLimit": "12+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/olun-bizi-ayirana-dek-20253261320302f83b74d32594bd6aa947428116ec0d0.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/olun-bizi-ayirana-dek-20253261320302f83b74d32594bd6aa947428116ec0d0.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/olun-bizi-ayirana-dek",
+      "tiyatrolarRating": 7.9,
+      "tiyatrolarVotes": 454
     },
     {
       "title": "84 90 62 74 / Old Fools",
@@ -12755,7 +13013,10 @@
       "genre": "Dram",
       "duration": "PT120M",
       "ageLimit": "16+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/84-90-62-74-old-fools-20269201115561f246ab3640d4866b101113574a0f273.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/84-90-62-74-old-fools-20269201115561f246ab3640d4866b101113574a0f273.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/84-90-62-74-old-fools",
+      "tiyatrolarRating": 8.9,
+      "tiyatrolarVotes": 1360
     },
     {
       "title": "Jan Dark'ın Öteki Ölümü",
@@ -12786,7 +13047,10 @@
       "genre": "Kara Komedi",
       "duration": "PT80M",
       "ageLimit": "15+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/jan-darkin-oteki-olumu-2025931857435b3693cb38d3440e860304e2f2409b09.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/jan-darkin-oteki-olumu-2025931857435b3693cb38d3440e860304e2f2409b09.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/jan-darkin-oteki-olumu",
+      "tiyatrolarRating": 8.2,
+      "tiyatrolarVotes": 242
     },
     {
       "title": "Kadıköy Komedi Gecesi",
@@ -12831,7 +13095,10 @@
       "genre": "Komedi, Kabare",
       "duration": "PT75M",
       "ageLimit": "16+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/perada-bir-lola-2026422133026d1c1004b82ae49d4a4673e9ed2496683.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/perada-bir-lola-2026422133026d1c1004b82ae49d4a4673e9ed2496683.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/perada-bir-lola",
+      "tiyatrolarRating": 8.3,
+      "tiyatrolarVotes": 11
     },
     {
       "title": "Alevli Günler",
@@ -12864,7 +13131,10 @@
       "genre": "Dram",
       "duration": "PT120M",
       "ageLimit": "12+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/alevli-gunler-20231024172253b5710e217a344f09be2fc896584cea18.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/alevli-gunler-20231024172253b5710e217a344f09be2fc896584cea18.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/alevli-gunler",
+      "tiyatrolarRating": 8.1,
+      "tiyatrolarVotes": 572
     },
     {
       "title": "Elizabeth Costello",
@@ -12896,7 +13166,10 @@
       "genre": "Dram",
       "duration": "PT90M",
       "ageLimit": "13+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/elizabeth-costello-2026107920205ce8b24440c54038835272f9ead58153.png"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/elizabeth-costello-2026107920205ce8b24440c54038835272f9ead58153.png",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/elizabeth-costello",
+      "tiyatrolarRating": 7.1,
+      "tiyatrolarVotes": 61
     },
     {
       "title": "Ersin Korkut - Ben mi Yapmışım?",
@@ -12920,7 +13193,8 @@
         "Ersin Korkut": "https://b6s54eznn8xq.merlincdn.net/Uploads/People/88e07755-3f41-4b49-a2e0-6a69433a8d85.jpg"
       },
       "genre": "Tek Kişilik Gösteri",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/ben-mi-yapmisim-20269241131262d300f571d554b8885b153340112a727.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/ben-mi-yapmisim-20269241131262d300f571d554b8885b153340112a727.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/ben-mi-yapmisim"
     },
     {
       "title": "Sesler - Salih Bademci",
@@ -12992,7 +13266,10 @@
       "genre": "Komedi, Dram",
       "duration": "PT75M",
       "ageLimit": "16+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/balli-sut-20262261419194699d451be5742e8a64a6d697f62bb73.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/balli-sut-20262261419194699d451be5742e8a64a6d697f62bb73.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/balli-sut",
+      "tiyatrolarRating": 7.5,
+      "tiyatrolarVotes": 117
     },
     {
       "title": "Ben Deli Miyim?",
@@ -13022,7 +13299,8 @@
       "genre": "Kara Komedi",
       "duration": "PT75M",
       "ageLimit": "13+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/ben-deli-miyim-20268261141293f50b5b712394fe28fa0e59f027e0049.png"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/ben-deli-miyim-20268261141293f50b5b712394fe28fa0e59f027e0049.png",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/ben-deli-miyim"
     },
     {
       "title": "Bengi İdil Uras ile Beng Beng Show",
@@ -13116,7 +13394,8 @@
       "genre": "Komedi",
       "duration": "PT110M",
       "ageLimit": "16+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/ask-listesi-2024101893724e240f091bcb44790b79f4c3dcdebe5e1.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/ask-listesi-2024101893724e240f091bcb44790b79f4c3dcdebe5e1.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/ask-listesi-2"
     },
     {
       "title": "Stand Up Kadıköy Komedi Gecesi",
@@ -13185,7 +13464,10 @@
       "genre": "Polisiye",
       "duration": "PT120M",
       "ageLimit": "13+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/dogu-ekspresinde-cinayet-2026828173908ecb8a69230248f5a162a9303eaa8c14.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/dogu-ekspresinde-cinayet-2026828173908ecb8a69230248f5a162a9303eaa8c14.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/dogu-ekspresinde-cinayet",
+      "tiyatrolarRating": 8.1,
+      "tiyatrolarVotes": 140
     },
     {
       "title": "Hadi Öldürsene Canikom",
@@ -13216,7 +13498,10 @@
       "genre": "Komedi",
       "duration": "PT70M",
       "ageLimit": "13+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/hadi-oldursene-canikom-tiyatro-oyunu-2026316125547374f54101b3c4bad8ba9d90340df019c.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/hadi-oldursene-canikom-tiyatro-oyunu-2026316125547374f54101b3c4bad8ba9d90340df019c.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/hadi-oldursene-canikom-5",
+      "tiyatrolarRating": 7.6,
+      "tiyatrolarVotes": 42
     },
     {
       "title": "Kadıköy Komedi Gecesi",
@@ -13275,7 +13560,8 @@
       "genre": "Çocuk Oyunu",
       "duration": "PT50M",
       "ageLimit": "3-15",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/serhat-abinin-bilim-fabrikasi-202610610321977ca4c640d884863b453a5e9a93d2121.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/serhat-abinin-bilim-fabrikasi-202610610321977ca4c640d884863b453a5e9a93d2121.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/serhat-abinin-bilim-fabrikasi"
     },
     {
       "title": "Susam Sokağı 'Kurabiye Operasyonu'",
@@ -13338,7 +13624,8 @@
       "genre": "Çocuk Oyunu",
       "duration": "PT50M",
       "ageLimit": "3-15",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/serhat-abinin-bilim-fabrikasi-202610610321977ca4c640d884863b453a5e9a93d2121.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/serhat-abinin-bilim-fabrikasi-202610610321977ca4c640d884863b453a5e9a93d2121.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/serhat-abinin-bilim-fabrikasi"
     },
     {
       "title": "Susam Sokağı 'Kurabiye Operasyonu'",
@@ -13406,7 +13693,10 @@
       "genre": "Dram",
       "duration": "PT75M",
       "ageLimit": "13+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/icimizdeki-seytan-20241120102417006a1be2c9ea4186ba31d4dbc34ddde6.jpeg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/icimizdeki-seytan-20241120102417006a1be2c9ea4186ba31d4dbc34ddde6.jpeg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/icimizdeki-seytan",
+      "tiyatrolarRating": 7.6,
+      "tiyatrolarVotes": 87
     },
     {
       "title": "Doğu Ekspresinde Cinayet",
@@ -13456,7 +13746,10 @@
       "genre": "Polisiye",
       "duration": "PT120M",
       "ageLimit": "13+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/dogu-ekspresinde-cinayet-2026828173908ecb8a69230248f5a162a9303eaa8c14.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/dogu-ekspresinde-cinayet-2026828173908ecb8a69230248f5a162a9303eaa8c14.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/dogu-ekspresinde-cinayet",
+      "tiyatrolarRating": 8.1,
+      "tiyatrolarVotes": 140
     },
     {
       "title": "Kadıköy Komedi Gecesi",
@@ -13525,7 +13818,8 @@
         "Sude Çakıroğlu"
       ],
       "genre": "Çocuk Oyunu",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/winnie-the-pooh-muzikali-2026971376b168df28915449c3982292bac636eafa.jpeg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/winnie-the-pooh-muzikali-2026971376b168df28915449c3982292bac636eafa.jpeg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/winnie-the-pooh-muzikali"
     },
     {
       "title": "Kayıp Aslan Kardeşler",
@@ -13558,7 +13852,8 @@
       "genre": "Müzikli Oyun",
       "duration": "PT60M",
       "ageLimit": "4+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/kayip-aslan-kardesler-2026112617915439cddca4e784a05ad20f1ddc696bc52.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/kayip-aslan-kardesler-2026112617915439cddca4e784a05ad20f1ddc696bc52.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/kayip-aslan-kardesler"
     },
     {
       "title": "Winnie The Pooh Müzikali",
@@ -13583,7 +13878,8 @@
         "Sude Çakıroğlu"
       ],
       "genre": "Çocuk Oyunu",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/winnie-the-pooh-muzikali-2026971376b168df28915449c3982292bac636eafa.jpeg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/winnie-the-pooh-muzikali-2026971376b168df28915449c3982292bac636eafa.jpeg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/winnie-the-pooh-muzikali"
     },
     {
       "title": "Bütün Çılgınlar Sever Beni",
@@ -13614,7 +13910,8 @@
       "genre": "Komedi",
       "duration": "PT80M",
       "ageLimit": "12+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/butun-cilginlar-sever-beni-202692115055cebd55077f284c2ea92bd460208bf32e.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/butun-cilginlar-sever-beni-202692115055cebd55077f284c2ea92bd460208bf32e.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/butun-cilginlar-sever-beni"
     },
     {
       "title": "Kayıp Aslan Kardeşler",
@@ -13647,7 +13944,8 @@
       "genre": "Müzikli Oyun",
       "duration": "PT60M",
       "ageLimit": "4+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/kayip-aslan-kardesler-2026112617915439cddca4e784a05ad20f1ddc696bc52.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/kayip-aslan-kardesler-2026112617915439cddca4e784a05ad20f1ddc696bc52.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/kayip-aslan-kardesler"
     },
     {
       "title": "Geceyarısı Hayaleti",
@@ -13680,7 +13978,8 @@
       },
       "genre": "Gerilim",
       "ageLimit": "13+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/geceyarisi-hayaleti-20261027225546c292a119b48485d8f6084ff47e622c3.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/geceyarisi-hayaleti-20261027225546c292a119b48485d8f6084ff47e622c3.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/geceyarisi-hayaleti"
     },
     {
       "title": "Bütün Çılgınlar Sever Beni",
@@ -13711,7 +14010,8 @@
       "genre": "Komedi",
       "duration": "PT80M",
       "ageLimit": "12+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/butun-cilginlar-sever-beni-202692115055cebd55077f284c2ea92bd460208bf32e.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/butun-cilginlar-sever-beni-202692115055cebd55077f284c2ea92bd460208bf32e.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/butun-cilginlar-sever-beni"
     },
     {
       "title": "Kadıköy Komedi Gecesi",
@@ -13756,7 +14056,8 @@
       "genre": "Gösteri",
       "duration": "PT70M",
       "ageLimit": "3+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/the-illusionist-enver-ertas-202592163833396f10e50e574e198d889a44322bf42a.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/the-illusionist-enver-ertas-202592163833396f10e50e574e198d889a44322bf42a.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/the-illusionist-enver-ertas"
     },
     {
       "title": "Kayıp Aslan Kardeşler",
@@ -13789,7 +14090,8 @@
       "genre": "Müzikli Oyun",
       "duration": "PT60M",
       "ageLimit": "4+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/kayip-aslan-kardesler-2026112617915439cddca4e784a05ad20f1ddc696bc52.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/kayip-aslan-kardesler-2026112617915439cddca4e784a05ad20f1ddc696bc52.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/kayip-aslan-kardesler"
     },
     {
       "title": "Küçük Prens ve Arkadaşları",
@@ -13815,7 +14117,8 @@
       "genre": "Müzikli Oyun",
       "duration": "PT50M",
       "ageLimit": "3+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/kucuk-prens-ve-arkadaslari-deniz-2025820927302ac9994e568a4696a79215885b4b85fd.jpeg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/kucuk-prens-ve-arkadaslari-deniz-2025820927302ac9994e568a4696a79215885b4b85fd.jpeg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/kucuk-prens-ve-arkadaslari"
     },
     {
       "title": "The Illusionist - Enver Ertaş",
@@ -13841,7 +14144,8 @@
       "genre": "Gösteri",
       "duration": "PT70M",
       "ageLimit": "3+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/the-illusionist-enver-ertas-202592163833396f10e50e574e198d889a44322bf42a.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/the-illusionist-enver-ertas-202592163833396f10e50e574e198d889a44322bf42a.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/the-illusionist-enver-ertas"
     },
     {
       "title": "Kayıp Aslan Kardeşler",
@@ -13874,7 +14178,8 @@
       "genre": "Müzikli Oyun",
       "duration": "PT60M",
       "ageLimit": "4+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/kayip-aslan-kardesler-2026112617915439cddca4e784a05ad20f1ddc696bc52.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/kayip-aslan-kardesler-2026112617915439cddca4e784a05ad20f1ddc696bc52.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/kayip-aslan-kardesler"
     },
     {
       "title": "Küçük Prens ve Arkadaşları",
@@ -13900,7 +14205,8 @@
       "genre": "Müzikli Oyun",
       "duration": "PT50M",
       "ageLimit": "3+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/kucuk-prens-ve-arkadaslari-deniz-2025820927302ac9994e568a4696a79215885b4b85fd.jpeg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/kucuk-prens-ve-arkadaslari-deniz-2025820927302ac9994e568a4696a79215885b4b85fd.jpeg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/kucuk-prens-ve-arkadaslari"
     },
     {
       "title": "Çatıya Tıklatma",
@@ -13927,7 +14233,10 @@
       "genre": "Dram",
       "duration": "PT95M",
       "ageLimit": "16+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/catiya-tiklatma-202691104628652b7fbcb8224a21b886b849766d8c3e.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/catiya-tiklatma-202691104628652b7fbcb8224a21b886b849766d8c3e.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/catiya-tiklatma",
+      "tiyatrolarRating": 8.9,
+      "tiyatrolarVotes": 156
     },
     {
       "title": "Stand up Kadıköy Açık Mikrofon Gecesi",
@@ -14030,7 +14339,8 @@
       "genre": "Psikolojik Dram",
       "duration": "PT110M",
       "ageLimit": "13+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/ucurtmanin-kuyrugu-tiyatro-oyunu-20261011134227bf845dc27e1b4c138f741f1a6b370bae.png"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/ucurtmanin-kuyrugu-tiyatro-oyunu-20261011134227bf845dc27e1b4c138f741f1a6b370bae.png",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/ucurtmanin-kuyrugu-5"
     },
     {
       "title": "Yasemin Sakallıoğlu - Fazla Omzu Olan Var Mı?",
@@ -14123,7 +14433,8 @@
       "genre": "Çocuk Oyunu",
       "duration": "PT45M",
       "ageLimit": "4+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/kuzey-kutbu-kralligi-20259161415282ada6266bbd74aa287c9fdff56e27327.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/kuzey-kutbu-kralligi-20259161415282ada6266bbd74aa287c9fdff56e27327.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/kuzey-kutbu-kralligi"
     },
     {
       "title": "Harika Şeyler Listesi",
@@ -14149,7 +14460,10 @@
       "director": "Lerzan Pamir",
       "genre": "Komedi, Trajedi, Dram",
       "duration": "PT75M",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/harika-seyler-listesi-202521213554f514d2a8d003497ca8c7f76f00cfd186.jpeg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/harika-seyler-listesi-202521213554f514d2a8d003497ca8c7f76f00cfd186.jpeg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/harika-seyler-listesi",
+      "tiyatrolarRating": 8.3,
+      "tiyatrolarVotes": 1108
     },
     {
       "title": "Jan Dark'ın Öteki Ölümü",
@@ -14180,7 +14494,10 @@
       "genre": "Kara Komedi",
       "duration": "PT80M",
       "ageLimit": "15+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/jan-darkin-oteki-olumu-2025931857435b3693cb38d3440e860304e2f2409b09.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/jan-darkin-oteki-olumu-2025931857435b3693cb38d3440e860304e2f2409b09.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/jan-darkin-oteki-olumu",
+      "tiyatrolarRating": 8.2,
+      "tiyatrolarVotes": 242
     },
     {
       "title": "Stand Up Kadıköy Komedi Gecesi",
@@ -14250,7 +14567,8 @@
       "genre": "Stand up",
       "duration": "PT80M",
       "ageLimit": "14+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/sarp-apak-tek-kisilik-gosteri-202461394556f891fdfba3c940cebcfcda7ddeb36e3f.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/sarp-apak-tek-kisilik-gosteri-202461394556f891fdfba3c940cebcfcda7ddeb36e3f.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/sarp-apak-tek-kisilik-gosteri"
     },
     {
       "title": "Ceren Gündoğdu",
@@ -14306,7 +14624,8 @@
       "genre": "Çocuk Müzikali",
       "duration": "PT45M",
       "ageLimit": "3+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/sihirli-kutuphane-202510241345192d13426ab46440ceb5dca2b8a0aa6dcd.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/sihirli-kutuphane-202510241345192d13426ab46440ceb5dca2b8a0aa6dcd.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/sihirli-kutuphane"
     },
     {
       "title": "Ormanda Parti Var",
@@ -14356,7 +14675,8 @@
       "genre": "Çocuk Müzikali",
       "duration": "PT45M",
       "ageLimit": "3+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/sihirli-kutuphane-202510241345192d13426ab46440ceb5dca2b8a0aa6dcd.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/sihirli-kutuphane-202510241345192d13426ab46440ceb5dca2b8a0aa6dcd.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/sihirli-kutuphane"
     },
     {
       "title": "Ormanda Parti Var",
@@ -14401,7 +14721,8 @@
       "genre": "Dram",
       "duration": "PT80M",
       "ageLimit": "12+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/bu-hikaye-senden-uzun-osman-20261261503541ded16149524800894ad9eff23f0a5d.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/bu-hikaye-senden-uzun-osman-20261261503541ded16149524800894ad9eff23f0a5d.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/bu-hikye-senden-uzun-osman"
     },
     {
       "title": "Kadıköy Komedi Gecesi",
@@ -14441,7 +14762,8 @@
       "genre": "Çocuk Oyunu",
       "duration": "PT50M",
       "ageLimit": "6-9",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/bay-majorun-muzik-yolculugu-mozart-20261911481612c6d712ed734f1b8be3a2d09eaea2ee.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/bay-majorun-muzik-yolculugu-mozart-20261911481612c6d712ed734f1b8be3a2d09eaea2ee.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/bay-majorun-muzik-yolculugu-mozart"
     },
     {
       "title": "Kadıköy Komedi Gecesi",
@@ -14490,7 +14812,8 @@
       "genre": "Komedi",
       "duration": "PT120M",
       "ageLimit": "13+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/sebbaz-20259110538970b239a16834594ac02a06caf8860b8.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/sebbaz-20259110538970b239a16834594ac02a06caf8860b8.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/sebbaz"
     },
     {
       "title": "Kadıköy Komedi Gecesi",
@@ -14538,7 +14861,10 @@
       "genre": "Komedi, Dram",
       "duration": "PT75M",
       "ageLimit": "16+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/balli-sut-20262261419194699d451be5742e8a64a6d697f62bb73.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/balli-sut-20262261419194699d451be5742e8a64a6d697f62bb73.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/balli-sut",
+      "tiyatrolarRating": 7.5,
+      "tiyatrolarVotes": 117
     },
     {
       "title": "İki Bekar",
@@ -14567,7 +14893,10 @@
       "genre": "Komedi",
       "duration": "PT120M",
       "ageLimit": "12+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/iki-bekar-20269111363499beb26242864766aea87e938e6bc9e7.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/iki-bekar-20269111363499beb26242864766aea87e938e6bc9e7.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/iki-bekar",
+      "tiyatrolarRating": 7.5,
+      "tiyatrolarVotes": 245
     },
     {
       "title": "Ballı Süt",
@@ -14596,7 +14925,10 @@
       "genre": "Komedi, Dram",
       "duration": "PT75M",
       "ageLimit": "16+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/balli-sut-20262261419194699d451be5742e8a64a6d697f62bb73.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/balli-sut-20262261419194699d451be5742e8a64a6d697f62bb73.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/balli-sut",
+      "tiyatrolarRating": 7.5,
+      "tiyatrolarVotes": 117
     },
     {
       "title": "Bengi Apak - Büyülü Değil",
@@ -14741,7 +15073,8 @@
       "genre": "Çocuk Müzikali",
       "duration": "PT45M",
       "ageLimit": "3+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/sihirli-kutuphane-202510241345192d13426ab46440ceb5dca2b8a0aa6dcd.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/sihirli-kutuphane-202510241345192d13426ab46440ceb5dca2b8a0aa6dcd.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/sihirli-kutuphane"
     },
     {
       "title": "Sihirli Kütüphane",
@@ -14773,7 +15106,8 @@
       "genre": "Çocuk Müzikali",
       "duration": "PT45M",
       "ageLimit": "3+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/sihirli-kutuphane-202510241345192d13426ab46440ceb5dca2b8a0aa6dcd.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/sihirli-kutuphane-202510241345192d13426ab46440ceb5dca2b8a0aa6dcd.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/sihirli-kutuphane"
     },
     {
       "title": "Kaç Baba Kaç",
@@ -14817,7 +15151,10 @@
       "genre": "Komedi",
       "duration": "PT130M",
       "ageLimit": "12+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/kac-baba-kac-tiyatro-oyunu-2026928172033eaddd9889468416d8fa1a890a82a072a.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/kac-baba-kac-tiyatro-oyunu-2026928172033eaddd9889468416d8fa1a890a82a072a.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/kac-baba-kac-1",
+      "tiyatrolarRating": 7.5,
+      "tiyatrolarVotes": 73
     },
     {
       "title": "Stand up Kadıköy Açık Mikrofon Gecesi",
@@ -14860,7 +15197,10 @@
       "genre": "Trajedi, Dram, Tek Kişilik Gösteri",
       "duration": "PT75M",
       "ageLimit": "12+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/yaralarim-asktandir-202611231026325ac998b49a2240689a6001253d0073ad.jpg"
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/yaralarim-asktandir-202611231026325ac998b49a2240689a6001253d0073ad.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/yaralarim-asktandir",
+      "tiyatrolarRating": 7.7,
+      "tiyatrolarVotes": 273
     },
     {
       "title": "Guluk! Guluk!",

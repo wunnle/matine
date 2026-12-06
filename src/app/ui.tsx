@@ -198,6 +198,7 @@ export function groupByDay(events: Ev[], days: string[]): Map<string, Group[]> {
 export function score(e: Ev): number {
   const imdb = e.imdbRating ? Number.parseFloat(e.imdbRating) : NaN;
   if (Number.isFinite(imdb)) return imdb / 10;
+  if (e.tiyatrolarRating) return e.tiyatrolarRating / 10;
   const local = e.rating ? Number.parseFloat(e.rating) : NaN;
   if (Number.isFinite(local)) return local / 5;
   return -1;
@@ -271,6 +272,33 @@ function ImdbBlock({ e }: { e: Ev }) {
     </a>
   ) : (
     <span className={cls}>{body}</span>
+  );
+}
+
+/** The tiyatrolar.com.tr audience score ("alkış"), linking out to the play's page. */
+function TiyatrolarBlock({ e }: { e: Ev }) {
+  const { lang, t } = useT();
+  if (!e.tiyatrolarRating) return null;
+  const n = new Intl.NumberFormat(LOCALE[lang], { minimumFractionDigits: 1, maximumFractionDigits: 1 });
+  return (
+    <a
+      href={e.tiyatrolarUrl}
+      target="_blank"
+      rel="noreferrer"
+      className="inline-flex flex-wrap items-center gap-1.5 whitespace-nowrap rounded text-sm transition hover:opacity-80"
+    >
+      <span className="rounded bg-[#c8102e] px-1.5 py-0.5 text-[11px] font-bold tracking-tight text-white">
+        tiyatrolar
+      </span>
+      <StarIcon className="h-4 w-4 text-[#e8475f]" />
+      <span className="font-semibold text-white">{n.format(e.tiyatrolarRating)}</span>
+      <span className="text-neutral-500">/10</span>
+      {e.tiyatrolarVotes ? (
+        <span className="text-neutral-500">
+          · {t("votes", { n: new Intl.NumberFormat(LOCALE[lang]).format(e.tiyatrolarVotes) })}
+        </span>
+      ) : null}
+    </a>
   );
 }
 
@@ -512,6 +540,11 @@ function Hero({
           {e.imdbRating && (
             <div className="mt-2">
               <ImdbBlock e={e} />
+            </div>
+          )}
+          {!e.imdbRating && e.tiyatrolarRating && (
+            <div className="mt-2">
+              <TiyatrolarBlock e={e} />
             </div>
           )}
         </div>
@@ -1078,6 +1111,15 @@ function TileBody({
               IMDb
             </span>
             <span className="font-medium">{e.imdbRating}</span>
+          </span>
+        )}
+        {!e.imdbRating && e.tiyatrolarRating && (
+          <span
+            className="flex shrink-0 items-center gap-1 text-neutral-400"
+            title={`tiyatrolar.com.tr ${e.tiyatrolarRating}/10`}
+          >
+            <StarIcon className="h-3 w-3 text-neutral-500" />
+            <span className="font-medium">{e.tiyatrolarRating.toFixed(1)}</span>
           </span>
         )}
         {price && <span className="shrink-0 font-medium text-neutral-300">{price}</span>}

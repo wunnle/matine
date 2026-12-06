@@ -928,7 +928,7 @@ function TileBody({
           Card styling follows the TV launcher: a hairline edge and a wide soft shadow
           at rest; hover/focus lifts it and draws a white ring outside a small gap. */}
       <div
-        className={`relative z-0 aspect-[3/4] w-full overflow-hidden rounded-xl bg-neutral-900 outline-white outline-offset-[3px] transition-transform duration-150 ease-out group-hover:z-10 group-hover:scale-[1.06] group-hover:outline-4 group-focus-visible:z-10 group-focus-visible:scale-[1.06] group-focus-visible:outline-4 ${
+        className={`relative aspect-[3/4] w-full overflow-hidden rounded-xl bg-neutral-900 ${
           booked
             ? "shadow-[0_18px_40px_-14px_rgba(16,185,129,0.45)]"
             : "shadow-[0_0_0_1px_rgba(255,255,255,0.15),0_18px_40px_-14px_rgba(0,0,0,0.9)]"
@@ -972,7 +972,7 @@ function TileBody({
 
       {/* Title, then where, then when. */}
       <h3
-        className="mt-4 line-clamp-2 min-h-[1.6em] text-sm font-semibold leading-tight text-white"
+        className="mt-2.5 line-clamp-2 min-h-[1.6em] text-sm font-semibold leading-tight text-white"
         title={e.description}
       >
         {e.title}
@@ -1042,10 +1042,14 @@ export function Tile({
   const booked = group.some((o) => isBooked(o, day));
   const liked = !!show && isLiked(show.slug);
 
-  // The focus ring is drawn on the poster (see TileBody), not the whole button.
-  // In a row, the tiles you're not pointing at dim, like the launcher's unfocused rows.
+  // Like the launcher's cards: hover/focus lifts the whole tile, poster and info,
+  // onto a panel with a white ring outside a small gap. Padding is there at rest
+  // too so nothing shifts. In a row, the tiles you're not pointing at dim.
   const className =
-    "group w-32 shrink-0 snap-start transition-opacity duration-200 focus:outline-none sm:w-56 group-has-[button:hover]/row:opacity-55 hover:!opacity-100";
+    "group relative w-36 shrink-0 snap-start rounded-[20px] p-2 outline-white outline-offset-[3px] transition-[transform,opacity,background-color] duration-150 ease-out focus:outline-none sm:w-60 " +
+    "hover:z-10 hover:scale-[1.04] hover:bg-neutral-800/80 hover:shadow-[0_24px_48px_-16px_rgba(0,0,0,0.9)] hover:outline-4 hover:outline-solid " +
+    "focus-visible:z-10 focus-visible:scale-[1.04] focus-visible:bg-neutral-800/80 focus-visible:outline-4 focus-visible:outline-solid " +
+    "group-has-[button:hover]/row:opacity-55 hover:!opacity-100";
 
   // Every tile opens the detail view; the ticket link lives inside it, per venue.
   return (

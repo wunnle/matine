@@ -62,10 +62,11 @@ function DayRow({ iso, list }: { iso: string; list: Group[] }) {
 
       <div
         ref={strip}
-        className="-mx-4 mt-0.5 scroll-px-4 overflow-x-auto px-4 pb-3 pt-4 [scrollbar-color:theme(colors.neutral.800)_transparent] [scrollbar-width:thin]"
+        className="[scrollbar-color:theme(colors.neutral.800)_transparent] [scrollbar-width:thin] -mx-4 scroll-px-2 overflow-x-auto overflow-y-hidden px-2 pb-4 pt-5 sm:-mx-8 sm:-mt-1 sm:scroll-px-6 sm:px-6 sm:pb-6"
       >
-        {/* Padding on the scroller leaves room for the hover lift and ring, which it would clip */}
-        <div className="group/row flex snap-x snap-mandatory items-start gap-4">
+        {/* Padding on the scroller leaves room for the hover lift and ring, which it would clip.
+            Tiles carry their own p-2, so posters still line up with the heading. */}
+        <div className="group/row flex snap-x snap-mandatory items-start gap-2">
           {list.map((g, i) => (
             <Tile key={`${iso}-${g[0].title}-${i}`} group={g} day={iso} />
           ))}

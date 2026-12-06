@@ -120,6 +120,8 @@ const en = {
   clear: "clear",
   allPast: "Everything listed here has already happened.",
   venueFooter: "Listings follow the shared {city} payload, so this page changes whenever that does.",
+  madeBy: "made with ♥ by wunnle",
+  viewOnGitHub: "view on GitHub",
 };
 
 type Key = keyof typeof en;
@@ -208,6 +210,8 @@ const tr: Record<Key, string> = {
   clear: "temizle",
   allPast: "Burada listelenenlerin hepsi geçti.",
   venueFooter: "Liste {city} verisini izler; o değiştikçe bu sayfa da değişir.",
+  madeBy: "wunnle tarafından ♥ ile yapıldı",
+  viewOnGitHub: "GitHub'da gör",
 };
 
 const DICT: Record<Lang, Record<Key, string>> = { en, tr };

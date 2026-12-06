@@ -4,6 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { useCallback, useMemo, useRef, useState } from "react";
 import { useBooked, useLiked } from "@/lib/booked";
+import { KafagozFooter } from "./kafagoz-footer";
 import {
   showOf,
   ALL_DAYS as DAYS,
@@ -319,6 +320,7 @@ export default function HomePage() {
               </ul>
             </div>
           )}
+          <KafagozFooter className="mt-8 sm:col-span-2" />
         </footer>
       </div>
     </main>

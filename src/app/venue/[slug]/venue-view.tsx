@@ -10,6 +10,7 @@ import {
   type Category,
 } from "../../data";
 import { SearchButton } from "../../search";
+import { KafagozFooter } from "../../kafagoz-footer";
 import { fmt, groupByDay, Icon, longDay, rangeLabel, Tile, useToday } from "../../ui";
 import { CATEGORY_LABEL, kindLabel, useT } from "../../i18n";
 
@@ -198,6 +199,7 @@ export default function VenueView({ slug }: { slug: string }) {
           <p>
             {t("venueFooter", { city: META.city })}
           </p>
+          <KafagozFooter className="mt-8" />
         </footer>
       </div>
     </main>

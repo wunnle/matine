@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import Link from "next/link";
 import { useCallback, useMemo, useRef, useState } from "react";
 import { useBooked, useLiked } from "@/lib/booked";
@@ -141,11 +142,12 @@ export default function HomePage() {
 
   return (
     <main className="relative min-h-screen overflow-hidden bg-neutral-950 px-4 py-10 text-neutral-200 sm:px-8 sm:py-14">
-      {/* Warm ambient wash behind the top rows, so the page isn't flat black */}
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute -top-40 left-1/2 h-[36rem] w-[80rem] -translate-x-1/2 rounded-full bg-[radial-gradient(closest-side,rgba(180,83,9,0.18),transparent)] blur-2xl"
-      />
+      {/* An empty auditorium behind the header: its black upper half carries the text, the red rows
+          sink into the page under the filters. Photo: Unsplash evlkOfkQ5rE. */}
+      <div aria-hidden="true" className="pointer-events-none absolute inset-x-0 top-0 h-[30rem] sm:h-[38rem]">
+        <Image src="/seats.jpg" alt="" fill priority sizes="100vw" className="object-cover object-bottom opacity-60" />
+        <div className="absolute inset-0 bg-gradient-to-b from-neutral-950/30 via-transparent to-neutral-950" />
+      </div>
       <div className="relative mx-auto max-w-[110rem]">
         <header className="flex flex-wrap items-end justify-between gap-x-8 gap-y-4">
           <div>
@@ -169,12 +171,6 @@ export default function HomePage() {
               <dt className="text-xs uppercase tracking-wider text-neutral-500">Days</dt>
               <dd className="text-2xl font-semibold text-white">{days.length}</dd>
             </div>
-            {META.omitted > 0 && (
-              <div>
-                <dt className="text-xs uppercase tracking-wider text-neutral-500">Omitted</dt>
-                <dd className="text-2xl font-semibold text-neutral-500">{META.omitted}</dd>
-              </div>
-            )}
             {META.lastUpdated && (
               <div>
                 <dt className="text-xs uppercase tracking-wider text-neutral-500">Updated</dt>

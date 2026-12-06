@@ -63,13 +63,16 @@ function Other({ className }: Props) {
   );
 }
 
-/** Balloon — children's plays and family films */
+/** Teddy bear — children's plays and family films */
 function Kids({ className }: Props) {
   return (
     <svg {...base} className={className} aria-hidden>
-      <path d="M12 3a5.5 5.5 0 0 0-5.5 5.5c0 3.6 3 6.5 5.5 6.5s5.5-2.9 5.5-6.5A5.5 5.5 0 0 0 12 3Z" />
-      <path d="M11 15l-.5 1.5h3L13 15" />
-      <path d="M12 16.5c0 2-1.5 2.5-1.5 4.5" />
+      <circle cx="6.5" cy="6.5" r="2.5" />
+      <circle cx="17.5" cy="6.5" r="2.5" />
+      <circle cx="12" cy="13" r="7.5" />
+      <path d="M9.5 11.5h.01M14.5 11.5h.01" />
+      <ellipse cx="12" cy="15.5" rx="2.5" ry="2" />
+      <path d="M12 15v.5" />
     </svg>
   );
 }

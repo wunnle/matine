@@ -241,8 +241,8 @@ export const CATEGORY_LABEL: Record<Lang, Record<Category, string>> = {
   },
   tr: {
     stage: "Tiyatro",
-    screen: "Filmler",
-    music: "Müzik & festivaller",
+    screen: "Film",
+    music: "Müzik & festival",
     comedy: "Stand-up",
     kids: "Çocuk",
     other: "Diğer",

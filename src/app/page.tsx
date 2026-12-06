@@ -23,7 +23,6 @@ import {
   fmt,
   groupByDay,
   Icon,
-  rangeLabel,
   relativeDay,
   useToday,
   Tile,
@@ -163,9 +162,6 @@ export default function HomePage() {
 
           {/* Counts live in the header's dead right-hand space instead of another paragraph */}
           <div className="sm:text-right">
-          <p className="mb-2 text-xs uppercase tracking-wider text-neutral-500">
-            {days.length > 0 ? rangeLabel(days[0], days[days.length - 1], lang) : t("nothingUpcoming")}
-          </p>
           {/* Number first, label under it; dt stays first in the markup for screen readers */}
           <dl className="flex items-start gap-6 text-neutral-400 sm:justify-end">
             <div className="flex flex-col-reverse">
@@ -173,7 +169,7 @@ export default function HomePage() {
               <dd className="text-2xl font-semibold text-white">{upcoming.length}</dd>
             </div>
             <div className="flex flex-col-reverse">
-              <dt className="text-xs uppercase tracking-wider text-neutral-500">{t("venues")}</dt>
+              <dt className="text-xs uppercase tracking-wider text-neutral-500">{t("venueCount")}</dt>
               <dd className="text-2xl font-semibold text-white">{venues.length}</dd>
             </div>
             {META.lastUpdated && (

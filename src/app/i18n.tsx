@@ -37,7 +37,7 @@ const subscribe = (cb: () => void) => {
 export const useLang = () => useSyncExternalStore(subscribe, read, () => "en" as Lang);
 
 const en = {
-  tagline: "Plays, stand-up, concerts and indie cinema on {city}'s stages and screens, for the next two months.",
+  tagline: "The next two months on {city}'s stages and screens.",
   nothingUpcoming: "Nothing upcoming",
   events: "Events",
   days: "Days",
@@ -114,6 +114,7 @@ const en = {
   minutes: "{m}m",
   noMatch: "Nothing upcoming matches “{q}”.",
   listings: "Listings",
+  venueCount: "Venues",
   checkedLabel: "Checked",
   inventoryFrom: "Inventory from",
   clear: "clear",
@@ -124,7 +125,7 @@ const en = {
 type Key = keyof typeof en;
 
 const tr: Record<Key, string> = {
-  tagline: "{city} sahnelerinde ve perdelerinde önümüzdeki iki ay: oyunlar, stand-up, konserler ve bağımsız sinema.",
+  tagline: "{city} sahnelerinde ve perdelerinde önümüzdeki iki ay.",
   nothingUpcoming: "Yaklaşan etkinlik yok",
   events: "Etkinlik",
   days: "Gün",
@@ -201,6 +202,7 @@ const tr: Record<Key, string> = {
   minutes: "{m} dk",
   noMatch: "“{q}” ile eşleşen yaklaşan etkinlik yok.",
   listings: "Etkinlik",
+  venueCount: "Mekan",
   checkedLabel: "Kontrol",
   inventoryFrom: "Program kaynağı:",
   clear: "temizle",

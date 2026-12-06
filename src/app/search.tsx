@@ -10,6 +10,7 @@ import { useRouter } from "next/navigation";
 import { useEffect, useMemo, useRef, useState, useSyncExternalStore } from "react";
 import { categoryOf, CATEGORY_META, SHOWS, VENUES, type Show, type Venue } from "./data";
 import { Icon, longDay, posterOf, score, useToday } from "./ui";
+import { useBooked } from "@/lib/booked";
 
 const OPEN_EVENT = "matine:search";
 
@@ -93,6 +94,7 @@ export function SearchButton({ className = "" }: { className?: string }) {
 export function SearchPalette() {
   const router = useRouter();
   const today = useToday();
+  const isBooked = useBooked();
   const [open, setOpen] = useState(false);
   const [q, setQ] = useState("");
   const [active, setActive] = useState(0);
@@ -143,7 +145,7 @@ export function SearchPalette() {
       const next = upcoming(s.show.days);
       if (!next) continue;
       if (!terms.every((t) => s.hay.includes(t))) continue;
-      const booked = s.show.listings.some((l) => l.owned);
+      const booked = s.show.listings.some((l) => isBooked(l));
       // Title matches beat cast/venue matches; booked things float up when idle.
       const rank = !query
         ? (booked ? 10 : 0) + Math.max(0, score(s.show.listings[0]))
@@ -177,7 +179,7 @@ export function SearchPalette() {
     return topVenue
       ? [...venues.slice(0, 4), ...shows.slice(0, 12)]
       : [...shows.slice(0, query ? 12 : 8), ...venues.slice(0, 4)];
-  }, [q, today]);
+  }, [q, today, isBooked]);
 
   useEffect(() => {
     list.current
@@ -314,7 +316,8 @@ function ShowRow({ h }: { h: Extract<Hit, { type: "show" }> }) {
   const cat = categoryOf(e.kind);
   const poster = posterOf(e);
   const venues = new Set(h.show.listings.map((l) => l.venue?.trim()));
-  const booked = h.show.listings.some((l) => l.owned);
+  const isBooked = useBooked();
+  const booked = h.show.listings.some((l) => isBooked(l));
   return (
     <>
       <span className="h-12 w-9 shrink-0 overflow-hidden rounded-md bg-white/5 ring-1 ring-white/10">

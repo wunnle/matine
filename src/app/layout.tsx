@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Space_Grotesk, JetBrains_Mono } from "next/font/google";
 import { META } from "./data";
 import { SearchPalette } from "./search";
+import { Account } from "./account";
 import "./globals.css";
 import "./theme.css";
 
@@ -27,6 +28,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="en" className={`${display.variable} ${mono.variable} h-full antialiased`}>
       <body className="flex min-h-full flex-col bg-neutral-950 font-sans">
+        <Account />
         {children}
         <SearchPalette />
       </body>

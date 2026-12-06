@@ -1,8 +1,10 @@
 "use client";
 
 import Link from "next/link";
-import { useMemo, useRef, useState } from "react";
+import { useCallback, useMemo, useRef, useState } from "react";
+import { useBooked, useLiked } from "@/lib/booked";
 import {
+  showOf,
   ALL_DAYS as DAYS,
   CATEGORIES,
   CATEGORY_META,
@@ -72,19 +74,36 @@ function DayRow({ iso, list }: { iso: string; list: Group[] }) {
 
 export default function HomePage() {
   const [active, setActive] = useState<Category[]>([]);
+  const [mineOnly, setMineOnly] = useState(false);
   const today = useToday();
+  const isBooked = useBooked();
+  const isLiked = useLiked();
 
   /** Days still to come. Before hydration nothing is dropped, so SSR matches. */
   const days = useMemo(() => (today ? DAYS.filter((d) => d >= today) : DAYS), [today]);
+
+  /** Liked shows and booked listings: what the "Yours" chip narrows to. */
+  const isMine = useCallback(
+    (e: (typeof EVENTS)[number]) => {
+      const slug = showOf(e)?.slug;
+      return (!!slug && isLiked(slug)) || isBooked(e);
+    },
+    [isBooked, isLiked],
+  );
+  const mineCount = useMemo(
+    () => EVENTS.filter((e) => e.days.some((d) => !today || d >= today) && isMine(e)).length,
+    [isMine, today],
+  );
 
   const shown = useMemo(
     () =>
       EVENTS.filter(
         (e) =>
           (active.length === 0 || active.includes(categoryOf(e.kind))) &&
+          (!mineOnly || isMine(e)) &&
           e.days.some((d) => !today || d >= today),
       ),
-    [active, today],
+    [active, today, mineOnly, isMine],
   );
 
   const byDay = useMemo(() => groupByDay(shown, days), [shown, days]);
@@ -170,6 +189,23 @@ export default function HomePage() {
 
         <div className="mt-8 flex flex-wrap items-center gap-2">
           <SearchButton className="mr-2" />
+          {(mineCount > 0 || mineOnly) && (
+            <button
+              onClick={() => setMineOnly((v) => !v)}
+              aria-pressed={mineOnly}
+              className={`flex items-center gap-2 rounded-full px-4 py-2 text-sm font-medium ring-1 ring-inset transition ${
+                mineOnly
+                  ? "bg-rose-400/10 text-rose-200 ring-rose-400/30"
+                  : "bg-transparent text-neutral-400 ring-white/10 hover:text-white"
+              }`}
+            >
+              <svg viewBox="0 0 20 20" fill="currentColor" className={`h-4 w-4 ${mineOnly ? "" : "text-rose-400"}`} aria-hidden="true">
+                <path d="M10 16.5s-6.5-3.9-6.5-8.6A3.6 3.6 0 0 1 10 5.6a3.6 3.6 0 0 1 6.5 2.3c0 4.7-6.5 8.6-6.5 8.6Z" />
+              </svg>
+              Yours
+              <span className="text-neutral-500">{mineCount}</span>
+            </button>
+          )}
           {CATEGORIES.map((c) => {
             const on = active.includes(c);
             return (
@@ -189,9 +225,12 @@ export default function HomePage() {
             );
           })}
 
-          {active.length > 0 && (
+          {(active.length > 0 || mineOnly) && (
             <button
-              onClick={() => setActive([])}
+              onClick={() => {
+                setActive([]);
+                setMineOnly(false);
+              }}
               className="text-sm text-neutral-500 underline underline-offset-4 hover:text-neutral-300"
             >
               clear

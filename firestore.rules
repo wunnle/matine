@@ -1,0 +1,27 @@
+rules_version = '2';
+
+// Paste into Firebase console → Firestore Database → Rules → Publish.
+//
+// users/{uid}/marks/{key}: your likes and bought tickets (src/lib/sync.ts). Only you read or write
+// them. A mark document is exactly { mark, at }: mark is "like", "bought" or null (cleared), at is
+// when it changed, in ms. Anything else is refused, so a bad client can't leave data that breaks a
+// later sync. Everything else is closed.
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /users/{uid}/marks/{key} {
+      function isOwner() {
+        return request.auth != null && request.auth.uid == uid;
+      }
+      function isMark(data) {
+        return data.keys().hasOnly(['mark', 'at'])
+          && data.keys().hasAll(['mark', 'at'])
+          && (data.mark == null || data.mark in ['like', 'bought'])
+          && (data.at is int || data.at is float)
+          && data.at >= 0;
+      }
+
+      allow read, delete: if isOwner();
+      allow create, update: if isOwner() && key.size() <= 400 && isMark(request.resource.data);
+    }
+  }
+}

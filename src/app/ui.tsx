@@ -20,6 +20,8 @@ import {
   type Show,
 } from "./data";
 import { CATEGORY_ICON } from "./icons";
+import { useBooked, useLiked } from "@/lib/booked";
+import { boughtKey, likeKey, toggleMark } from "@/lib/marks";
 
 export function fmt(iso: string, opts: Intl.DateTimeFormatOptions) {
   return new Date(`${iso}T12:00:00`).toLocaleDateString("en-GB", opts);
@@ -130,15 +132,15 @@ export type Group = Ev[];
 
 /**
  * Bucket events by day and collapse each title into one tile, since the same
- * film plays several cinemas on the same evening. Booked first, then
- * best-reviewed, then earliest — time only breaks ties.
+ * film plays several cinemas on the same evening. Best-reviewed first, then
+ * earliest — time only breaks ties. Booked state is per viewer (signed in, or
+ * the owner's tickets), so it marks tiles but doesn't reorder the shared page.
  */
 export function groupByDay(events: Ev[], days: string[]): Map<string, Group[]> {
   const raw = new Map<string, Ev[]>(days.map((d) => [d, []]));
   for (const e of events) for (const d of e.days) raw.get(d)?.push(e);
 
   const first = (g: Group) => sessionTimes(g[0])[0] ?? "99:99";
-  const booked = (g: Group) => g.some((o) => o.owned);
 
   const out = new Map<string, Group[]>();
   for (const [day, list] of raw) {
@@ -151,16 +153,11 @@ export function groupByDay(events: Ev[], days: string[]): Map<string, Group[]> {
     }
 
     const groups = [...byTitle.values()];
-    // Within a group, a booked venue leads, then the earliest session.
+    // Within a group, the earliest session leads.
     for (const g of groups)
-      g.sort(
-        (a, b) =>
-          Number(!!b.owned) - Number(!!a.owned) ||
-          (sessionTimes(a)[0] ?? "99:99").localeCompare(sessionTimes(b)[0] ?? "99:99"),
-      );
+      g.sort((a, b) => (sessionTimes(a)[0] ?? "99:99").localeCompare(sessionTimes(b)[0] ?? "99:99"));
     groups.sort(
       (a, b) =>
-        Number(booked(b)) - Number(booked(a)) ||
         score(b[0]) - score(a[0]) ||
         first(a).localeCompare(first(b)),
     );
@@ -254,15 +251,48 @@ function Synopsis({ text }: { text: string }) {
 
 export const posterOf = (e: Ev) => (e.imdbImage ? imdbThumb(e.imdbImage) : e.image);
 
-/** Listings for one day, booked first, then earliest session. */
+/** Listings for one day, earliest session first. */
 export const listingsOn = (show: Show, day: string) =>
   show.listings
     .filter((e) => e.days.includes(day))
-    .sort(
-      (a, b) =>
-        Number(!!b.owned) - Number(!!a.owned) ||
-        (sessionTimes(a)[0] ?? "99:99").localeCompare(sessionTimes(b)[0] ?? "99:99"),
-    );
+    .sort((a, b) => (sessionTimes(a)[0] ?? "99:99").localeCompare(sessionTimes(b)[0] ?? "99:99"));
+
+function HeartIcon({ filled, className = "h-4 w-4" }: { filled?: boolean; className?: string }) {
+  return (
+    <svg
+      viewBox="0 0 20 20"
+      fill={filled ? "currentColor" : "none"}
+      stroke="currentColor"
+      strokeWidth="1.7"
+      className={className}
+      aria-hidden="true"
+    >
+      <path
+        d="M10 16.5s-6.5-3.9-6.5-8.6A3.6 3.6 0 0 1 10 5.6a3.6 3.6 0 0 1 6.5 2.3c0 4.7-6.5 8.6-6.5 8.6Z"
+        strokeLinejoin="round"
+      />
+    </svg>
+  );
+}
+
+/** Like toggle for a show. Works signed out too; signing in syncs it. */
+function LikeButton({ show }: { show: Show }) {
+  const liked = useLiked()(show.slug);
+  return (
+    <button
+      onClick={() => toggleMark(likeKey(show.slug), "like")}
+      aria-pressed={liked}
+      className={`${pill} ring-1 ring-inset ${
+        liked
+          ? "bg-rose-500/15 text-rose-300 ring-rose-400/40 hover:bg-rose-500/25"
+          : "bg-white/10 text-white ring-white/15 hover:bg-white/15"
+      }`}
+    >
+      <HeartIcon filled={liked} />
+      {liked ? "Liked" : "Like"}
+    </button>
+  );
+}
 
 /**
  * Native share sheet where there is one (phones, Safari), clipboard otherwise.
@@ -338,7 +368,9 @@ function Hero({
   const poster = posterOf(e);
   const href = `/event/${show.slug}`;
   const { share, label } = useShare(href, `${show.title} — ${META.city}`);
-  const ticket = show.listings.find((o) => o.owned && o.url) ?? show.listings.find((o) => o.url);
+  const isBooked = useBooked();
+  const mine = show.listings.find((o) => isBooked(o) && o.url);
+  const ticket = mine ?? show.listings.find((o) => o.url);
   const facts = [
     e.imdbYear ? String(e.imdbYear) : null,
     e.genre,
@@ -430,10 +462,11 @@ function Hero({
             rel="noreferrer"
             className={`${pill} bg-white text-neutral-950 hover:bg-neutral-200`}
           >
-            {ticket.owned ? "Your tickets" : "Get tickets"}
+            {mine ? "Your tickets" : "Get tickets"}
             <ExternalIcon />
           </a>
         )}
+        <LikeButton show={show} />
         <button
           onClick={share}
           className={`${pill} bg-white/10 text-white ring-1 ring-inset ring-white/15 hover:bg-white/15`}
@@ -524,15 +557,30 @@ function About({ e }: { e: Ev }) {
 }
 
 /** One venue on one day: where, when, how, and the ticket link. */
-function VenueCard({ o, atVenue, replace }: { o: Ev; atVenue?: string; replace?: boolean }) {
+function VenueCard({
+  o,
+  show,
+  day,
+  atVenue,
+  replace,
+}: {
+  o: Ev;
+  show: Show;
+  day: string;
+  atVenue?: string;
+  replace?: boolean;
+}) {
   const times = sessionTimes(o);
   const price = realPrice(o.price);
   const slug = venueSlug(o.venue ?? "");
   const unavailable = o.availability && !/^(available|listed)$/.test(o.availability);
+  const booked = useBooked()(o, day);
+  // The owner's emailed tickets can't be unmarked here; the daily job owns those.
+  const fromEmail = booked && !!o.owned;
   return (
     <li
       className={`rounded-2xl p-4 ${
-        o.owned ? "bg-emerald-400/10 ring-1 ring-inset ring-emerald-400/40" : "bg-white/[0.04] ring-1 ring-inset ring-white/[0.06]"
+        booked ?"bg-emerald-400/10 ring-1 ring-inset ring-emerald-400/40" : "bg-white/[0.04] ring-1 ring-inset ring-white/[0.06]"
       }`}
     >
       <div className="flex items-start justify-between gap-3">
@@ -556,7 +604,7 @@ function VenueCard({ o, atVenue, replace }: { o: Ev; atVenue?: string; replace?:
             )}
           </p>
         </div>
-        {o.owned ? (
+        {booked ? (
           <span className="shrink-0 rounded-full bg-emerald-400 px-2.5 py-1 text-[11px] font-bold uppercase tracking-wider text-neutral-950">
             Booked
           </span>
@@ -584,6 +632,21 @@ function VenueCard({ o, atVenue, replace }: { o: Ev; atVenue?: string; replace?:
             .filter(Boolean)
             .join(" · ")}
         </span>
+        <span className="flex flex-wrap items-center gap-2">
+        {!fromEmail && (
+          <button
+            onClick={() => toggleMark(boughtKey(show.slug, day, slug), "bought")}
+            aria-pressed={booked}
+            className={`inline-flex items-center gap-1 rounded-full px-3 py-1.5 font-medium ring-1 ring-inset transition ${
+              booked
+                ? "text-emerald-300 ring-emerald-400/40 hover:bg-emerald-400/10"
+                : "text-neutral-300 ring-white/15 hover:bg-white/10 hover:text-white"
+            }`}
+          >
+            <CheckIcon className="h-3 w-3" />
+            {booked ? "Bought" : "I bought tickets"}
+          </button>
+        )}
         {o.url ? (
           <a
             href={o.url}
@@ -596,6 +659,7 @@ function VenueCard({ o, atVenue, replace }: { o: Ev; atVenue?: string; replace?:
         ) : (
           <span className="text-neutral-600">no ticket link</span>
         )}
+        </span>
       </div>
     </li>
   );
@@ -660,7 +724,7 @@ function Schedule({
           )}
           <ul className={`grid gap-2 ${wide ? "md:grid-cols-2 xl:grid-cols-3" : ""}`}>
             {listingsOn(show, d).map((o, i) => (
-              <VenueCard key={`${o.venue}-${i}`} o={o} atVenue={atVenue} replace={replace} />
+              <VenueCard key={`${o.venue}-${i}`} o={o} show={show} day={d} atVenue={atVenue} replace={replace} />
             ))}
           </ul>
         </div>
@@ -822,9 +886,13 @@ function TileBody({
   e,
   extra = 0,
   subtitle,
+  booked = false,
+  liked = false,
 }: {
   e: Ev;
   extra?: number;
+  booked?: boolean;
+  liked?: boolean;
   /** Replaces the venue line where the venue is already obvious from context. */
   subtitle?: string;
 }) {
@@ -857,13 +925,21 @@ function TileBody({
       {/* 3:4 matches the source posters (600x800), so nothing gets cropped. */}
       <div
         className={`relative aspect-[3/4] w-full overflow-hidden rounded-3xl transition ${
-          e.owned
+          booked
             ? "shadow-lg shadow-emerald-500/25"
             : "ring-1 ring-white/10 group-hover:ring-white/30"
         }`}
       >
         {art}
-        {e.owned && (
+        {liked && !booked && (
+          <span
+            title="Liked"
+            className="absolute left-2 top-2 flex h-7 w-7 items-center justify-center rounded-full bg-black/70 text-rose-400 ring-1 ring-inset ring-white/20 backdrop-blur-sm"
+          >
+            <HeartIcon filled className="h-4 w-4" />
+          </span>
+        )}
+        {booked && (
           <>
             <span
               title="You have tickets"
@@ -957,6 +1033,10 @@ export function Tile({
   const extra = group.length - 1;
   const show = showOf(e);
   const close = useCallback(() => setOpen(false), []);
+  const isBooked = useBooked();
+  const isLiked = useLiked();
+  const booked = group.some((o) => isBooked(o, day));
+  const liked = !!show && isLiked(show.slug);
 
   const className =
     "group w-32 shrink-0 snap-start focus:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-offset-neutral-950 sm:w-56 " +
@@ -966,7 +1046,7 @@ export function Tile({
   return (
     <>
       <button onClick={() => setOpen(true)} className={`${className} text-left`}>
-        <TileBody e={e} extra={extra} subtitle={subtitle} />
+        <TileBody e={e} extra={extra} subtitle={subtitle} booked={booked} liked={liked} />
       </button>
       {open && show && (
         <EventDialog show={show} day={day ?? e.days[0]} atVenue={atVenue} onClose={close} />

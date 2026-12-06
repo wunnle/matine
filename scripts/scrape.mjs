@@ -43,6 +43,9 @@ const THEATRE_VENUES = [
   // Rows say "DasDas Sahne" or "DasDas Ataşehir" by show, and the İstinyePark
   // branch is also DasDas, so this one matches on the venue link instead.
   { name: "DasDas Ataşehir", loc: 27434, match: "dasdas", href: "/mekan/dasdas-atasehir" },
+  // European side, so a different city on Biletinial. Plays only: its theatre
+  // tab also carries stand-up, and its concerts aren't wanted here.
+  { name: "Zorlu PSM", loc: 5736, match: "zorlu psm", city: { id: "5", url: "istanbul-avrupa" }, playsOnly: true },
 ];
 
 const CINEMAS = [
@@ -64,7 +67,7 @@ const MIXED_VENUES = [
 ];
 const MIXED_KINDS = { tiyatro: "theatre", muzik: "concert", etkinlik: "event" };
 
-const AREAS = { "bostancı gösteri merkezi": "Bostancı/Kadıköy", kozzy: "Kozyatağı/Kadıköy", dasdas: "Ataşehir" };
+const AREAS = { "bostancı gösteri merkezi": "Bostancı/Kadıköy", kozzy: "Kozyatağı/Kadıköy", dasdas: "Ataşehir", "zorlu psm": "Zincirlikuyu/Beşiktaş" };
 
 // Sinan has turned these down; payload preferences can add more.
 const REJECTED = [
@@ -290,7 +293,7 @@ function hallOf(raw, v) {
   const words = v.match.split(" ").length;
   const rest = lower(name).startsWith(v.match) ? name.split(/\s+/).slice(words).join(" ") : "";
   const hall = rest
-    .replace(/^[\s\-–·:(]+|[\s)]+$/g, "")
+    .replace(/^[\s\-–·:(]+|[\s),.;]+$/g, "")
     .replace(/^Salon ([A-Z])$/, "$1 Salonu")
     .trim();
   return hall && lower(hall) !== lower(v.name) ? hall : undefined;
@@ -300,12 +303,13 @@ async function theatreVenue(v) {
   const report = { venue: v.name, productions: 0, sessions: 0, soldOut: 0 };
   let rowsParsed = 0;
   venueReports.push(report);
-  const tab = `${BASE}/tr-tr/tiyatro/istanbul-anadolu?loc=${v.loc}`;
+  const city = v.city ?? { id: "77", url: "istanbul-anadolu" };
+  const tab = `${BASE}/tr-tr/tiyatro/${city.url}?loc=${v.loc}`;
   sources.push({ provider: "Biletinial", kind: "venue", venue: v.name, url: tab, checkedAt: today });
   const items = [];
   for (let page = 0; page < 10; page++) {
     const q = new URLSearchParams({
-      region: "tr-tr", cityId: "77", cityUrl: "istanbul-anadolu", order: "0", isKids: "false",
+      region: "tr-tr", cityId: city.id, cityUrl: city.url, order: "0", isKids: "false",
       isCampaign: "false", isForeign: "false", organizerUrl: "tiyatro", page: String(page), loc: String(v.loc),
     });
     const res = await get(`/List/GetMoreItems?${q}`, { ajax: true, json: true });
@@ -324,6 +328,7 @@ async function theatreVenue(v) {
         if (row.day && row.time) rowsParsed++;
         const here = v.href ? row.venueHref.includes(v.href) : lower(row.venue).startsWith(v.match);
         if (!row.day || !inWindow(row.day) || !here) continue;
+        if (v.playsOnly && /stand[ -]?up|talk show|söyleşi/i.test(`${item.name} ${item.seoUrl} ${info.genre || ""}`)) continue;
         if (!row.buyable) {
           report.soldOut++;
           continue;

@@ -117,7 +117,8 @@ const isKids = (e: Ev) =>
   /çocuk|animasyon/i.test(e.genre ?? "") ||
   (e.kind !== "film" && /aile/i.test(e.genre ?? "")) ||
   /çocuk|masal/i.test(e.title) ||
-  /^[0-4]\+/.test(e.ageLimit ?? "") ||
+  // Ballet and opera are often rated 4+ without being children's shows.
+  (/^[0-4]\+/.test(e.ageLimit ?? "") && !/bale|opera/i.test(e.genre ?? "")) ||
   (e.formats ?? []).some((f) => /dublaj/i.test(f));
 
 /** Unknown kinds land in "other" rather than crashing or being silently dropped. */

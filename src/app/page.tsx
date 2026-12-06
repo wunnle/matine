@@ -155,7 +155,7 @@ export default function HomePage() {
       <div className="relative mx-auto max-w-[110rem]">
         <header className="flex flex-wrap items-end justify-between gap-x-8 gap-y-4">
           <div>
-            <h1 className="font-[family-name:var(--font-marquee)] text-5xl font-semibold tracking-tight text-white sm:text-6xl">Matine</h1>
+            <h1 className="logo-3d font-[family-name:var(--font-marquee)] text-5xl font-semibold tracking-tight sm:text-6xl">Matine</h1>
             <p className="mt-2 max-w-xl text-[15px] text-neutral-400">
               {t("tagline", { city: META.city })}
             </p>
@@ -163,16 +163,21 @@ export default function HomePage() {
 
           {/* Counts live in the header's dead right-hand space instead of another paragraph */}
           <div className="sm:text-right">
-          <p className="mb-3 text-sm uppercase tracking-widest text-neutral-500">
+          <p className="mb-2 text-xs uppercase tracking-wider text-neutral-500">
             {days.length > 0 ? rangeLabel(days[0], days[days.length - 1], lang) : t("nothingUpcoming")}
           </p>
-          <dl className="flex items-end gap-6 text-neutral-400 sm:justify-end">
-            <div>
+          {/* Number first, label under it; dt stays first in the markup for screen readers */}
+          <dl className="flex items-start gap-6 text-neutral-400 sm:justify-end">
+            <div className="flex flex-col-reverse">
               <dt className="text-xs uppercase tracking-wider text-neutral-500">{t("events")}</dt>
               <dd className="text-2xl font-semibold text-white">{upcoming.length}</dd>
             </div>
+            <div className="flex flex-col-reverse">
+              <dt className="text-xs uppercase tracking-wider text-neutral-500">{t("venues")}</dt>
+              <dd className="text-2xl font-semibold text-white">{venues.length}</dd>
+            </div>
             {META.lastUpdated && (
-              <div>
+              <div className="flex flex-col-reverse">
                 <dt className="text-xs uppercase tracking-wider text-neutral-500">{t("updated")}</dt>
                 <dd className="text-2xl font-semibold text-neutral-400">
                   {fmt(META.lastUpdated, { day: "numeric", month: "short" }, lang)}

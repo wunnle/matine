@@ -8,3 +8,23 @@
 :root {
   color-scheme: dark;
 }
+
+/*
+ * Old movie-title extrusion: a stepped block of shade running down-right from
+ * each letter, darkening as it recedes, then a soft cast shadow on the page.
+ */
+.logo-3d {
+  color: #f5f1ea;
+  text-shadow:
+    1px 1px 0 #8a8580,
+    2px 2px 0 #7a7570,
+    3px 3px 0 #6a6560,
+    4px 4px 0 #5a5550,
+    5px 5px 0 #4b4743,
+    6px 6px 0 #3e3a37,
+    7px 7px 0 #322f2c,
+    8px 8px 0 #282523,
+    9px 9px 0 #1f1d1b,
+    10px 10px 0 #181614,
+    14px 16px 14px rgba(0, 0, 0, 0.75);
+}

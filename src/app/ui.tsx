@@ -60,8 +60,8 @@ export const rangeLabel = (start: string, end: string, lang: Lang = "en") => {
   const sameYear = start.slice(0, 4) === end.slice(0, 4);
   const left = sameMonth
     ? fmt(start, { day: "numeric" }, lang)
-    : fmt(start, sameYear ? { day: "numeric", month: "long" } : { day: "numeric", month: "long", year: "numeric" }, lang);
-  return `${left} – ${fmt(end, { day: "numeric", month: "long", year: "numeric" }, lang)}`;
+    : fmt(start, sameYear ? { day: "numeric", month: "short" } : { day: "numeric", month: "short", year: "numeric" }, lang);
+  return `${left} – ${fmt(end, { day: "numeric", month: "short", year: "numeric" }, lang)}`;
 };
 
 

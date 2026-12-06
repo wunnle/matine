@@ -234,7 +234,7 @@ export const CATEGORY_LABEL: Record<Lang, Record<Category, string>> = {
     other: "Other",
   },
   tr: {
-    stage: "Sahne",
+    stage: "Tiyatro",
     screen: "Filmler",
     music: "Müzik & festivaller",
     comedy: "Stand-up",

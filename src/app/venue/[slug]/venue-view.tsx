@@ -92,17 +92,17 @@ export default function VenueView({ slug }: { slug: string }) {
             </p>
           </div>
 
-          <dl className="flex items-end gap-6 text-neutral-400">
-            <div>
+          <dl className="flex items-start gap-6 text-neutral-400">
+            <div className="flex flex-col-reverse">
               <dt className="text-xs uppercase tracking-wider text-neutral-500">{t("listings")}</dt>
               <dd className="text-2xl font-semibold text-white">{upcoming.length}</dd>
             </div>
-            <div>
+            <div className="flex flex-col-reverse">
               <dt className="text-xs uppercase tracking-wider text-neutral-500">{t("days")}</dt>
               <dd className="text-2xl font-semibold text-white">{days.length}</dd>
             </div>
             {venue.source?.checkedAt && (
-              <div>
+              <div className="flex flex-col-reverse">
                 <dt className="text-xs uppercase tracking-wider text-neutral-500">{t("checkedLabel")}</dt>
                 <dd className="text-2xl font-semibold text-neutral-400">
                   {fmt(venue.source.checkedAt, { day: "numeric", month: "short" }, lang)}

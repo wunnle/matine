@@ -911,12 +911,12 @@ function TileBody({
       src={e.image}
       alt=""
       loading="lazy"
-      className="h-full w-full object-cover transition duration-300 group-hover:scale-105"
+      className="h-full w-full object-cover"
     />
   ) : (
     <div
       aria-hidden="true"
-      className="flex h-full w-full items-center justify-center bg-gradient-to-br from-white/[0.08] to-white/[0.02] transition duration-300 group-hover:scale-105"
+      className="flex h-full w-full items-center justify-center bg-gradient-to-br from-white/[0.08] to-white/[0.02]"
     >
       <Icon cat={cat} className={`h-12 w-12 opacity-40 ${meta.text}`} />
     </div>
@@ -924,12 +924,14 @@ function TileBody({
 
   return (
     <>
-      {/* 3:4 matches the source posters (600x800), so nothing gets cropped. */}
+      {/* 3:4 matches the source posters (600x800), so nothing gets cropped.
+          Card styling follows the TV launcher: a hairline edge and a wide soft shadow
+          at rest; hover/focus lifts it and draws a white ring outside a small gap. */}
       <div
-        className={`relative aspect-[3/4] w-full overflow-hidden rounded-3xl transition ${
+        className={`relative z-0 aspect-[3/4] w-full overflow-hidden rounded-xl bg-neutral-900 outline-white outline-offset-[3px] transition-transform duration-150 ease-out group-hover:z-10 group-hover:scale-[1.06] group-hover:outline-4 group-focus-visible:z-10 group-focus-visible:scale-[1.06] group-focus-visible:outline-4 ${
           booked
-            ? "shadow-lg shadow-emerald-500/25"
-            : "ring-1 ring-white/10 group-hover:ring-white/30"
+            ? "shadow-[0_18px_40px_-14px_rgba(16,185,129,0.45)]"
+            : "shadow-[0_0_0_1px_rgba(255,255,255,0.15),0_18px_40px_-14px_rgba(0,0,0,0.9)]"
         }`}
       >
         {art}
@@ -957,7 +959,7 @@ function TileBody({
             {/* Drawn above the overlay so the border reads as inset, not outlined */}
             <span
               aria-hidden="true"
-              className="pointer-events-none absolute inset-0 rounded-3xl ring-4 ring-inset ring-emerald-400"
+              className="pointer-events-none absolute inset-0 rounded-xl ring-4 ring-inset ring-emerald-400"
             />
           </>
         )}
@@ -970,7 +972,7 @@ function TileBody({
 
       {/* Title, then where, then when. */}
       <h3
-        className="mt-2.5 line-clamp-2 min-h-[1.6em] text-sm font-semibold leading-tight text-white"
+        className="mt-4 line-clamp-2 min-h-[1.6em] text-sm font-semibold leading-tight text-white"
         title={e.description}
       >
         {e.title}
@@ -1040,9 +1042,10 @@ export function Tile({
   const booked = group.some((o) => isBooked(o, day));
   const liked = !!show && isLiked(show.slug);
 
+  // The focus ring is drawn on the poster (see TileBody), not the whole button.
+  // In a row, the tiles you're not pointing at dim, like the launcher's unfocused rows.
   const className =
-    "group w-32 shrink-0 snap-start focus:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-offset-neutral-950 sm:w-56 " +
-    CATEGORY_META[categoryOf(e.kind)].ring;
+    "group w-32 shrink-0 snap-start transition-opacity duration-200 focus:outline-none sm:w-56 group-has-[button:hover]/row:opacity-55 hover:!opacity-100";
 
   // Every tile opens the detail view; the ticket link lives inside it, per venue.
   return (

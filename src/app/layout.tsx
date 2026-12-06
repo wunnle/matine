@@ -14,13 +14,13 @@ const mono = JetBrains_Mono({ subsets: ["latin"], variable: "--font-code" });
  * window updates the tab and any shared link along with the page.
  */
 export function generateMetadata(): Metadata {
-  const title = `Matine · ${META.city}`;
-  const window = `${META.range.start} to ${META.range.end}`;
+  const title = "Matine";
+  const description = `Plays, stand-up, concerts and indie cinema on ${META.city}'s stages and screens, for the next two months.`;
   return {
     metadataBase: new URL("https://matine.kafagoz.com"),
     title,
-    description: `What's on in ${META.city}: theatre, stand-up, music and cinema, ${window}.`,
-    openGraph: { title, description: `What's on in ${META.city}, ${window}.` },
+    description,
+    openGraph: { title, description },
   };
 }
 

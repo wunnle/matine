@@ -63,10 +63,22 @@ function Other({ className }: Props) {
   );
 }
 
+/** Balloon — children's plays and family films */
+function Kids({ className }: Props) {
+  return (
+    <svg {...base} className={className} aria-hidden>
+      <path d="M12 3a5.5 5.5 0 0 0-5.5 5.5c0 3.6 3 6.5 5.5 6.5s5.5-2.9 5.5-6.5A5.5 5.5 0 0 0 12 3Z" />
+      <path d="M11 15l-.5 1.5h3L13 15" />
+      <path d="M12 16.5c0 2-1.5 2.5-1.5 4.5" />
+    </svg>
+  );
+}
+
 export const CATEGORY_ICON: Record<Category, (p: Props) => React.ReactElement> = {
   stage: Stage,
   comedy: Comedy,
   music: Music,
   screen: Screen,
+  kids: Kids,
   other: Other,
 };

@@ -70,7 +70,7 @@ export default function VenueView({ slug }: { slug: string }) {
             href="/"
             className="text-sm text-neutral-500 transition hover:text-neutral-300"
           >
-            ← All {META.city} events
+            ← Matine
           </Link>
           <SearchButton />
         </div>

@@ -10,6 +10,7 @@ import {
   CATEGORY_META,
   categoryOf,
   CINEMAS,
+  DEFAULT_CATEGORIES,
   EVENTS,
   META,
   SOURCES,
@@ -73,7 +74,9 @@ function DayRow({ iso, list }: { iso: string; list: Group[] }) {
 }
 
 export default function HomePage() {
-  const [active, setActive] = useState<Category[]>([]);
+  const [active, setActive] = useState<Category[]>(DEFAULT_CATEGORIES);
+  const isDefault =
+    active.length === DEFAULT_CATEGORIES.length && DEFAULT_CATEGORIES.every((c) => active.includes(c));
   const [mineOnly, setMineOnly] = useState(false);
   const today = useToday();
   const isBooked = useBooked();
@@ -99,7 +102,7 @@ export default function HomePage() {
     () =>
       EVENTS.filter(
         (e) =>
-          (active.length === 0 || active.includes(categoryOf(e.kind))) &&
+          active.includes(categoryOf(e.kind)) &&
           (!mineOnly || isMine(e)) &&
           e.days.some((d) => !today || d >= today),
       ),
@@ -149,9 +152,11 @@ export default function HomePage() {
             <p className="text-sm uppercase tracking-widest text-neutral-500">
               {days.length > 0 ? rangeLabel(days[0], days[days.length - 1]) : "Nothing upcoming"}
             </p>
-            <h1 className="mt-1 text-4xl font-light tracking-tight text-white sm:text-5xl">
-              {META.city} events
-            </h1>
+            <h1 className="mt-1 text-4xl font-light tracking-tight text-white sm:text-5xl">Matine</h1>
+            <p className="mt-2 max-w-xl text-[15px] text-neutral-400">
+              Plays, stand-up, concerts and indie cinema on {META.city}&apos;s stages and screens, for
+              the next two months.
+            </p>
           </div>
 
           {/* Counts live in the header's dead right-hand space instead of another paragraph */}
@@ -225,15 +230,15 @@ export default function HomePage() {
             );
           })}
 
-          {(active.length > 0 || mineOnly) && (
+          {(!isDefault || mineOnly) && (
             <button
               onClick={() => {
-                setActive([]);
+                setActive(DEFAULT_CATEGORIES);
                 setMineOnly(false);
               }}
               className="text-sm text-neutral-500 underline underline-offset-4 hover:text-neutral-300"
             >
-              clear
+              reset
             </button>
           )}
         </div>

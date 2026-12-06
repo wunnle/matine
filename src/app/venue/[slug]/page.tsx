@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { META, VENUES, venueBySlug } from "../../data";
+import { VENUES, venueBySlug } from "../../data";
 import VenueView from "./venue-view";
 
 type Params = { params: Promise<{ slug: string }> };
@@ -17,7 +17,7 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
   const venue = venueBySlug(slug);
   if (!venue) return {};
   return {
-    title: `${venue.name} — ${META.city} events`,
+    title: `${venue.name} · Matine`,
     description: `Everything on at ${venue.name}${
       venue.areas[0] ? `, ${venue.areas[0]}` : ""
     }: ${venue.events.length} listings.`,

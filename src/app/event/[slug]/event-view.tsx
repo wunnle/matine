@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { META, showBySlug } from "../../data";
+import { showBySlug } from "../../data";
 import { SearchButton } from "../../search";
 import { EventPage } from "../../ui";
 
@@ -14,7 +14,7 @@ export default function EventView({ slug }: { slug: string }) {
       <div className="relative mx-auto max-w-6xl">
         <div className="mb-8 flex items-center justify-between gap-4">
           <Link href="/" className="text-sm text-neutral-500 transition hover:text-neutral-300">
-            ← All {META.city} events
+            ← Matine
           </Link>
           <SearchButton />
         </div>

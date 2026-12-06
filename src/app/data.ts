@@ -7,7 +7,7 @@ import payload from "../../event-data.json";
  * the page follows.
  */
 
-export type Category = "stage" | "comedy" | "music" | "screen" | "other";
+export type Category = "stage" | "comedy" | "music" | "screen" | "kids" | "other";
 
 export type Ev = {
   days: string[];
@@ -91,7 +91,20 @@ const KIND_CATEGORY: Record<string, Category> = {
   cinema: "screen",
   "open-air cinema": "screen",
   screening: "screen",
+  kids: "kids",
 };
+
+/**
+ * Children's plays and family films get their own category, off by default, so they don't crowd
+ * the grid. Biletinial tags most plays "Çocuk Oyunu"/"Çocuk Müzikali"; the rest show it in the
+ * title, a toddler age limit (4+ or under), or a Turkish dub, which in Kadıköy's cinemas means a
+ * family film.
+ */
+const isKids = (e: Ev) =>
+  /çocuk|aile|animasyon/i.test(e.genre ?? "") ||
+  /çocuk|masal/i.test(e.title) ||
+  /^[0-4]\+/.test(e.ageLimit ?? "") ||
+  (e.formats ?? []).some((f) => /dublaj/i.test(f));
 
 /** Unknown kinds land in "other" rather than crashing or being silently dropped. */
 export const categoryOf = (kind: string): Category =>
@@ -137,6 +150,14 @@ export const CATEGORY_META: Record<
     ring: "ring-sky-400/40",
     card: "border-sky-400/15 bg-sky-400/[0.06] hover:border-sky-400/25 hover:bg-sky-400/[0.02]",
   },
+  kids: {
+    label: "Kids",
+    dot: "bg-lime-400",
+    text: "text-lime-400",
+    chip: "bg-lime-400/10 text-lime-200 ring-lime-400/30",
+    ring: "ring-lime-400/40",
+    card: "border-lime-400/15 bg-lime-400/[0.06] hover:border-lime-400/25 hover:bg-lime-400/[0.02]",
+  },
   other: {
     label: "Other",
     dot: "bg-emerald-400",
@@ -167,7 +188,7 @@ const EXTRA_DAYS = [...new Set(data.events.flatMap((e) => e.days))]
 
 export const ALL_DAYS = [...DAYS, ...EXTRA_DAYS].sort();
 
-export const EVENTS: Ev[] = data.events;
+export const EVENTS: Ev[] = data.events.map((e) => (isKids(e) ? { ...e, kind: "kids" } : e));
 export const CINEMAS = data.cinemas ?? [];
 
 export const SOURCES = data.sources ?? [];
@@ -318,3 +339,6 @@ export const showHref = (e: Ev) => {
 export const CATEGORIES = (Object.keys(CATEGORY_META) as Category[]).filter((c) =>
   EVENTS.some((e) => categoryOf(e.kind) === c),
 );
+
+/** What the home page shows before anyone touches the filters: everything but kids. */
+export const DEFAULT_CATEGORIES = CATEGORIES.filter((c) => c !== "kids");

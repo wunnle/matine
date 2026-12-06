@@ -25,7 +25,7 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
   const summary = `${e.kind[0].toUpperCase()}${e.kind.slice(1)} at ${where}, ${META.city} · ${when}`;
   const description = e.description ? `${summary}. ${e.description.slice(0, 160)}` : summary;
   const poster = e.imdbImage ? imdbThumb(e.imdbImage) : e.image;
-  const title = `${show.title} — ${META.city} events`;
+  const title = `${show.title} · Matine`;
   return {
     title,
     description,

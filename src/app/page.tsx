@@ -154,7 +154,7 @@ export default function HomePage() {
             <p className="text-sm uppercase tracking-widest text-neutral-500">
               {days.length > 0 ? rangeLabel(days[0], days[days.length - 1]) : "Nothing upcoming"}
             </p>
-            <h1 className="mt-1 text-4xl font-light tracking-tight text-white sm:text-5xl">Matine</h1>
+            <h1 className="mt-1 font-[family-name:var(--font-marquee)] text-5xl text-white sm:text-6xl">Matine</h1>
             <p className="mt-2 max-w-xl text-[15px] text-neutral-400">
               Plays, stand-up, concerts and indie cinema on {META.city}&apos;s stages and screens, for
               the next two months.

@@ -13,6 +13,7 @@
 //   --start YYYY-MM-DD                          override the window start
 import fs from "node:fs";
 import path from "node:path";
+import { enrichFilms } from "./tmdb.mjs";
 
 const BASE = "https://biletinial.com";
 const UA =
@@ -39,6 +40,9 @@ const THEATRE_VENUES = [
   { name: "Ka Sahne Kadıköy", loc: 29286, match: "ka sahne kadıköy" },
   { name: "Babil Sahne", loc: 26614, match: "babil sahne" },
   { name: "Fil Sahne", loc: 40721, match: "fil sahne" },
+  // Rows say "DasDas Sahne" or "DasDas Ataşehir" by show, and the İstinyePark
+  // branch is also DasDas, so this one matches on the venue link instead.
+  { name: "DasDas Ataşehir", loc: 27434, match: "dasdas", href: "/mekan/dasdas-atasehir" },
 ];
 
 const CINEMAS = [
@@ -60,7 +64,7 @@ const MIXED_VENUES = [
 ];
 const MIXED_KINDS = { tiyatro: "theatre", muzik: "concert", etkinlik: "event" };
 
-const AREAS = { "bostancı gösteri merkezi": "Bostancı/Kadıköy", kozzy: "Kozyatağı/Kadıköy" };
+const AREAS = { "bostancı gösteri merkezi": "Bostancı/Kadıköy", kozzy: "Kozyatağı/Kadıköy", dasdas: "Ataşehir" };
 
 // Sinan has turned these down; payload preferences can add more.
 const REJECTED = [
@@ -275,6 +279,23 @@ function sessionRows(html) {
   });
 }
 
+/**
+ * Biletinial names a session's place "<venue> <hall>" in a dozen spellings
+ * ("Caddebostan Kültür Merkezi A Salonu", "… Salon A", "… (Büyük Salon)",
+ * "Paribu ART Ana Sahne - Ayakta"). We list the venue under our own name and
+ * keep the hall apart, so one venue is one page.
+ */
+function hallOf(raw, v) {
+  const name = clean(raw || "");
+  const words = v.match.split(" ").length;
+  const rest = lower(name).startsWith(v.match) ? name.split(/\s+/).slice(words).join(" ") : "";
+  const hall = rest
+    .replace(/^[\s\-–·:(]+|[\s)]+$/g, "")
+    .replace(/^Salon ([A-Z])$/, "$1 Salonu")
+    .trim();
+  return hall && lower(hall) !== lower(v.name) ? hall : undefined;
+}
+
 async function theatreVenue(v) {
   const report = { venue: v.name, productions: 0, sessions: 0, soldOut: 0 };
   let rowsParsed = 0;
@@ -301,7 +322,8 @@ async function theatreVenue(v) {
       const info = details(html);
       for (const row of sessionRows(html)) {
         if (row.day && row.time) rowsParsed++;
-        if (!row.day || !inWindow(row.day) || !lower(row.venue).startsWith(v.match)) continue;
+        const here = v.href ? row.venueHref.includes(v.href) : lower(row.venue).startsWith(v.match);
+        if (!row.day || !inWindow(row.day) || !here) continue;
         if (!row.buyable) {
           report.soldOut++;
           continue;
@@ -312,7 +334,8 @@ async function theatreVenue(v) {
           days: [row.day],
           kind: isStandUp(`${item.name} ${item.seoUrl} ${info.genre || ""}`) ? "stand-up" : "theatre",
           time: row.time,
-          venue: row.venue,
+          venue: v.name,
+          ...(v.href ? {} : { hall: hallOf(row.venue, v) }),
           area: AREAS[v.match] || "Kadıköy",
           price: row.price || "price unavailable",
           url: `${url}/${row.id}`,
@@ -468,7 +491,8 @@ async function mixedVenue(v) {
           days: [row.day],
           kind,
           time: row.time,
-          venue: row.venue || v.name,
+          venue: v.name,
+          hall: hallOf(row.venue, v),
           area: v.area,
           price: row.price || "price unavailable",
           url: `${url}/${row.id}`,
@@ -553,6 +577,8 @@ for (const e of scraped) {
   for (const [k, v] of Object.entries(extra)) if (k === "title" || e[k] === undefined) e[k] = v;
 }
 
+const tmdbReport = await enrichFilms(scraped);
+
 // A venue whose sweep broke keeps its previous records rather than vanishing.
 const brokenVenues = venueReports.filter((r) => r.broken).map((r) => lower(r.venue));
 const scrapedVenue = (venue) => {
@@ -625,6 +651,7 @@ console.log(`Window ${start} → ${end} · ${events.length} events (${scraped.le
 for (const r of venueReports)
   console.log(`  ${r.broken ? "BROKEN " : ""}${r.venue}: ${r.productions} listed, ${r.sessions} sessions, ${r.soldOut} sold out/unavailable`);
 console.log(`Added ${added.length} · Removed ${removed.length}`);
+console.log(tmdbReport);
 if (strippedOwned.length)
   console.log(`Dropped owned records (tickets go in the private file, see scripts/push-tickets.mjs):\n${strippedOwned.map((t) => `  ${t}`).join("\n")}`);
 if (added.length) console.log(`New:\n${added.slice(0, 40).map(line).join("\n")}${added.length > 40 ? `\n  …and ${added.length - 40} more` : ""}`);

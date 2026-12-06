@@ -3,9 +3,10 @@
 import { useEffect, useRef, useState } from "react";
 import { deleteAccount, signIn, signOut, startSync, useSync } from "@/lib/sync";
 import { useTickets } from "@/lib/tickets";
+import { LangToggle, LOCALE, useT, type Lang } from "./i18n";
 
-const shortDay = (iso: string) =>
-  new Date(`${iso}T12:00:00Z`).toLocaleDateString("en-GB", { weekday: "short", day: "numeric", month: "short", timeZone: "UTC" });
+const shortDay = (iso: string, lang: Lang) =>
+  new Date(`${iso}T12:00:00Z`).toLocaleDateString(LOCALE[lang], { weekday: "short", day: "numeric", month: "short", timeZone: "UTC" });
 
 /**
  * Top-right corner: "Sign in with Google" when signed out, an avatar with a small menu when signed
@@ -18,6 +19,7 @@ export function Account() {
   const [confirm, setConfirm] = useState(false);
   const [error, setError] = useState<string>();
   const menu = useRef<HTMLDivElement>(null);
+  const { lang, t } = useT();
 
   useEffect(() => startSync(), []);
 
@@ -35,19 +37,26 @@ export function Account() {
     };
   }, [open]);
 
-  const wrap = "absolute right-4 top-2 z-40 sm:right-8 sm:top-3";
-  if (!sync.ready && !sync.checking) return null;
+  // The language toggle sits beside the account button, so every page has it.
+  const wrap = "absolute right-4 top-2 z-40 flex items-center gap-2 sm:right-8 sm:top-3";
+  if (!sync.ready && !sync.checking)
+    return (
+      <div className={wrap}>
+        <LangToggle />
+      </div>
+    );
 
   if (!sync.user) {
     return (
       <div className={wrap}>
+        <LangToggle />
         <button
           onClick={() => void signIn()}
           disabled={sync.checking}
           className="inline-flex items-center gap-2 rounded-full bg-white/[0.06] px-3 py-1.5 text-xs font-medium text-neutral-300 ring-1 ring-inset ring-white/10 transition hover:bg-white/10 hover:text-white disabled:opacity-60"
         >
           <GoogleIcon />
-          {sync.checking ? "Signing in…" : "Sign in"}
+          {sync.checking ? t("signingIn") : t("signIn")}
         </button>
       </div>
     );
@@ -61,13 +70,14 @@ export function Account() {
   const initial = (u.name ?? u.email ?? "?")[0].toUpperCase();
   return (
     <div ref={menu} className={wrap}>
+      <LangToggle />
       <button
         onClick={() => {
           setOpen((v) => !v);
           setConfirm(false);
           setError(undefined);
         }}
-        aria-label="Account"
+        aria-label={t("account")}
         aria-expanded={open}
         className="relative flex h-8 w-8 items-center justify-center overflow-hidden rounded-full bg-neutral-800 text-sm font-semibold text-white ring-1 ring-white/20 transition hover:ring-white/40"
       >
@@ -82,37 +92,37 @@ export function Account() {
         )}
       </button>
       {open && (
-        <div className="absolute right-0 mt-2 w-64 rounded-2xl border border-white/10 bg-neutral-900 p-2 text-sm shadow-2xl shadow-black/70 ist-fade">
+        <div className="absolute right-0 top-full mt-2 w-64 rounded-2xl border border-white/10 bg-neutral-900 p-2 text-sm shadow-2xl shadow-black/70 ist-fade">
           <div className="px-3 py-2">
-            <p className="truncate font-medium text-white">{u.name ?? "Signed in"}</p>
+            <p className="truncate font-medium text-white">{u.name ?? t("signedIn")}</p>
             {u.email && <p className="truncate text-xs text-neutral-500">{u.email}</p>}
             <p className="mt-1.5 text-xs text-neutral-500">
               {sync.status === "error"
-                ? "Couldn't sync just now. Retrying."
+                ? t("syncError")
                 : sync.status === "syncing"
-                  ? "Syncing…"
-                  : "Likes and tickets sync across your devices."}
+                  ? t("syncing")
+                  : t("syncBlurb")}
             </p>
           </div>
           {upcoming.length > 0 && (
             <>
               <div className="my-1 h-px bg-white/10" />
               <div className="px-3 py-2">
-                <p className="text-[11px] font-semibold uppercase tracking-wider text-emerald-300">Your tickets</p>
+                <p className="text-[11px] font-semibold uppercase tracking-wider text-emerald-300">{t("yourTickets")}</p>
                 <ul className="mt-1.5 max-h-56 space-y-2 overflow-y-auto">
-                  {upcoming.map((t) => (
-                    <li key={`${t.day}${t.time}${t.title}`} className="text-xs">
+                  {upcoming.map((tk) => (
+                    <li key={`${tk.day}${tk.time}${tk.title}`} className="text-xs">
                       <p className="truncate font-medium text-white">
-                        {t.url ? (
-                          <a href={t.url} target="_blank" rel="noreferrer" className="hover:underline">
-                            {t.title}
+                        {tk.url ? (
+                          <a href={tk.url} target="_blank" rel="noreferrer" className="hover:underline">
+                            {tk.title}
                           </a>
                         ) : (
-                          t.title
+                          tk.title
                         )}
                       </p>
                       <p className="truncate text-neutral-500">
-                        {[shortDay(t.day), t.time, t.venue, t.seats && `Seats ${t.seats}`].filter(Boolean).join(" · ")}
+                        {[shortDay(tk.day, lang), tk.time, tk.venue, tk.seats && t("seats", { s: tk.seats })].filter(Boolean).join(" · ")}
                       </p>
                     </li>
                   ))}
@@ -128,12 +138,12 @@ export function Account() {
             }}
             className="block w-full rounded-lg px-3 py-2 text-left text-neutral-300 transition hover:bg-white/5 hover:text-white"
           >
-            Sign out
+            {t("signOut")}
           </button>
           {confirm ? (
             <div className="rounded-lg bg-red-500/10 px-3 py-2">
               <p className="text-xs text-red-200">
-                Deletes your account and its synced likes and tickets. This device keeps its copy.
+                {t("deleteBlurb")}
               </p>
               <div className="mt-2 flex gap-2">
                 <button
@@ -142,18 +152,18 @@ export function Account() {
                       await deleteAccount();
                       setOpen(false);
                     } catch {
-                      setError("Couldn't delete the account. Try again.");
+                      setError(t("deleteFailed"));
                     }
                   }}
                   className="rounded-full bg-red-500 px-3 py-1 text-xs font-semibold text-white hover:bg-red-400"
                 >
-                  Delete
+                  {t("delete")}
                 </button>
                 <button
                   onClick={() => setConfirm(false)}
                   className="rounded-full px-3 py-1 text-xs text-neutral-300 hover:text-white"
                 >
-                  Cancel
+                  {t("cancel")}
                 </button>
               </div>
               {error && <p className="mt-2 text-xs text-red-300">{error}</p>}
@@ -163,7 +173,7 @@ export function Account() {
               onClick={() => setConfirm(true)}
               className="block w-full rounded-lg px-3 py-2 text-left text-neutral-500 transition hover:bg-white/5 hover:text-red-300"
             >
-              Delete account
+              {t("deleteAccount")}
             </button>
           )}
         </div>

@@ -11,6 +11,7 @@ import {
 } from "../../data";
 import { SearchButton } from "../../search";
 import { fmt, groupByDay, Icon, longDay, rangeLabel, Tile, useToday } from "../../ui";
+import { CATEGORY_LABEL, kindLabel, useT } from "../../i18n";
 
 /**
  * One venue's whole programme. Same tiles and dialog as the day view, but laid
@@ -21,6 +22,7 @@ export default function VenueView({ slug }: { slug: string }) {
   const venue = venueBySlug(slug);
   const [active, setActive] = useState<Category[]>([]);
   const today = useToday();
+  const { lang, t } = useT();
 
   const events = useMemo(() => venue?.events ?? [], [venue]);
 
@@ -85,25 +87,25 @@ export default function VenueView({ slug }: { slug: string }) {
             </h1>
             <p className="mt-2 text-sm text-neutral-500">
               {days.length > 0
-                ? rangeLabel(days[0], days[days.length - 1])
-                : "Nothing upcoming here"}
+                ? rangeLabel(days[0], days[days.length - 1], lang)
+                : t("nothingHere")}
             </p>
           </div>
 
           <dl className="flex items-end gap-6 text-neutral-400">
             <div>
-              <dt className="text-xs uppercase tracking-wider text-neutral-500">Listings</dt>
+              <dt className="text-xs uppercase tracking-wider text-neutral-500">{t("listings")}</dt>
               <dd className="text-2xl font-semibold text-white">{upcoming.length}</dd>
             </div>
             <div>
-              <dt className="text-xs uppercase tracking-wider text-neutral-500">Days</dt>
+              <dt className="text-xs uppercase tracking-wider text-neutral-500">{t("days")}</dt>
               <dd className="text-2xl font-semibold text-white">{days.length}</dd>
             </div>
             {venue.source?.checkedAt && (
               <div>
-                <dt className="text-xs uppercase tracking-wider text-neutral-500">Checked</dt>
+                <dt className="text-xs uppercase tracking-wider text-neutral-500">{t("checkedLabel")}</dt>
                 <dd className="text-2xl font-semibold text-neutral-400">
-                  {fmt(venue.source.checkedAt, { day: "numeric", month: "short" })}
+                  {fmt(venue.source.checkedAt, { day: "numeric", month: "short" }, lang)}
                 </dd>
               </div>
             )}
@@ -113,7 +115,7 @@ export default function VenueView({ slug }: { slug: string }) {
         {/* Provenance for this venue specifically — where its inventory was read */}
         {venue.source?.url && (
           <p className="mt-4 text-sm text-neutral-500">
-            Inventory from{" "}
+            {t("inventoryFrom")}{" "}
             <a
               href={venue.source.url}
               target="_blank"
@@ -144,7 +146,7 @@ export default function VenueView({ slug }: { slug: string }) {
                   }`}
                 >
                   <Icon cat={c} className={`h-4 w-4 ${on ? "" : CATEGORY_META[c].text}`} />
-                  {CATEGORY_META[c].label}
+                  {CATEGORY_LABEL[lang][c]}
                   <span className="text-neutral-500">{n}</span>
                 </button>
               );
@@ -154,7 +156,7 @@ export default function VenueView({ slug }: { slug: string }) {
                 onClick={() => setActive([])}
                 className="text-sm text-neutral-500 underline underline-offset-4 hover:text-neutral-300"
               >
-                clear
+                {t("clear")}
               </button>
             )}
           </div>
@@ -167,7 +169,7 @@ export default function VenueView({ slug }: { slug: string }) {
             return (
               <section key={d}>
                 <h2 className="text-base font-semibold tracking-tight text-white sm:text-lg">
-                  {longDay(d)}
+                  {longDay(d, lang)}
                 </h2>
                 <div className="mt-4 flex flex-wrap items-start gap-4">
                   {list.map((g, i) => (
@@ -177,7 +179,7 @@ export default function VenueView({ slug }: { slug: string }) {
                       day={d}
                       atVenue={venue.slug}
                       // The venue is the page; the kind is the useful second line.
-                      subtitle={g[0].kind}
+                      subtitle={kindLabel(g[0].kind, lang)}
                     />
                   ))}
                 </div>
@@ -188,15 +190,13 @@ export default function VenueView({ slug }: { slug: string }) {
 
         {upcoming.length === 0 && (
           <p className="mt-10 text-neutral-500">
-            Everything listed here has already happened. The payload still holds{" "}
-            {events.length} past {events.length === 1 ? "listing" : "listings"}.
+            {t("allPast")}
           </p>
         )}
 
         <footer className="mt-14 border-t border-white/10 pt-6 text-sm leading-relaxed text-neutral-600">
           <p>
-            Listings follow the shared {META.city} payload, so this page changes whenever
-            that does.
+            {t("venueFooter", { city: META.city })}
           </p>
         </footer>
       </div>

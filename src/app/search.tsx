@@ -10,6 +10,7 @@ import { useRouter } from "next/navigation";
 import { useEffect, useMemo, useRef, useState, useSyncExternalStore } from "react";
 import { categoryOf, CATEGORY_META, SHOWS, VENUES, type Show, type Venue } from "./data";
 import { Icon, longDay, posterOf, score, useToday } from "./ui";
+import { kindLabel, useT } from "./i18n";
 import { useBooked } from "@/lib/booked";
 
 const OPEN_EVENT = "matine:search";
@@ -32,11 +33,13 @@ const SHOW_INDEX = SHOWS.map((show) => {
   const venues = [...new Set(show.listings.map((l) => l.venue?.trim()).filter(Boolean))];
   return {
     show,
-    title: fold(`${show.title} ${e.sourceTitle ?? ""}`),
+    title: fold(`${show.title} ${e.sourceTitle ?? ""} ${e.originalTitle ?? ""} ${e.englishTitle ?? ""}`),
     hay: fold(
       [
         show.title,
         e.sourceTitle,
+        e.originalTitle,
+        e.englishTitle,
         e.kind,
         e.genre,
         e.director,
@@ -77,13 +80,14 @@ const useModKey = () =>
 
 export function SearchButton({ className = "" }: { className?: string }) {
   const mod = useModKey();
+  const { t } = useT();
   return (
     <button
       onClick={() => window.dispatchEvent(new Event(OPEN_EVENT))}
       className={`flex items-center gap-2 rounded-full bg-white/[0.04] px-3.5 py-2 text-sm text-neutral-400 ring-1 ring-inset ring-white/10 transition hover:bg-white/[0.08] hover:text-white ${className}`}
     >
       <SearchIcon />
-      <span>Search</span>
+      <span>{t("search")}</span>
       <kbd className="hidden rounded bg-white/10 px-1.5 py-0.5 font-sans text-[11px] text-neutral-400 sm:inline">
         {mod}K
       </kbd>
@@ -95,6 +99,7 @@ export function SearchPalette() {
   const router = useRouter();
   const today = useToday();
   const isBooked = useBooked();
+  const { t } = useT();
   const [open, setOpen] = useState(false);
   const [q, setQ] = useState("");
   const [active, setActive] = useState(0);
@@ -108,8 +113,8 @@ export function SearchPalette() {
         return;
       }
       // "/" also opens it, unless someone is typing somewhere.
-      const t = ev.target as HTMLElement | null;
-      const typing = t && (t.isContentEditable || /^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName));
+      const el = ev.target as HTMLElement | null;
+      const typing = el && (el.isContentEditable || /^(INPUT|TEXTAREA|SELECT)$/.test(el.tagName));
       if (ev.key === "/" && !typing) {
         ev.preventDefault();
         setOpen(true);
@@ -144,7 +149,7 @@ export function SearchPalette() {
     for (const s of SHOW_INDEX) {
       const next = upcoming(s.show.days);
       if (!next) continue;
-      if (!terms.every((t) => s.hay.includes(t))) continue;
+      if (!terms.every((w) => s.hay.includes(w))) continue;
       const booked = s.show.listings.some((l) => isBooked(l));
       // Title matches beat cast/venue matches; booked things float up when idle.
       const rank = !query
@@ -153,7 +158,7 @@ export function SearchPalette() {
           ? 3
           : s.title.includes(query)
             ? 2
-            : terms.every((t) => s.title.includes(t))
+            : terms.every((w) => s.title.includes(w))
               ? 1.5
               : 1;
       shows.push({ type: "show", show: s.show, next, rank });
@@ -166,7 +171,7 @@ export function SearchPalette() {
     const venues: Hit[] = [];
     if (query) {
       for (const v of VENUE_INDEX) {
-        if (!terms.every((t) => v.hay.includes(t))) continue;
+        if (!terms.every((w) => v.hay.includes(w))) continue;
         const count = v.venue.events.filter((e) => upcoming(e.days)).length;
         if (!count) continue;
         venues.push({ type: "venue", venue: v.venue, count, rank: v.title.startsWith(query) ? 2 : 1 });
@@ -225,7 +230,7 @@ export function SearchPalette() {
     <div
       role="dialog"
       aria-modal="true"
-      aria-label="Search events"
+      aria-label={t("searchEvents")}
       onClick={close}
       className="ist-fade fixed inset-0 z-[60] flex items-start justify-center bg-black/70 px-3 pt-[10vh] backdrop-blur-sm sm:pt-[14vh]"
     >
@@ -243,7 +248,7 @@ export function SearchPalette() {
               setActive(0);
             }}
             onKeyDown={onKeyDown}
-            placeholder="Films, plays, people, venues…"
+            placeholder={t("searchPlaceholder")}
             role="combobox"
             aria-expanded="true"
             aria-controls="ist-search-results"
@@ -266,13 +271,13 @@ export function SearchPalette() {
         >
           {hits.length === 0 && (
             <li className="px-3 py-10 text-center text-sm text-neutral-500">
-              Nothing upcoming matches “{q}”.
+              {t("noMatch", { q })}
             </li>
           )}
           {hits.map((h, i) => {
             const on = i === active;
             const heading =
-              i === firstShow ? (q ? "Events" : "Coming up") : i === firstVenue ? "Venues" : null;
+              i === firstShow ? (q ? t("events") : t("comingUp")) : i === firstVenue ? t("venues") : null;
             return (
               <li key={h.type === "show" ? `s-${h.show.slug}` : `v-${h.venue.slug}`} role="none">
                 {heading && (
@@ -302,9 +307,9 @@ export function SearchPalette() {
         </ul>
 
         <div className="hidden items-center gap-4 border-t border-white/10 px-4 py-2 text-[11px] text-neutral-500 sm:flex">
-          <span>↑↓ to move</span>
-          <span>↵ to open</span>
-          <span>esc to close</span>
+          <span>{t("toMove")}</span>
+          <span>{t("toOpen")}</span>
+          <span>{t("toClose")}</span>
         </div>
       </div>
     </div>
@@ -318,6 +323,7 @@ function ShowRow({ h }: { h: Extract<Hit, { type: "show" }> }) {
   const venues = new Set(h.show.listings.map((l) => l.venue?.trim()));
   const isBooked = useBooked();
   const booked = h.show.listings.some((l) => isBooked(l));
+  const { lang, t } = useT();
   return (
     <>
       <span className="h-12 w-9 shrink-0 overflow-hidden rounded-md bg-white/5 ring-1 ring-white/10">
@@ -335,15 +341,15 @@ function ShowRow({ h }: { h: Extract<Hit, { type: "show" }> }) {
           <span className="truncate text-sm font-medium text-white">{h.show.title}</span>
           {booked && (
             <span className="shrink-0 rounded bg-emerald-400/15 px-1.5 text-[10px] font-semibold uppercase tracking-wider text-emerald-300">
-              Booked
+              {t("booked")}
             </span>
           )}
         </span>
         <span className="block truncate text-xs text-neutral-500">
-          <span className={`capitalize ${CATEGORY_META[cat].text}`}>{e.kind}</span>
-          {h.next && <> · {longDay(h.next)}</>}
+          <span className={`capitalize ${CATEGORY_META[cat].text}`}>{kindLabel(e.kind, lang)}</span>
+          {h.next && <> · {longDay(h.next, lang)}</>}
           {" · "}
-          {venues.size > 1 ? `${venues.size} venues` : e.venue}
+          {venues.size > 1 ? t("nVenues", { n: venues.size }) : e.venue}
         </span>
       </span>
     </>
@@ -351,6 +357,7 @@ function ShowRow({ h }: { h: Extract<Hit, { type: "show" }> }) {
 }
 
 function VenueRow({ h }: { h: Extract<Hit, { type: "venue" }> }) {
+  const { t } = useT();
   return (
     <>
       <span className="flex h-12 w-9 shrink-0 items-center justify-center rounded-md bg-white/5 text-neutral-400 ring-1 ring-white/10">
@@ -362,7 +369,7 @@ function VenueRow({ h }: { h: Extract<Hit, { type: "venue" }> }) {
       <span className="min-w-0 flex-1">
         <span className="block truncate text-sm font-medium text-white">{h.venue.name}</span>
         <span className="block truncate text-xs text-neutral-500">
-          {[h.venue.areas[0], `${h.count} upcoming`].filter(Boolean).join(" · ")}
+          {[h.venue.areas[0], t("nUpcoming", { n: h.count })].filter(Boolean).join(" · ")}
         </span>
       </span>
     </>

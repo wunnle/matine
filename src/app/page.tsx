@@ -30,11 +30,13 @@ import {
   type Group,
 } from "./ui";
 import { SearchButton } from "./search";
+import { CATEGORY_LABEL, useT } from "./i18n";
 
 /** One day: a heading, arrow controls, and a horizontally scrolled strip of tiles. */
 function DayRow({ iso, list }: { iso: string; list: Group[] }) {
   const strip = useRef<HTMLDivElement>(null);
-  const label = relativeDay(iso, useToday());
+  const { lang, t } = useT();
+  const label = relativeDay(iso, useToday(), lang);
 
   // Scroll by most of a viewport so a nudge advances several tiles, not one.
   const scrollBy = (dir: -1 | 1) =>
@@ -52,7 +54,7 @@ function DayRow({ iso, list }: { iso: string; list: Group[] }) {
             <button
               key={dir}
               onClick={() => scrollBy(dir)}
-              aria-label={dir === 1 ? `Later: ${label}` : `Earlier: ${label}`}
+              aria-label={t(dir === 1 ? "later" : "earlier", { day: label })}
               className="flex h-9 w-9 items-center justify-center rounded-full text-neutral-300 ring-1 ring-white/15 transition hover:bg-white/5 hover:text-white"
             >
               <ChevronIcon dir={dir} />
@@ -83,6 +85,7 @@ export default function HomePage() {
   const today = useToday();
   const isBooked = useBooked();
   const isLiked = useLiked();
+  const { lang, t } = useT();
 
   /** Days still to come. Before hydration nothing is dropped, so SSR matches. */
   const days = useMemo(() => (today ? DAYS.filter((d) => d >= today) : DAYS), [today]);
@@ -153,30 +156,29 @@ export default function HomePage() {
         <header className="flex flex-wrap items-end justify-between gap-x-8 gap-y-4">
           <div>
             <p className="text-sm uppercase tracking-widest text-neutral-500">
-              {days.length > 0 ? rangeLabel(days[0], days[days.length - 1]) : "Nothing upcoming"}
+              {days.length > 0 ? rangeLabel(days[0], days[days.length - 1], lang) : t("nothingUpcoming")}
             </p>
             <h1 className="mt-1 font-[family-name:var(--font-marquee)] text-5xl font-semibold tracking-tight text-white sm:text-6xl">Matine</h1>
             <p className="mt-2 max-w-xl text-[15px] text-neutral-400">
-              Plays, stand-up, concerts and indie cinema on {META.city}&apos;s stages and screens, for
-              the next two months.
+              {t("tagline", { city: META.city })}
             </p>
           </div>
 
           {/* Counts live in the header's dead right-hand space instead of another paragraph */}
           <dl className="flex items-end gap-6 text-neutral-400">
             <div>
-              <dt className="text-xs uppercase tracking-wider text-neutral-500">Events</dt>
+              <dt className="text-xs uppercase tracking-wider text-neutral-500">{t("events")}</dt>
               <dd className="text-2xl font-semibold text-white">{upcoming.length}</dd>
             </div>
             <div>
-              <dt className="text-xs uppercase tracking-wider text-neutral-500">Days</dt>
+              <dt className="text-xs uppercase tracking-wider text-neutral-500">{t("days")}</dt>
               <dd className="text-2xl font-semibold text-white">{days.length}</dd>
             </div>
             {META.lastUpdated && (
               <div>
-                <dt className="text-xs uppercase tracking-wider text-neutral-500">Updated</dt>
+                <dt className="text-xs uppercase tracking-wider text-neutral-500">{t("updated")}</dt>
                 <dd className="text-2xl font-semibold text-neutral-400">
-                  {fmt(META.lastUpdated, { day: "numeric", month: "short" })}
+                  {fmt(META.lastUpdated, { day: "numeric", month: "short" }, lang)}
                 </dd>
               </div>
             )}
@@ -185,7 +187,7 @@ export default function HomePage() {
 
         {META.excluded.length > 0 && (
           <p className="mt-4 max-w-3xl text-sm text-neutral-500">
-            Excludes {META.excluded.join(", ")}.
+            {t("excludes", { list: META.excluded.join(", ") })}
           </p>
         )}
 
@@ -204,7 +206,7 @@ export default function HomePage() {
               <svg viewBox="0 0 20 20" fill="currentColor" className={`h-4 w-4 ${mineOnly ? "" : "text-rose-400"}`} aria-hidden="true">
                 <path d="M10 16.5s-6.5-3.9-6.5-8.6A3.6 3.6 0 0 1 10 5.6a3.6 3.6 0 0 1 6.5 2.3c0 4.7-6.5 8.6-6.5 8.6Z" />
               </svg>
-              Yours
+              {t("yours")}
               <span className="text-neutral-500">{mineCount}</span>
             </button>
           )}
@@ -221,7 +223,7 @@ export default function HomePage() {
                 }`}
               >
                 <Icon cat={c} className={`h-4 w-4 ${on ? "" : CATEGORY_META[c].text}`} />
-                {CATEGORY_META[c].label}
+                {CATEGORY_LABEL[lang][c]}
                 <span className="text-neutral-500">{counts[c]}</span>
               </button>
             );
@@ -241,10 +243,8 @@ export default function HomePage() {
 
         {venues.length > 0 && (
           <section className="mt-14">
-            <h2 className="text-2xl font-semibold tracking-tight text-white">Venues</h2>
-            <p className="mt-1 text-[15px] text-neutral-500">
-              The whole programme for one place, in date order.
-            </p>
+            <h2 className="text-2xl font-semibold tracking-tight text-white">{t("venues")}</h2>
+            <p className="mt-1 text-[15px] text-neutral-500">{t("venuesBlurb")}</p>
             <div className="mt-4 flex flex-wrap gap-2">
               {venues.map(({ venue, count }) => (
                 <Link
@@ -262,10 +262,8 @@ export default function HomePage() {
 
         {CINEMAS.length > 0 && (
           <section className="mt-14">
-            <h2 className="text-2xl font-semibold tracking-tight text-white">Cinema options</h2>
-            <p className="mt-1 text-[15px] text-neutral-500">
-              Exact sessions and prices must be selected live.
-            </p>
+            <h2 className="text-2xl font-semibold tracking-tight text-white">{t("cinemaOptions")}</h2>
+            <p className="mt-1 text-[15px] text-neutral-500">{t("cinemaBlurb")}</p>
             <div className="mt-4 grid gap-3 sm:grid-cols-2">
               {CINEMAS.map((c) => (
                 <a
@@ -286,24 +284,21 @@ export default function HomePage() {
         )}
 
         <footer className="mt-14 grid gap-4 border-t border-white/10 pt-6 text-sm leading-relaxed text-neutral-600 sm:grid-cols-2">
-          <p>
-            Only researched, event-specific, directly validated ticket links are listed. Generic
-            marketplace search links are never substituted for a real listing.
-          </p>
-          {META.researchNote && <p>{META.researchNote}</p>}
+          <p>{t("linksNote")}</p>
+          {/* Written by the scraper, in English */}
+          {META.researchNote && lang === "en" && <p>{META.researchNote}</p>}
 
           {SOURCES.length > 0 && (
             <div className="sm:col-span-2">
               <h2 className="text-xs font-medium uppercase tracking-widest text-neutral-500">
-                Sources
+                {t("sources")}
               </h2>
               <p className="mt-1">
-                {[...new Set(SOURCES.map((s) => s.provider))].join(", ")} · {SOURCES.length}{" "}
-                venue inventories
-                {SOURCES[0]?.checkedAt && <> · checked {fmt(SOURCES[0].checkedAt, {
-                  day: "numeric",
-                  month: "short",
-                })}</>}
+                {[...new Set(SOURCES.map((s) => s.provider))].join(", ")} ·{" "}
+                {t("inventories", { n: SOURCES.length })}
+                {SOURCES[0]?.checkedAt && (
+                  <> · {t("checked", { date: fmt(SOURCES[0].checkedAt, { day: "numeric", month: "short" }, lang) })}</>
+                )}
               </p>
               <ul className="mt-2 flex flex-wrap gap-x-3 gap-y-1">
                 {SOURCES.map((s, i) => (

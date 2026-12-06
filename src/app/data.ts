@@ -17,6 +17,8 @@ export type Ev = {
   /** Multiple sessions on the same day. Supersedes `time` when present. */
   times?: string[];
   venue: string;
+  /** The room within the venue ("A Salonu", "Büyük Salon"), shown on the session card only. */
+  hall?: string;
   area: string;
   price?: string;
   url?: string;
@@ -48,6 +50,15 @@ export type Ev = {
   ageLimit?: string;
   /** Per-venue, e.g. "Türkçe Altyazılı", "3D / Türkçe Dublaj". */
   formats?: string[];
+  /** Films, from TMDB (scripts/tmdb.mjs): the English side of a Turkish listing. */
+  tmdbId?: number;
+  originalTitle?: string;
+  englishTitle?: string;
+  overviewEn?: string;
+  genreEn?: string;
+  /** TMDB's poster (2:3, Turkish where it has one) and a wide backdrop for the header. */
+  poster?: string;
+  backdrop?: string;
 };
 
 type Payload = {

@@ -22,40 +22,46 @@ import {
 import { CATEGORY_ICON } from "./icons";
 import { useBooked, useLiked, useTicketFor } from "@/lib/booked";
 import { boughtKey, likeKey, toggleMark } from "@/lib/marks";
+import { kindLabel, LOCALE, translate, useT, type Lang, type T } from "./i18n";
 
-export function fmt(iso: string, opts: Intl.DateTimeFormatOptions) {
-  return new Date(`${iso}T12:00:00`).toLocaleDateString("en-GB", opts);
+export function fmt(iso: string, opts: Intl.DateTimeFormatOptions, lang: Lang = "en") {
+  return new Date(`${iso}T12:00:00`).toLocaleDateString(LOCALE[lang], opts);
 }
 
-/** "Wed, 9 Sep" — composed by hand because en-GB renders "Wed 9 Sept", no comma. */
-export const longDay = (iso: string) => {
+/**
+ * "Wed, 9 Sep" / "9 Ara Çar" — composed by hand because en-GB renders
+ * "Wed 9 Sept", no comma, and Turkish puts the weekday last.
+ */
+export const longDay = (iso: string, lang: Lang = "en") => {
   const d = new Date(`${iso}T12:00:00`);
-  const weekday = d.toLocaleDateString("en-US", { weekday: "short" });
-  const month = d.toLocaleDateString("en-US", { month: "short" });
-  return `${weekday}, ${d.getDate()} ${month}`;
+  const loc = lang === "tr" ? "tr-TR" : "en-US";
+  const weekday = d.toLocaleDateString(loc, { weekday: "short" });
+  const month = d.toLocaleDateString(loc, { month: "short" });
+  return lang === "tr" ? `${d.getDate()} ${month} ${weekday}` : `${weekday}, ${d.getDate()} ${month}`;
 };
 
 
 /** "Today" and "Tomorrow" for the next two days, the date after that. */
-export const relativeDay = (iso: string, today: string | null | undefined) => {
+export const relativeDay = (iso: string, today: string | null | undefined, lang: Lang = "en") => {
   if (today) {
-    if (iso === today) return "Today";
+    const t = translate(lang);
+    if (iso === today) return t("today");
     const next = new Date(`${today}T12:00:00Z`);
     next.setUTCDate(next.getUTCDate() + 1);
-    if (iso === next.toISOString().slice(0, 10)) return "Tomorrow";
+    if (iso === next.toISOString().slice(0, 10)) return t("tomorrow");
   }
-  return longDay(iso);
+  return longDay(iso, lang);
 };
 
 /** "8 – 14 September 2026", collapsing the month/year when both ends share one. */
-export const rangeLabel = (start: string, end: string) => {
+export const rangeLabel = (start: string, end: string, lang: Lang = "en") => {
   const sameMonth = start.slice(0, 7) === end.slice(0, 7);
   // A range across New Year needs both years, or "6 December" reads as 2027.
   const sameYear = start.slice(0, 4) === end.slice(0, 4);
   const left = sameMonth
-    ? fmt(start, { day: "numeric" })
-    : fmt(start, sameYear ? { day: "numeric", month: "long" } : { day: "numeric", month: "long", year: "numeric" });
-  return `${left} – ${fmt(end, { day: "numeric", month: "long", year: "numeric" })}`;
+    ? fmt(start, { day: "numeric" }, lang)
+    : fmt(start, sameYear ? { day: "numeric", month: "long" } : { day: "numeric", month: "long", year: "numeric" }, lang);
+  return `${left} – ${fmt(end, { day: "numeric", month: "long", year: "numeric" }, lang)}`;
 };
 
 
@@ -198,16 +204,33 @@ export function score(e: Ev): number {
 }
 
 /** "PT1H30M00S" → "1h 30m". Returns undefined for anything unparseable. */
-export function humanDuration(iso?: string) {
+export function humanDuration(iso?: string, lang: Lang = "en") {
   if (!iso) return undefined;
   const m = /^PT(?:(\d+)H)?(?:(\d+)M)?/.exec(iso);
   if (!m || (!m[1] && !m[2])) return undefined;
-  const h = Number(m[1] ?? 0);
-  const min = Number(m[2] ?? 0);
-  return [h ? `${h}h` : null, min ? `${min}m` : null].filter(Boolean).join(" ");
+  // Biletinial gives films as "PT105M"; show that as 1h 45m.
+  const total = Number(m[1] ?? 0) * 60 + Number(m[2] ?? 0);
+  const [h, min] = [Math.floor(total / 60), total % 60];
+  const t = translate(lang);
+  return [h ? t("hours", { h }) : null, min ? t("minutes", { m: min }) : null].filter(Boolean).join(" ");
 }
 
-const nf = new Intl.NumberFormat("en-US");
+/**
+ * The text a viewer reads in their language. Biletinial's synopsis and genres
+ * are Turkish; films also carry TMDB's English, so English readers get that.
+ */
+export const localized = (e: Ev, lang: Lang) => ({
+  description: lang === "en" ? (e.overviewEn ?? e.description) : (e.description ?? e.overviewEn),
+  genre: lang === "en" ? (e.genreEn ?? e.genre) : e.genre,
+  /** The other name a film goes by: its original title, or the English one. */
+  aka:
+    lang === "en"
+      ? (e.englishTitle ?? e.originalTitle ?? e.sourceTitle)
+      : (e.originalTitle ?? e.sourceTitle),
+});
+
+/** The scraper's one stock note, in Turkish when wanted; anything else as written. */
+const noteText = (note: string, t: T) => (/^Session times listed;/.test(note) ? t("sessionNote") : note);
 
 function StarIcon({ className = "h-4 w-4" }: { className?: string }) {
   return (
@@ -219,6 +242,7 @@ function StarIcon({ className = "h-4 w-4" }: { className?: string }) {
 
 /** The IMDb score, linking out to the title's page. */
 function ImdbBlock({ e }: { e: Ev }) {
+  const { lang, t } = useT();
   if (!e.imdbRating) return null;
   const body = (
     <>
@@ -229,7 +253,9 @@ function ImdbBlock({ e }: { e: Ev }) {
       <span className="font-semibold text-white">{e.imdbRating}</span>
       <span className="text-neutral-500">/10</span>
       {e.imdbVotes ? (
-        <span className="text-neutral-500">· {nf.format(e.imdbVotes)} votes</span>
+        <span className="text-neutral-500">
+          · {t("votes", { n: new Intl.NumberFormat(LOCALE[lang]).format(e.imdbVotes) })}
+        </span>
       ) : null}
     </>
   );
@@ -251,6 +277,7 @@ function ImdbBlock({ e }: { e: Ev }) {
 /** Synopsis clamped to three lines, expandable — some run to 1,300 characters. */
 function Synopsis({ text }: { text: string }) {
   const [open, setOpen] = useState(false);
+  const { t } = useT();
   return (
     <div className="mt-4">
       <p className={`whitespace-pre-line text-sm leading-relaxed text-neutral-300 ${open ? "" : "line-clamp-3"}`}>
@@ -261,14 +288,14 @@ function Synopsis({ text }: { text: string }) {
           onClick={() => setOpen((v) => !v)}
           className="mt-1 text-xs text-neutral-400 underline underline-offset-4 hover:text-white"
         >
-          {open ? "less" : "more"}
+          {open ? t("less") : t("more")}
         </button>
       )}
     </div>
   );
 }
 
-export const posterOf = (e: Ev) => (e.imdbImage ? imdbThumb(e.imdbImage) : e.image);
+export const posterOf = (e: Ev) => (e.imdbImage ? imdbThumb(e.imdbImage) : (e.poster ?? e.image));
 
 /** Listings for one day, earliest session first. */
 export const listingsOn = (show: Show, day: string) =>
@@ -297,6 +324,7 @@ function HeartIcon({ filled, className = "h-4 w-4" }: { filled?: boolean; classN
 /** Like toggle for a show. Works signed out too; signing in syncs it. */
 function LikeButton({ show }: { show: Show }) {
   const liked = useLiked()(show.slug);
+  const { t } = useT();
   return (
     <button
       onClick={() => toggleMark(likeKey(show.slug), "like")}
@@ -308,7 +336,7 @@ function LikeButton({ show }: { show: Show }) {
       }`}
     >
       <HeartIcon filled={liked} />
-      {liked ? "Liked" : "Like"}
+      {liked ? t("liked") : t("like")}
     </button>
   );
 }
@@ -319,6 +347,7 @@ function LikeButton({ show }: { show: Show }) {
  */
 export function useShare(path: string, title: string) {
   const [state, setState] = useState<"idle" | "copied">("idle");
+  const { t } = useT();
   const share = async () => {
     const url = new URL(path, window.location.origin).toString();
     if (navigator.share) {
@@ -335,10 +364,10 @@ export function useShare(path: string, title: string) {
       setState("copied");
       setTimeout(() => setState("idle"), 1800);
     } catch {
-      window.prompt("Copy this link", url);
+      window.prompt(t("copyLink"), url);
     }
   };
-  return { share, label: state === "copied" ? "Link copied" : "Share" };
+  return { share, label: state === "copied" ? t("linkCopied") : t("share") };
 }
 
 function ShareIcon({ className = "h-4 w-4" }: { className?: string }) {
@@ -390,16 +419,16 @@ function Hero({
   const isBooked = useBooked();
   const mine = show.listings.find((o) => isBooked(o) && o.url);
   const ticket = mine ?? show.listings.find((o) => o.url);
+  const { lang, t } = useT();
+  const text = localized(e, lang);
   const facts = [
     e.imdbYear ? String(e.imdbYear) : null,
-    e.genre,
-    humanDuration(e.duration),
+    text.genre,
+    humanDuration(e.duration, lang),
     e.ageLimit,
   ].filter(Boolean) as string[];
   const original =
-    e.sourceTitle && e.sourceTitle.trim().toLowerCase() !== show.title.toLowerCase()
-      ? e.sourceTitle
-      : undefined;
+    text.aka && text.aka.trim().toLowerCase() !== show.title.toLowerCase() ? text.aka : undefined;
 
   return (
     <div
@@ -407,8 +436,20 @@ function Hero({
         inDialog ? "" : "rounded-3xl bg-neutral-900 ring-1 ring-inset ring-white/10"
       }`}
     >
-      {/* The poster, blown up and blurred, tints the header to match the title */}
-      {poster && (
+      {/* A film's backdrop fills the header, as on the TV launcher; without one, the
+          poster, blown up and blurred, tints it to match the title. */}
+      {e.backdrop ? (
+        <>
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img
+            src={e.backdrop}
+            alt=""
+            aria-hidden="true"
+            className="absolute inset-x-0 top-0 h-full w-full object-cover object-top opacity-60"
+          />
+          <div className="absolute inset-0 bg-gradient-to-r from-neutral-900/80 via-neutral-900/30 to-transparent" />
+        </>
+      ) : poster && (
         // eslint-disable-next-line @next/next/no-img-element
         <img
           src={poster}
@@ -417,12 +458,16 @@ function Hero({
           className="absolute inset-0 h-full w-full scale-125 object-cover opacity-35 blur-3xl"
         />
       )}
-      <div className="absolute inset-0 bg-gradient-to-b from-neutral-900/30 via-neutral-900/70 to-neutral-900" />
+      <div
+        className={`absolute inset-0 bg-gradient-to-b ${
+          e.backdrop ? "from-neutral-900/10 via-neutral-900/50" : "from-neutral-900/30 via-neutral-900/70"
+        } to-neutral-900`}
+      />
 
       {onClose && (
         <button
           onClick={onClose}
-          aria-label="Close"
+          aria-label={t("close")}
           autoFocus
           className="absolute right-3 top-3 z-10 flex h-9 w-9 items-center justify-center rounded-full bg-black/40 text-neutral-300 ring-1 ring-white/15 backdrop-blur transition hover:bg-black/60 hover:text-white"
         >
@@ -451,7 +496,7 @@ function Hero({
             className={`inline-flex w-fit items-center gap-1.5 rounded-full px-2.5 py-1 text-xs font-medium capitalize ring-1 ring-inset ${meta.chip}`}
           >
             <Icon cat={cat} className="h-3.5 w-3.5" />
-            {e.kind}
+            {kindLabel(e.kind, lang)}
           </span>
           <h2
             className={`mt-2 font-semibold leading-[1.1] tracking-tight text-white ${
@@ -481,7 +526,7 @@ function Hero({
             rel="noreferrer"
             className={`${pill} bg-white text-neutral-950 hover:bg-neutral-200`}
           >
-            {mine ? "Your tickets" : "Get tickets"}
+            {mine ? t("yourTickets") : t("getTickets")}
             <ExternalIcon />
           </a>
         )}
@@ -500,7 +545,7 @@ function Hero({
             rel="noreferrer"
             className={`${pill} text-neutral-300 ring-1 ring-inset ring-white/15 hover:bg-white/5 hover:text-white`}
           >
-            ▶ Trailer
+            ▶ {t("trailer")}
           </a>
         )}
         {inDialog && (
@@ -510,7 +555,7 @@ function Hero({
             replace
             className={`${pill} text-neutral-400 hover:text-white`}
           >
-            Open page →
+            {t("openPage")} →
           </Link>
         )}
       </div>
@@ -523,23 +568,26 @@ const CAST_SHOWN = 12;
 /** Synopsis and credits. */
 function About({ e }: { e: Ev }) {
   const cast = (e.cast ?? []).map((c) => c.replace(/\s+/g, " ").trim()).filter(Boolean);
-  if (!e.description && !e.director && cast.length === 0) return null;
+  const { lang, t } = useT();
+  const description = localized(e, lang).description;
+  if (!description && !e.director && cast.length === 0) return null;
   return (
     <section>
-      {e.description && <Synopsis text={e.description} />}
+      {/* Keyed so switching language resets the expanded state with the text */}
+      {description && <Synopsis key={lang} text={description} />}
       {(e.director || cast.length > 0) && (
         <dl className="mt-4 grid gap-3 text-sm sm:grid-cols-[auto_1fr] sm:gap-x-5">
           {e.director && (
             <>
               <dt className="text-xs uppercase tracking-wider text-neutral-500 sm:pt-0.5">
-                Director
+                {t("director")}
               </dt>
               <dd className="-mt-2 text-neutral-200 sm:mt-0">{e.director.replace(/\s+/g, " ")}</dd>
             </>
           )}
           {cast.length > 0 && (
             <>
-              <dt className="text-xs uppercase tracking-wider text-neutral-500 sm:pt-1.5">Cast</dt>
+              <dt className="text-xs uppercase tracking-wider text-neutral-500 sm:pt-1.5">{t("cast")}</dt>
               <dd className="-mt-2 flex flex-wrap gap-1.5 sm:mt-0">
                 {cast.slice(0, CAST_SHOWN).map((c) => {
                   const photo = e.castPhotos?.[c];
@@ -563,7 +611,7 @@ function About({ e }: { e: Ev }) {
                 })}
                 {cast.length > CAST_SHOWN && (
                   <span className="rounded-full px-2.5 py-1 text-neutral-500">
-                    +{cast.length - CAST_SHOWN} more
+                    {t("nMore", { n: cast.length - CAST_SHOWN })}
                   </span>
                 )}
               </dd>
@@ -596,6 +644,7 @@ function VenueCard({
   const booked = useBooked()(o, day);
   // Tickets found in your email can't be unmarked here; the daily job owns those.
   const ticket = useTicketFor()(o, day);
+  const { t } = useT();
   return (
     <li
       className={`rounded-2xl p-4 ${
@@ -604,7 +653,10 @@ function VenueCard({
     >
       <div className="flex items-start justify-between gap-3">
         <div className="min-w-0">
-          <p className="font-medium text-white">{o.venue}</p>
+          <p className="font-medium text-white">
+            {o.venue}
+            {o.hall && <span className="font-normal text-neutral-400"> · {o.hall}</span>}
+          </p>
           <p className="mt-0.5 flex items-center gap-1 text-xs text-neutral-500">
             {o.area && (
               <>
@@ -618,14 +670,14 @@ function VenueCard({
                 replace={replace}
                 className="ml-1 underline-offset-4 transition hover:text-neutral-300 hover:underline"
               >
-                {o.area ? "· " : ""}venue programme
+                {o.area ? "· " : ""}{t("venueProgramme")}
               </Link>
             )}
           </p>
         </div>
         {booked ? (
           <span className="shrink-0 rounded-full bg-emerald-400 px-2.5 py-1 text-[11px] font-bold uppercase tracking-wider text-neutral-950">
-            Booked
+            {t("booked")}
           </span>
         ) : price ? (
           <span className="shrink-0 text-sm font-medium text-neutral-300">{price}</span>
@@ -653,7 +705,7 @@ function VenueCard({
         </span>
         <span className="flex flex-wrap items-center gap-2">
         {ticket ? (
-          ticket.seats && <span className="font-medium text-emerald-300">Seats {ticket.seats}</span>
+          ticket.seats && <span className="font-medium text-emerald-300">{t("seats", { s: ticket.seats })}</span>
         ) : (
           <button
             onClick={() => toggleMark(boughtKey(show.slug, day, slug), "bought")}
@@ -665,7 +717,7 @@ function VenueCard({
             }`}
           >
             <CheckIcon className="h-3 w-3" />
-            {booked ? "Bought" : "I bought tickets"}
+            {booked ? t("bought") : t("iBought")}
           </button>
         )}
         {o.url ? (
@@ -675,10 +727,10 @@ function VenueCard({
             rel="noreferrer"
             className="inline-flex items-center gap-1 rounded-full bg-white/10 px-3 py-1.5 font-medium text-white transition hover:bg-white/20"
           >
-            Tickets <ExternalIcon className="h-3 w-3" />
+            {t("tickets")} <ExternalIcon className="h-3 w-3" />
           </a>
         ) : (
-          <span className="text-neutral-600">no ticket link</span>
+          <span className="text-neutral-600">{t("noTicketLink")}</span>
         )}
         </span>
       </div>
@@ -695,6 +747,7 @@ function DayTabs({
   day: string;
   onPick: (d: string) => void;
 }) {
+  const { lang } = useT();
   if (days.length < 2) return null;
   return (
     <div role="tablist" className="-mx-1 flex gap-1.5 overflow-x-auto px-1 pb-1 [scrollbar-width:none]">
@@ -712,7 +765,7 @@ function DayTabs({
                 : "text-neutral-400 ring-1 ring-inset ring-white/10 hover:text-white"
             }`}
           >
-            {longDay(d)}
+            {longDay(d, lang)}
           </button>
         );
       })}
@@ -736,12 +789,13 @@ function Schedule({
   /** Links replace the dialog's history entry instead of stacking on it. */
   replace?: boolean;
 }) {
+  const { lang } = useT();
   return (
     <div className="space-y-6">
       {days.map((d) => (
         <div key={d}>
           {days.length > 1 && (
-            <h4 className="mb-2 text-sm font-semibold text-neutral-300">{longDay(d)}</h4>
+            <h4 className="mb-2 text-sm font-semibold text-neutral-300">{longDay(d, lang)}</h4>
           )}
           <ul className={`grid gap-2 ${wide ? "md:grid-cols-2 xl:grid-cols-3" : ""}`}>
             {listingsOn(show, d).map((o, i) => (
@@ -784,6 +838,7 @@ export function EventDialog({
   );
   const listings = listingsOn(show, day);
   const e = listings[0] ?? show.listings[0];
+  const { lang, t } = useT();
 
   /**
    * The address bar follows the dialog: opening it pushes the event's own URL,
@@ -842,9 +897,9 @@ export function EventDialog({
         <div className="space-y-7 px-5 pb-7 pt-2 sm:px-7">
           <section>
             <div className="mb-3 flex items-baseline justify-between gap-3">
-              <h3 className={sectionLabel}>Where &amp; when</h3>
+              <h3 className={sectionLabel}>{t("whereWhen")}</h3>
               <span className="text-xs text-neutral-500">
-                {days.length > 1 ? `${days.length} days` : longDay(day)}
+                {days.length > 1 ? t("nDays", { n: days.length }) : longDay(day, lang)}
               </span>
             </div>
             <DayTabs days={days} day={day} onPick={setDay} />
@@ -853,14 +908,14 @@ export function EventDialog({
             </div>
           </section>
 
-          {(e.description || e.director || e.cast?.length) && (
+          {(e.description || e.overviewEn || e.director || e.cast?.length) && (
             <section>
-              <h3 className={`${sectionLabel} mb-1`}>About</h3>
+              <h3 className={`${sectionLabel} mb-1`}>{t("about")}</h3>
               <About e={e} />
             </section>
           )}
 
-          {e.note && <p className="text-xs leading-relaxed text-neutral-600">{e.note}</p>}
+          {e.note && <p className="text-xs leading-relaxed text-neutral-600">{noteText(e.note, t)}</p>}
         </div>
       </div>
     </div>
@@ -871,7 +926,8 @@ export function EventDialog({
 export function EventPage({ show }: { show: Show }) {
   const days = useUpcoming(show);
   const e = listingsOn(show, days[0])[0] ?? show.listings[0];
-  const hasAbout = !!(e.description || e.director || e.cast?.length);
+  const hasAbout = !!(e.description || e.overviewEn || e.director || e.cast?.length);
+  const { lang, t } = useT();
   return (
     <div className="space-y-10">
       <Hero show={show} e={e} inDialog={false} />
@@ -879,21 +935,21 @@ export function EventPage({ show }: { show: Show }) {
       <div className={`grid gap-10 ${hasAbout ? "lg:grid-cols-[minmax(0,3fr)_minmax(0,2fr)]" : ""}`}>
         <section>
           <div className="mb-3 flex items-baseline justify-between">
-            <h3 className={sectionLabel}>Where &amp; when</h3>
+            <h3 className={sectionLabel}>{t("whereWhen")}</h3>
             <span className="text-xs text-neutral-500">
-              {days.length > 1 ? rangeLabel(days[0], days[days.length - 1]) : longDay(days[0])}
+              {days.length > 1 ? rangeLabel(days[0], days[days.length - 1], lang) : longDay(days[0], lang)}
             </span>
           </div>
           <Schedule show={show} days={days} wide={!hasAbout} />
           {!hasAbout && e.note && (
-            <p className="mt-6 text-xs leading-relaxed text-neutral-600">{e.note}</p>
+            <p className="mt-6 text-xs leading-relaxed text-neutral-600">{noteText(e.note, t)}</p>
           )}
         </section>
         {hasAbout && (
           <section>
-            <h3 className={`${sectionLabel} mb-1`}>About</h3>
+            <h3 className={`${sectionLabel} mb-1`}>{t("about")}</h3>
             <About e={e} />
-            {e.note && <p className="mt-6 text-xs leading-relaxed text-neutral-600">{e.note}</p>}
+            {e.note && <p className="mt-6 text-xs leading-relaxed text-neutral-600">{noteText(e.note, t)}</p>}
           </section>
         )}
       </div>
@@ -921,13 +977,17 @@ function TileBody({
   const times = sessionTimes(e);
   const price = realPrice(e.price);
   const meta = CATEGORY_META[cat];
+  const { lang, t } = useT();
+  const text = localized(e, lang);
   // No score here — it has its own chip on the times row, above.
-  const details = [e.genre, humanDuration(e.duration)].filter(Boolean);
+  const details = [text.genre, humanDuration(e.duration, lang)].filter(Boolean);
+  // Biletinial's 3:4 poster fits the tile; TMDB's 2:3 one only when there's no other.
+  const image = e.image ?? e.poster;
 
-  const art = e.image ? (
+  const art = image ? (
     // eslint-disable-next-line @next/next/no-img-element
     <img
-      src={e.image}
+      src={image}
       alt=""
       loading="lazy"
       className="h-full w-full object-cover"
@@ -956,7 +1016,7 @@ function TileBody({
         {art}
         {liked && !booked && (
           <span
-            title="Liked"
+            title={t("liked")}
             className="absolute left-2 top-2 flex h-7 w-7 items-center justify-center rounded-full bg-black/70 text-rose-400 ring-1 ring-inset ring-white/20 backdrop-blur-sm"
           >
             <HeartIcon filled className="h-4 w-4" />
@@ -965,14 +1025,14 @@ function TileBody({
         {booked && (
           <>
             <span
-              title="You have tickets"
+              title={t("youHaveTickets")}
               className="absolute inset-0 flex flex-col items-center justify-center gap-2 bg-emerald-950/70 backdrop-blur-[1px]"
             >
               <span className="flex h-12 w-12 items-center justify-center rounded-full bg-emerald-400 text-neutral-950 shadow-lg shadow-emerald-900/40">
                 <CheckIcon className="h-7 w-7" />
               </span>
               <span className="text-xs font-semibold uppercase tracking-widest text-emerald-100">
-                Booked
+                {t("booked")}
               </span>
             </span>
             {/* Drawn above the overlay so the border reads as inset, not outlined */}
@@ -992,12 +1052,12 @@ function TileBody({
       {/* Title, then where, then when. */}
       <h3
         className="mt-2.5 line-clamp-2 min-h-[1.6em] text-sm font-semibold leading-tight text-white"
-        title={e.description}
+        title={text.description}
       >
         {e.title}
       </h3>
       <p className="line-clamp-1 text-xs text-neutral-500">
-        {subtitle ?? (extra > 0 ? `${e.venue} and ${extra} more` : e.venue)}
+        {subtitle ?? (extra > 0 ? t("andMore", { venue: e.venue, n: extra }) : e.venue)}
       </p>
       <div className="mt-0.5 flex h-4 items-center gap-2 overflow-hidden text-[11px] text-neutral-400">
         {times.length > 0 && (
@@ -1023,7 +1083,7 @@ function TileBody({
         {price && <span className="shrink-0 font-medium text-neutral-300">{price}</span>}
       </div>
       {details.length > 0 && (
-        <p className="mt-1 truncate text-[11px] text-neutral-500" title={e.description}>
+        <p className="mt-1 truncate text-[11px] text-neutral-500" title={text.description}>
           {details.join(" · ")}
         </p>
       )}
@@ -1031,7 +1091,7 @@ function TileBody({
         <p className="mt-1 text-xs text-neutral-600">
           {e.availability && !/^(available|listed)$/.test(e.availability)
             ? e.availability.replace(/_/g, " ")
-            : "no ticket link"}
+            : t("noTicketLink")}
         </p>
       ) : null}
     </>

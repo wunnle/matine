@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-display);
+  --font-mono: var(--font-code);
+}
+
+:root {
+  color-scheme: dark;
+}

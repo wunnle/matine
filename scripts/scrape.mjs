@@ -554,29 +554,32 @@ const scrapedVenue = (venue) => {
 const keys = new Set(scraped.map(sessionKey));
 const carried = [];
 /**
- * A booking only survives a refresh if its `note` says what confirmed it (a
- * ticket email or calendar entry). A bare `owned: true` is how a 4 Nov booking
- * once got carried onto the 19 Nov show in the same slot and stuck for weeks.
+ * This payload is public (repo and page bundle), so it never says who bought
+ * what. Ownership lives in a private file pushed to Firestore by
+ * scripts/push-tickets.mjs. A record that was only here because someone owned
+ * it is dropped, note and all, rather than carried into the open.
  */
-const hasEvidence = (e) => /confirm/i.test(e.note || "");
-const dropped = [];
+const strippedOwned = [];
 for (const prev of previous.events) {
-  const e = prev.owned && !hasEvidence(prev) ? { ...prev, owned: false } : prev;
-  if (prev.owned && !e.owned && prev.days.some(inWindow)) dropped.push(prev.title);
-  const days = e.days.filter(inWindow);
-  if (!days.length) continue;
-  const covered = scrapedVenue(e.venue) && !brokenVenues.includes(scrapedVenue(e.venue)) && /biletinial\.com/.test(e.url || "");
-  if (covered && !e.owned) continue;
-  const rec = { ...e, days };
-  if (keys.has(sessionKey(rec))) {
-    // Owned and re-scraped: keep the fresh record, carry the ownership flag.
-    for (const s of scraped) if (sessionKey(s) === sessionKey(rec)) Object.assign(s, { owned: true, ...(e.note ? { note: e.note } : {}) });
+  if (prev.owned) {
+    if (prev.days.some(inWindow)) strippedOwned.push(prev.title);
     continue;
   }
+  const days = prev.days.filter(inWindow);
+  if (!days.length) continue;
+  const covered = scrapedVenue(prev.venue) && !brokenVenues.includes(scrapedVenue(prev.venue)) && /biletinial\.com/.test(prev.url || "");
+  if (covered) continue;
+  const rec = { ...prev, days };
+  if (keys.has(sessionKey(rec))) continue;
   carried.push(rec);
 }
 
-const events = [...scraped, ...carried].sort(
+const events = [...scraped, ...carried].map((e) => {
+  const rec = { ...e };
+  delete rec.owned;
+  delete rec.seats;
+  return rec;
+}).sort(
   (a, b) => a.days[0].localeCompare(b.days[0]) || (a.time || "").localeCompare(b.time || "") || a.title.localeCompare(b.title, "tr"),
 );
 
@@ -609,9 +612,9 @@ const line = (e) => `  ${e.days[0]} ${e.time || ""} · ${e.sourceTitle || e.titl
 console.log(`Window ${start} → ${end} · ${events.length} events (${scraped.length} scraped, ${carried.length} carried over)`);
 for (const r of venueReports)
   console.log(`  ${r.broken ? "BROKEN " : ""}${r.venue}: ${r.productions} listed, ${r.sessions} sessions, ${r.soldOut} sold out/unavailable`);
-console.log(`Added ${added.length} · Removed ${removed.length} · Owned ${events.filter((e) => e.owned).length}`);
-if (dropped.length)
-  console.log(`Un-owned (no confirming note — re-check email/calendar before restoring):\n${dropped.map((t) => `  ${t}`).join("\n")}`);
+console.log(`Added ${added.length} · Removed ${removed.length}`);
+if (strippedOwned.length)
+  console.log(`Dropped owned records (tickets go in the private file, see scripts/push-tickets.mjs):\n${strippedOwned.map((t) => `  ${t}`).join("\n")}`);
 if (added.length) console.log(`New:\n${added.slice(0, 40).map(line).join("\n")}${added.length > 40 ? `\n  …and ${added.length - 40} more` : ""}`);
 if (carried.length) console.log(`Carried over (not re-checked):\n${carried.map(line).join("\n")}`);
 if (errors.length) console.log(`Errors (${errors.length}):\n${errors.slice(0, 20).map((e) => `  ${e}`).join("\n")}`);

@@ -4,6 +4,7 @@ import type { Auth, User } from "firebase/auth";
 import type { Firestore } from "firebase/firestore/lite";
 import { useSyncExternalStore } from "react";
 import { marksOwner, mergeMarks, onMarkChange, replaceMarks, setMarksOwner, type Mark, type Stamped } from "./marks";
+import { setTickets, ticketsFor, type Ticket } from "./tickets";
 
 // Signing in with Google mirrors your marks to Firestore (users/{uid}/marks/{key}; rules in
 // firestore.rules), so likes and tickets follow you between phone and laptop. The device stays the
@@ -18,12 +19,6 @@ const CONFIG = {
   projectId: "matine-6b3c8",
   appId: "1:18854280465:web:91d2f0dd699bc75181a0b0",
 };
-
-/**
- * Whose tickets the payload's `owned` flags are: the daily job finds them in that person's email and
- * calendar, so only they see them as booked. Their Firebase uid (console → Authentication → Users).
- */
-export const OWNER_UID = "k9WU2Qh12zWjVEGSxJHL2H3Yx9O2";
 
 type Doc = { mark: Mark | null; at: number };
 
@@ -53,12 +48,6 @@ export function useSync() {
     () => state,
     () => SERVER_STATE,
   );
-}
-
-/** Whether the signed-in person is the one the payload's owned tickets belong to. */
-export function useIsOwner() {
-  const { user } = useSync();
-  return !!OWNER_UID && user?.uid === OWNER_UID;
 }
 
 // Firebase loads only in the browser, on first use. Firestore Lite: plain reads and writes, a
@@ -136,6 +125,24 @@ async function fullSync() {
   }
 }
 
+/**
+ * Your private tickets (lib/tickets.ts): one doc only you can read, written by the daily job. Most
+ * people have none, which reads as a missing doc.
+ */
+async function fetchTickets(uid: string) {
+  ticketsFor(uid);
+  try {
+    const { db } = await firebase();
+    const { doc, getDoc } = await import("firebase/firestore/lite");
+    const snap = await getDoc(doc(db, "users", uid, "private", "tickets"));
+    if (user?.uid !== uid) return;
+    const tickets = snap.exists() ? (snap.data().tickets as Ticket[] | undefined) : undefined;
+    setTickets(tickets?.length ? { uid, tickets } : undefined);
+  } catch {
+    // Offline or refused: keep this device's copy until the next sign-in or visit.
+  }
+}
+
 async function pushOne(id: string, entry: Stamped) {
   if (!user || !navigator.onLine) return;
   try {
@@ -200,7 +207,11 @@ function connect() {
       user = u;
       setSignedInHint(!!u || signingIn);
       set({ ready: true, user: shown(u), status: u ? state.status : "idle", checking: !u && signingIn });
-      if (signedIn) void syncAll();
+      if (signedIn) {
+        void syncAll();
+        void fetchTickets(u.uid);
+      }
+      if (!u) setTickets(undefined);
     });
   });
 }
@@ -256,4 +267,5 @@ export async function deleteAccount() {
     await deleteUser(me);
   }
   setMarksOwner(undefined);
+  setTickets(undefined);
 }

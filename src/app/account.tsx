@@ -2,6 +2,10 @@
 
 import { useEffect, useRef, useState } from "react";
 import { deleteAccount, signIn, signOut, startSync, useSync } from "@/lib/sync";
+import { useTickets } from "@/lib/tickets";
+
+const shortDay = (iso: string) =>
+  new Date(`${iso}T12:00:00Z`).toLocaleDateString("en-GB", { weekday: "short", day: "numeric", month: "short", timeZone: "UTC" });
 
 /**
  * Top-right corner: "Sign in with Google" when signed out, an avatar with a small menu when signed
@@ -9,6 +13,7 @@ import { deleteAccount, signIn, signOut, startSync, useSync } from "@/lib/sync";
  */
 export function Account() {
   const sync = useSync();
+  const tickets = useTickets();
   const [open, setOpen] = useState(false);
   const [confirm, setConfirm] = useState(false);
   const [error, setError] = useState<string>();
@@ -49,6 +54,10 @@ export function Account() {
   }
 
   const u = sync.user;
+  const today = new Date().toLocaleDateString("en-CA", { timeZone: "Europe/Istanbul" });
+  const upcoming = tickets
+    .filter((t) => t.day >= today)
+    .sort((a, b) => a.day.localeCompare(b.day) || (a.time ?? "").localeCompare(b.time ?? ""));
   const initial = (u.name ?? u.email ?? "?")[0].toUpperCase();
   return (
     <div ref={menu} className={wrap}>
@@ -85,6 +94,32 @@ export function Account() {
                   : "Likes and tickets sync across your devices."}
             </p>
           </div>
+          {upcoming.length > 0 && (
+            <>
+              <div className="my-1 h-px bg-white/10" />
+              <div className="px-3 py-2">
+                <p className="text-[11px] font-semibold uppercase tracking-wider text-emerald-300">Your tickets</p>
+                <ul className="mt-1.5 max-h-56 space-y-2 overflow-y-auto">
+                  {upcoming.map((t) => (
+                    <li key={`${t.day}${t.time}${t.title}`} className="text-xs">
+                      <p className="truncate font-medium text-white">
+                        {t.url ? (
+                          <a href={t.url} target="_blank" rel="noreferrer" className="hover:underline">
+                            {t.title}
+                          </a>
+                        ) : (
+                          t.title
+                        )}
+                      </p>
+                      <p className="truncate text-neutral-500">
+                        {[shortDay(t.day), t.time, t.venue, t.seats && `Seats ${t.seats}`].filter(Boolean).join(" · ")}
+                      </p>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            </>
+          )}
           <div className="my-1 h-px bg-white/10" />
           <button
             onClick={() => {

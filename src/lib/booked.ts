@@ -3,26 +3,33 @@
 import { useCallback } from "react";
 import { showOf, venueSlug, type Ev } from "@/app/data";
 import { boughtKey, likeKey, useMarks } from "./marks";
-import { useIsOwner } from "./sync";
+import { ticketMatches, useTickets } from "./tickets";
 
 /**
  * Whether a listing counts as booked for whoever is looking: they marked it bought (that day, at that
- * venue), or it's one of the owner's tickets the daily job found in email and calendar. Without a
- * day, any of the listing's days.
+ * venue), or one of their private tickets (lib/tickets.ts) is for it. Without a day, any of the
+ * listing's days.
  */
 export function useBooked() {
   const marks = useMarks();
-  const owner = useIsOwner();
+  const tickets = useTickets();
   return useCallback(
     (e: Ev, day?: string) => {
-      if (owner && e.owned) return true;
+      const days = day ? [day] : e.days;
+      if (tickets.some((t) => days.some((d) => ticketMatches(t, e, d)))) return true;
       const show = showOf(e)?.slug;
       if (!show) return false;
       const venue = venueSlug(e.venue ?? "");
-      return (day ? [day] : e.days).some((d) => marks[boughtKey(show, d, venue)] === "bought");
+      return days.some((d) => marks[boughtKey(show, d, venue)] === "bought");
     },
-    [marks, owner],
+    [marks, tickets],
   );
+}
+
+/** The private ticket for this listing on this day, if there is one. */
+export function useTicketFor() {
+  const tickets = useTickets();
+  return useCallback((e: Ev, day: string) => tickets.find((t) => ticketMatches(t, e, day)), [tickets]);
 }
 
 /** Whether a show is liked. */

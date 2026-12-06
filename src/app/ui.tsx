@@ -20,7 +20,7 @@ import {
   type Show,
 } from "./data";
 import { CATEGORY_ICON } from "./icons";
-import { useBooked, useLiked } from "@/lib/booked";
+import { useBooked, useLiked, useTicketFor } from "@/lib/booked";
 import { boughtKey, likeKey, toggleMark } from "@/lib/marks";
 
 export function fmt(iso: string, opts: Intl.DateTimeFormatOptions) {
@@ -575,8 +575,8 @@ function VenueCard({
   const slug = venueSlug(o.venue ?? "");
   const unavailable = o.availability && !/^(available|listed)$/.test(o.availability);
   const booked = useBooked()(o, day);
-  // The owner's emailed tickets can't be unmarked here; the daily job owns those.
-  const fromEmail = booked && !!o.owned;
+  // Tickets found in your email can't be unmarked here; the daily job owns those.
+  const ticket = useTicketFor()(o, day);
   return (
     <li
       className={`rounded-2xl p-4 ${
@@ -633,7 +633,9 @@ function VenueCard({
             .join(" · ")}
         </span>
         <span className="flex flex-wrap items-center gap-2">
-        {!fromEmail && (
+        {ticket ? (
+          ticket.seats && <span className="font-medium text-emerald-300">Seats {ticket.seats}</span>
+        ) : (
           <button
             onClick={() => toggleMark(boughtKey(show.slug, day, slug), "bought")}
             aria-pressed={booked}

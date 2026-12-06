@@ -36,7 +36,6 @@ export type Ev = {
   imdbRating?: string;
   imdbVotes?: number;
   availability?: string;
-  owned?: boolean;
   /** Poster from the source listing. Present on roughly half the payload. */
   image?: string;
   /** IMDb's own poster — much higher resolution than the seller's. */

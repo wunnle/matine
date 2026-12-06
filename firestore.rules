@@ -23,5 +23,12 @@ service cloud.firestore {
       allow read, delete: if isOwner();
       allow create, update: if isOwner() && key.size() <= 400 && isMark(request.resource.data);
     }
+
+    // users/{uid}/private/tickets: tickets the daily job found in your email and calendar
+    // (scripts/push-tickets.mjs, using an admin key, which rules don't apply to). Only you can
+    // read it; no browser can write it.
+    match /users/{uid}/private/{doc} {
+      allow read, delete: if request.auth != null && request.auth.uid == uid;
+    }
   }
 }

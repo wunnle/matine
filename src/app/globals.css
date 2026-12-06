@@ -16,11 +16,13 @@
 .logo-3d {
   color: #f5f1ea;
   text-shadow:
-    1px 1px 0 #4c4744,
-    2px 2px 0 #45413e,
-    3px 3px 0 #3e3a38,
-    4px 4px 0 #373431,
-    5px 5px 0 #302d2b,
-    6px 6px 0 #292725,
-    10px 11px 10px rgba(0, 0, 0, 0.8);
+    1px 1px 0 #3a3634,
+    2px 2px 0 #353230,
+    3px 3px 0 #312e2c,
+    4px 4px 0 #2c2a28,
+    5px 5px 0 #282624,
+    6px 6px 0 #242221,
+    7px 7px 0 #201f1d,
+    8px 8px 0 #1c1b1a,
+    12px 13px 12px rgba(0, 0, 0, 0.8);
 }

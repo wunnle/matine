@@ -145,8 +145,8 @@ export default function HomePage() {
       {/* An empty auditorium behind the header: its black upper half carries the text, the red rows
           sink into the page under the filters. Photo: Unsplash evlkOfkQ5rE. */}
       <div aria-hidden="true" className="pointer-events-none absolute inset-x-0 top-0 h-[30rem] sm:h-[38rem]">
-        <Image src="/seats.jpg" alt="" fill priority sizes="100vw" className="object-cover object-bottom opacity-60" />
-        <div className="absolute inset-0 bg-gradient-to-b from-neutral-950/30 via-transparent to-neutral-950" />
+        <Image src="/stalls.jpg" alt="" fill priority sizes="100vw" className="object-cover object-center opacity-60" />
+        <div className="absolute inset-0 bg-gradient-to-b from-neutral-950 via-neutral-950/30 to-neutral-950" />
       </div>
       <div className="relative mx-auto max-w-[110rem]">
         <header className="flex flex-wrap items-end justify-between gap-x-8 gap-y-4">

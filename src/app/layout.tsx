@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Space_Grotesk, JetBrains_Mono, Limelight } from "next/font/google";
+import { Analytics } from "@vercel/analytics/next";
 import { META } from "./data";
 import { SearchPalette } from "./search";
 import { Account } from "./account";
@@ -43,6 +44,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <Account />
         {children}
         <SearchPalette />
+        <Analytics />
       </body>
     </html>
   );

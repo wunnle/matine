@@ -1091,7 +1091,10 @@ function TileBody({
         className={`relative aspect-[3/4] w-full overflow-hidden rounded-md bg-neutral-900 ${
           booked
             ? "shadow-[0_18px_40px_-14px_rgba(16,185,129,0.45)]"
-            : "shadow-[0_0_0_1px_rgba(255,255,255,0.15),0_18px_40px_-14px_rgba(0,0,0,0.9)]"
+            : liked
+              ? // On its panel the poster needs no lift of its own: just the hairline.
+                "shadow-[0_0_0_1px_rgba(255,255,255,0.15)]"
+              : "shadow-[0_0_0_1px_rgba(255,255,255,0.15),0_18px_40px_-14px_rgba(0,0,0,0.9)] group-hover:shadow-[0_0_0_1px_rgba(255,255,255,0.15)] group-focus-visible:shadow-[0_0_0_1px_rgba(255,255,255,0.15)]"
         }`}
       >
         {art}
@@ -1230,7 +1233,7 @@ export function Tile({
       <button
         onClick={() => setOpen(true)}
         // Liked tiles sit on a faint panel at rest, so they stand out in a row.
-        className={`${className} text-left ${liked ? "isolate before:absolute before:inset-1.5 before:-z-10 before:rounded-xl before:bg-rose-900/75 before:transition-[inset,border-radius,background-color] before:duration-150 before:content-[''] hover:before:inset-0 hover:before:rounded-2xl hover:before:bg-rose-900/90 focus-visible:before:inset-0" : ""}`}
+        className={`${className} text-left ${liked ? "isolate before:absolute before:inset-1 before:-z-10 before:rounded-xl before:bg-rose-900/75 before:transition-[inset,border-radius,background-color] before:duration-150 before:content-[''] hover:before:inset-0 hover:before:rounded-2xl hover:before:bg-rose-900/90 focus-visible:before:inset-0" : ""}`}
       >
         <TileBody e={e} extra={extra} subtitle={subtitle} booked={booked} liked={liked} />
       </button>

@@ -26,3 +26,9 @@
     8px 8px 0 #242221,
     12px 13px 12px rgba(0, 0, 0, 0.8);
 }
+
+/* Set by LANG_BOOT in <head> when the visitor reads a language other than the
+   pre-rendered one; LangSync removes it once React has caught up. */
+html.lang-pending body {
+  visibility: hidden;
+}

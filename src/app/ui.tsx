@@ -993,6 +993,51 @@ export function EventPage({ show }: { show: Show }) {
 }
 
 
+/** Corner brightness per poster URL: true = light. Shared so each poster is sampled once. */
+const cornerTone = new Map<string, boolean>();
+
+/**
+ * Whether the top-left corner of a poster (where the liked badge sits) is light.
+ * Samples a separate CORS-enabled copy of the image, so the visible <img> is
+ * untouched; until it knows (or if the host refuses), the poster counts as dark.
+ */
+function useLightCorner(src: string | undefined, enabled: boolean) {
+  // Bumped when a sample lands, so the cache read below re-runs.
+  const [, setSampled] = useState(0);
+  useEffect(() => {
+    if (!src || !enabled || cornerTone.has(src)) return;
+    let live = true;
+    const img = new Image();
+    img.crossOrigin = "anonymous";
+    img.onload = () => {
+      try {
+        const c = document.createElement("canvas");
+        c.width = 16;
+        c.height = 16;
+        const ctx = c.getContext("2d", { willReadFrequently: true });
+        if (!ctx) return;
+        // The badge covers roughly the first quarter across and a sixth down.
+        const w = img.naturalWidth * 0.25;
+        const h = img.naturalHeight * 0.16;
+        ctx.drawImage(img, 0, 0, w, h, 0, 0, 16, 16);
+        const d = ctx.getImageData(0, 0, 16, 16).data;
+        let sum = 0;
+        for (let i = 0; i < d.length; i += 4) sum += 0.2126 * d[i] + 0.7152 * d[i + 1] + 0.0722 * d[i + 2];
+        const isLight = sum / (d.length / 4) > 150;
+        cornerTone.set(src, isLight);
+        if (live) setSampled((n) => n + 1);
+      } catch {
+        cornerTone.set(src, false);
+      }
+    };
+    img.src = src;
+    return () => {
+      live = false;
+    };
+  }, [src, enabled]);
+  return src ? cornerTone.get(src) ?? false : false;
+}
+
 /** The visual body of a tile: poster, then title, venue and times. */
 function TileBody({
   e,
@@ -1018,6 +1063,7 @@ function TileBody({
   const details = [text.genre, humanDuration(e.duration, lang)].filter(Boolean);
   // Biletinial's 3:4 poster fits the tile; TMDB's 2:3 one only when there's no other.
   const image = e.image ?? e.poster;
+  const lightCorner = useLightCorner(image, liked && !booked);
 
   const art = image ? (
     // eslint-disable-next-line @next/next/no-img-element
@@ -1052,7 +1098,11 @@ function TileBody({
         {liked && !booked && (
           <span
             title={t("liked")}
-            className="absolute left-2 top-2 flex h-7 w-7 items-center justify-center rounded-full bg-black/70 text-rose-400 ring-1 ring-inset ring-white/20 backdrop-blur-sm"
+            // Contrasts with the poster under it: white on a dark corner, near-black on a light one.
+            // Same radius as the poster itself.
+            className={`absolute left-2 top-2 flex h-7 w-7 items-center justify-center rounded-md shadow-[0_2px_8px_rgba(0,0,0,0.35)] ${
+              lightCorner ? "bg-neutral-900/90 text-rose-400" : "bg-white text-rose-600"
+            }`}
           >
             <HeartIcon filled className="h-4 w-4" />
           </span>

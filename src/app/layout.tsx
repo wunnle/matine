@@ -3,6 +3,7 @@ import { Space_Grotesk, JetBrains_Mono, Limelight } from "next/font/google";
 import { META } from "./data";
 import { SearchPalette } from "./search";
 import { Account } from "./account";
+import { LANG_BOOT, LangSync, SERVER_LANG } from "./i18n";
 import "./globals.css";
 import "./theme.css";
 
@@ -28,8 +29,17 @@ export function generateMetadata(): Metadata {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" className={`${display.variable} ${mono.variable} ${marquee.variable} h-full antialiased`}>
+    <html
+      lang={SERVER_LANG}
+      // LANG_BOOT may change lang and add a class before hydration.
+      suppressHydrationWarning
+      className={`${display.variable} ${mono.variable} ${marquee.variable} h-full antialiased`}
+    >
+      <head>
+        <script dangerouslySetInnerHTML={{ __html: LANG_BOOT }} />
+      </head>
       <body className="flex min-h-full flex-col bg-neutral-950 font-sans">
+        <LangSync />
         <Account />
         {children}
         <SearchPalette />

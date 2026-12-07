@@ -34,7 +34,29 @@ const subscribe = (cb: () => void) => {
   return () => listeners.delete(cb);
 };
 
-export const useLang = () => useSyncExternalStore(subscribe, read, () => "en" as Lang);
+/**
+ * The static HTML is rendered in Turkish, as most visitors read it. For anyone
+ * else, LANG_BOOT (inlined in <head>) hides the page before first paint, and
+ * LangSync shows it again once React has re-rendered in their language — so
+ * nobody sees a flash of the wrong one.
+ */
+export const SERVER_LANG: Lang = "tr";
+export const useLang = () => useSyncExternalStore(subscribe, read, () => SERVER_LANG);
+
+/** Same choice as read(), runnable before React: sets <html lang> and hides a mismatch. */
+export const LANG_BOOT = `try{var s=localStorage.getItem(${JSON.stringify(KEY)});var l=s==="en"||s==="tr"?s:((navigator.language||"").toLowerCase().indexOf("tr")===0?"tr":"en");var h=document.documentElement;h.lang=l;if(l!==${JSON.stringify(SERVER_LANG)})h.classList.add("lang-pending");setTimeout(function(){h.classList.remove("lang-pending")},3000)}catch(e){}`;
+
+/** Keeps <html lang> current and lifts LANG_BOOT's cover once the right language is on screen. */
+export function LangSync() {
+  const lang = useLang();
+  useEffect(() => {
+    const h = document.documentElement;
+    h.lang = lang;
+    const id = requestAnimationFrame(() => h.classList.remove("lang-pending"));
+    return () => cancelAnimationFrame(id);
+  }, [lang]);
+  return null;
+}
 
 const en = {
   tagline: "The next two months on {city}'s stages and screens.",

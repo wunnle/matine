@@ -1177,7 +1177,11 @@ export function Tile({
   // Every tile opens the detail view; the ticket link lives inside it, per venue.
   return (
     <>
-      <button onClick={() => setOpen(true)} className={`${className} text-left`}>
+      <button
+        onClick={() => setOpen(true)}
+        // Liked tiles sit on a faint panel at rest, so they stand out in a row.
+        className={`${className} text-left ${liked ? "bg-neutral-800/45" : ""}`}
+      >
         <TileBody e={e} extra={extra} subtitle={subtitle} booked={booked} liked={liked} />
       </button>
       {open && show && (

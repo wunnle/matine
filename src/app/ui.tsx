@@ -1180,7 +1180,7 @@ export function Tile({
       <button
         onClick={() => setOpen(true)}
         // Liked tiles sit on a faint panel at rest, so they stand out in a row.
-        className={`${className} text-left ${liked ? "bg-rose-500/[0.12] hover:!bg-rose-500/20" : ""}`}
+        className={`${className} text-left ${liked ? "bg-rose-900/45 hover:!bg-rose-900/60" : ""}`}
       >
         <TileBody e={e} extra={extra} subtitle={subtitle} booked={booked} liked={liked} />
       </button>

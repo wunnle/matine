@@ -63,16 +63,11 @@ function Other({ className }: Props) {
   );
 }
 
-/** Teddy bear — children's plays and family films */
+/** Child's face — children's plays and family films. Material Symbols "child_care" (Apache 2.0). */
 function Kids({ className }: Props) {
   return (
-    <svg {...base} className={className} aria-hidden>
-      <circle cx="6.5" cy="6.5" r="2.5" />
-      <circle cx="17.5" cy="6.5" r="2.5" />
-      <circle cx="12" cy="13" r="7.5" />
-      <path d="M9.5 11.5h.01M14.5 11.5h.01" />
-      <ellipse cx="12" cy="15.5" rx="2.5" ry="2" />
-      <path d="M12 15v.5" />
+    <svg viewBox="0 -960 960 960" fill="currentColor" className={className} aria-hidden>
+      <path d="M580-490q-21 0-35.5-14.5T530-540q0-21 14.5-35.5T580-590q21 0 35.5 14.5T630-540q0 21-14.5 35.5T580-490Zm-200 0q-21 0-35.5-14.5T330-540q0-21 14.5-35.5T380-590q21 0 35.5 14.5T430-540q0 21-14.5 35.5T380-490Zm100 210q-60 0-108.5-33T300-400h360q-23 54-71.5 87T480-280Zm0 160q-75 0-140.5-28.5t-114-77q-48.5-48.5-77-114T120-480q0-75 28.5-140.5t77-114q48.5-48.5 114-77T480-840q75 0 140.5 28.5t114 77q48.5 48.5 77 114T840-480q0 75-28.5 140.5t-77 114q-48.5 48.5-114 77T480-120Zm0-80q116 0 198-82t82-198q0-116-82-198t-198-82h-12q-6 0-12 2-6 6-8 13t-2 15q0 21 14.5 35.5T496-680q9 0 16.5-3t15.5-3q12 0 20 9t8 21q0 23-21.5 29.5T496-620q-45 0-77.5-32.5T386-730v-6q0-3 1-8-83 30-135 101t-52 163q0 116 82 198t198 82Zm0-280Z" />
     </svg>
   );
 }

@@ -1168,7 +1168,7 @@ export function Tile({
   // too so nothing shifts. In a row, the tiles you're not pointing at dim.
   const className =
     "group relative w-36 shrink-0 snap-start rounded-[10px] p-2 outline-white outline-offset-2 transition-[opacity,background-color] duration-150 ease-out focus:outline-none sm:w-60 " +
-    "hover:z-10 hover:bg-neutral-800/80 hover:shadow-[0_24px_48px_-16px_rgba(0,0,0,0.9)] hover:outline-1 hover:outline-solid " +
+    "hover:z-10 hover:bg-neutral-800/80 hover:shadow-[0_18px_40px_-6px_rgba(0,0,0,0.95),0_6px_14px_rgba(0,0,0,0.6)] " +
     "focus-visible:z-10 focus-visible:bg-neutral-800/80 focus-visible:outline-1 focus-visible:outline-solid " +
     "group-has-[button:hover]/row:opacity-80 hover:!opacity-100";
 

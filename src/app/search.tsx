@@ -332,7 +332,7 @@ function ShowRow({ h }: { h: Extract<Hit, { type: "show" }> }) {
           <img src={poster} alt="" loading="lazy" className="h-full w-full object-cover" />
         ) : (
           <span className="flex h-full w-full items-center justify-center">
-            <Icon cat={cat} className={`h-4 w-4 ${CATEGORY_META[cat].text}`} />
+            <Icon cat={cat} className={`h-5 w-5 ${CATEGORY_META[cat].text}`} />
           </span>
         )}
       </span>

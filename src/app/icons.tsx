@@ -1,76 +1,52 @@
 import type { Category } from "./data";
 
+/*
+ * Category icons: Google's Material Symbols Outlined (Apache 2.0), the 20px
+ * optical size, drawn for 20×20 — render them at h-5/w-5 (or a multiple) so the
+ * strokes land on whole pixels. To swap one, take the `_20px.svg` from
+ * github.com/google/material-design-icons/tree/master/symbols/web/<name>/materialsymbolsoutlined.
+ */
+
 type Props = { className?: string };
 
-const base = {
-  viewBox: "0 0 24 24",
-  fill: "none",
-  stroke: "currentColor",
-  strokeWidth: 1.7,
-  strokeLinecap: "round" as const,
-  strokeLinejoin: "round" as const,
-};
+const icon = (d: string) =>
+  function MaterialIcon({ className }: Props) {
+    return (
+      <svg viewBox="0 -960 960 960" fill="currentColor" className={className} aria-hidden>
+        <path d={d} />
+      </svg>
+    );
+  };
 
-/** Theatre mask — theatre, musicals, opera, dance */
-function Stage({ className }: Props) {
-  return (
-    <svg {...base} className={className} aria-hidden>
-      <path d="M4 4h16v7a8 8 0 0 1-16 0V4Z" />
-      <path d="M9 9h.01M15 9h.01" />
-      <path d="M9.5 13.5a3.5 3.5 0 0 0 5 0" />
-    </svg>
-  );
-}
+/** Theatre masks — theatre, musicals, opera, dance. Material "theater_comedy". */
+const Stage = icon(
+  "M743.79-660q15.21 0 25.71-10.29t10.5-25.5q0-15.21-10.29-25.71t-25.5-10.5q-15.21 0-25.71 10.29t-10.5 25.5q0 15.21 10.29 25.71t25.5 10.5Zm-144 0q15.21 0 25.71-10.29t10.5-25.5q0-15.21-10.29-25.71t-25.5-10.5q-15.21 0-25.71 10.29t-10.5 25.5q0 15.21 10.29 25.71t25.5 10.5ZM576-504h192q0-34-29.28-53T672-576q-37.44 0-66.72 19T576-504ZM288-96q-100 0-170-70T48-336v-288h480v288q0 100-70 170T288-96Zm0-72q70 0 119-49t49-119v-216H120v216q0 70 49 119t119 49Zm384-168q-24.65 0-48.82-5Q599-346 576-357v-82q20 17 44.85 24 24.84 7 51.15 7 70 0 119-49t49-119v-216H504v120h-72v-192h480v288q0 100-70 170t-170 70Zm-456.21-84q15.21 0 25.71-10.29t10.5-25.5q0-15.21-10.29-25.71t-25.5-10.5q-15.21 0-25.71 10.29t-10.5 25.5q0 15.21 10.29 25.71t25.5 10.5Zm144 0q15.21 0 25.71-10.29t10.5-25.5q0-15.21-10.29-25.71t-25.5-10.5q-15.21 0-25.71 10.29t-10.5 25.5q0 15.21 10.29 25.71t25.5 10.5ZM288-264q37.44 0 66.72-19T384-336H192q0 34 29.28 53T288-264Zm0-72Zm384-288Z",
+);
 
-/** Microphone — stand-up and comedy nights */
-function Comedy({ className }: Props) {
-  return (
-    <svg {...base} className={className} aria-hidden>
-      <rect x="9" y="2" width="6" height="12" rx="3" />
-      <path d="M5 11a7 7 0 0 0 14 0M12 18v4M8 22h8" />
-    </svg>
-  );
-}
+/** Microphone — stand-up and comedy nights. Material "mic". */
+const Comedy = icon(
+  "M480-384q-50 0-85-35t-35-85v-240q0-50 35-85t85-35q50 0 85 35t35 85v240q0 50-35 85t-85 35Zm0-240Zm-36 480v-99q-98.8-13.1-163.4-87.05Q216-404 216-504h72q0 79.68 56.23 135.84 56.22 56.16 136 56.16Q560-312 616-368.16q56-56.16 56-135.84h72q0 100-64.6 173.95Q614.8-256.1 516-243v99h-72Zm36-312q20.4 0 34.2-13.8Q528-483.6 528-504v-240q0-20.4-13.8-34.2Q500.4-792 480-792q-20.4 0-34.2 13.8Q432-764.4 432-744v240q0 20.4 13.8 34.2Q459.6-456 480-456Z",
+);
 
-/** Music note — concerts, festivals */
-function Music({ className }: Props) {
-  return (
-    <svg {...base} className={className} aria-hidden>
-      <path d="M9 18V5l12-2v13" />
-      <circle cx="6" cy="18" r="3" />
-      <circle cx="18" cy="16" r="3" />
-    </svg>
-  );
-}
+/** Music note — concerts, festivals. Material "music_note". */
+const Music = icon(
+  "M408-144q-60 0-102-42t-42-102q0-60 42-102t102-42q20 0 38 5.5t34 14.5v-404h216v144H552v384q0 60-42 102t-102 42Z",
+);
 
-/** Film strip — open-air cinema */
-function Screen({ className }: Props) {
-  return (
-    <svg {...base} className={className} aria-hidden>
-      <rect x="2" y="3" width="20" height="18" rx="2" />
-      <path d="M7 3v18M17 3v18M2 12h20M2 7.5h5M2 16.5h5M17 7.5h5M17 16.5h5" />
-    </svg>
-  );
-}
+/** Clapperboard — cinema. Material "movie". */
+const Screen = icon(
+  "m216-768 72 144h96l-72-144h72l72 144h96l-72-144h72l72 144h96l-72-144h144q29.7 0 50.85 21.5Q864-725 864-696v432q0 29-21.15 50.5T792-192H168q-29 0-50.5-21.5T96-264v-432q0-29 20.5-50.5T168-768h48Zm-48 216v288h624v-288H168Zm0 0v288-288Z",
+);
 
-/** Sparkle — anything the payload's `kind` doesn't map onto a known bucket */
-function Other({ className }: Props) {
-  return (
-    <svg {...base} className={className} aria-hidden>
-      <path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9L12 3Z" />
-      <path d="M18.5 15.5l.7 1.8 1.8.7-1.8.7-.7 1.8-.7-1.8-1.8-.7 1.8-.7.7-1.8Z" />
-    </svg>
-  );
-}
+/** Child's face — children's plays and family films. Material "child_care". */
+const Kids = icon(
+  "M576.11-480Q556-480 542-493.89q-14-13.88-14-34Q528-548 541.89-562q13.88-14 34-14Q596-576 610-562.11q14 13.88 14 34Q624-508 610.11-494q-13.88 14-34 14Zm-192 0Q364-480 350-493.89q-14-13.88-14-34Q336-548 349.89-562q13.88-14 34-14Q404-576 418-562.11q14 13.88 14 34Q432-508 418.11-494q-13.88 14-34 14Zm95.78 192Q421-288 372.9-321q-48.09-33-70.9-87h356q-24 54-71.61 87-47.6 33-106.5 33Zm.11 144q-70 0-131.13-26.6-61.14-26.6-106.4-71.87-45.27-45.26-71.87-106.4Q144-410 144-480t26.6-131.13q26.6-61.14 71.87-106.4 45.26-45.27 106.4-71.87Q410-816 480-816t131.13 26.6q61.14 26.6 106.4 71.87 45.27 45.26 71.87 106.4Q816-550 816-480t-26.6 131.13q-26.6 61.14-71.87 106.4-45.26 45.27-106.4 71.87Q550-144 480-144Zm0-72q110 0 187-77t77-187q0-110-77-187t-187-77q-1 0 0 0-17 1-26.5 11.5T444-708q0 15.12 10.44 25.56T480-672q17 0 23.5-9t20.5-9q9.86 0 16.43 6.5T547-666q0 17-20 29.5T480-624q-35 0-59.5-24.5T396-708q0-6 1-12t4-12q-84 27-134.5 96T216-479.87Q216-370 293-293t187 77Zm0-264Z",
+);
 
-/** Child's face — children's plays and family films. Material Symbols "child_care" (Apache 2.0). */
-function Kids({ className }: Props) {
-  return (
-    <svg viewBox="0 -960 960 960" fill="currentColor" className={className} aria-hidden>
-      <path d="M580-490q-21 0-35.5-14.5T530-540q0-21 14.5-35.5T580-590q21 0 35.5 14.5T630-540q0 21-14.5 35.5T580-490Zm-200 0q-21 0-35.5-14.5T330-540q0-21 14.5-35.5T380-590q21 0 35.5 14.5T430-540q0 21-14.5 35.5T380-490Zm100 210q-60 0-108.5-33T300-400h360q-23 54-71.5 87T480-280Zm0 160q-75 0-140.5-28.5t-114-77q-48.5-48.5-77-114T120-480q0-75 28.5-140.5t77-114q48.5-48.5 114-77T480-840q75 0 140.5 28.5t114 77q48.5 48.5 77 114T840-480q0 75-28.5 140.5t-77 114q-48.5 48.5-114 77T480-120Zm0-80q116 0 198-82t82-198q0-116-82-198t-198-82h-12q-6 0-12 2-6 6-8 13t-2 15q0 21 14.5 35.5T496-680q9 0 16.5-3t15.5-3q12 0 20 9t8 21q0 23-21.5 29.5T496-620q-45 0-77.5-32.5T386-730v-6q0-3 1-8-83 30-135 101t-52 163q0 116 82 198t198 82Zm0-280Z" />
-    </svg>
-  );
-}
+/** Ticket — anything the payload's `kind` doesn't map onto a known bucket. Material "local_activity". */
+const Other = icon(
+  "m376-318 104-79 104 79-40-127 104-83H521.07L480-654l-41.07 126H312l104 83-40 127ZM168-192q-29.7 0-50.85-21.11Q96-234.22 96-263.86v-121.26q0-9.88 6.43-17.26 6.43-7.39 16.53-9.24Q141-419 154.5-437.5T168-480q0-24-13.5-42.5t-35.54-25.85q-10.1-1.84-16.53-9.19Q96-564.89 96-575v-121.19q0-29.62 21.15-50.71Q138.3-768 168-768h624q29.7 0 50.85 21.11Q864-725.78 864-696.14v121.26q0 9.88-6.43 17.26-6.43 7.39-16.53 9.24Q819-541 805.5-522.5T792-480q0 24 13.5 42.5t35.54 25.85q10.1 1.84 16.53 9.19Q864-395.11 864-385v121.19q0 29.62-21.15 50.71Q821.7-192 792-192H168Zm0-72h624v-91q-32-19-52-52t-20-73q0-40 20-73t52-52v-91H168v91q32 19 52 52t20 73q0 40-20 73t-52 52v91Zm312-216Z",
+);
 
 export const CATEGORY_ICON: Record<Category, (p: Props) => React.ReactElement> = {
   stage: Stage,

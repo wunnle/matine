@@ -146,7 +146,7 @@ export default function VenueView({ slug }: { slug: string }) {
                       : "bg-transparent text-neutral-400 ring-white/10 hover:text-white"
                   }`}
                 >
-                  <Icon cat={c} className={`h-4 w-4 ${on ? "" : CATEGORY_META[c].text}`} />
+                  <Icon cat={c} className={`h-5 w-5 ${on ? "" : CATEGORY_META[c].text}`} />
                   {CATEGORY_LABEL[lang][c]}
                   <span className="text-neutral-500">{n}</span>
                 </button>

@@ -67,6 +67,16 @@ function DayRow({ iso, list }: { iso: string; list: Group[] }) {
   const strip = useRef<HTMLDivElement>(null);
   const { lang, t } = useT();
   const label = relativeDay(iso, useToday(), lang);
+  const isLiked = useLiked();
+
+  // Liked shows lead the day; the rest keep their order (sort is stable).
+  const ordered = useMemo(() => {
+    const liked = (g: Group) => {
+      const s = showOf(g[0]);
+      return !!s && isLiked(s.slug);
+    };
+    return [...list].sort((a, b) => Number(liked(b)) - Number(liked(a)));
+  }, [list, isLiked]);
 
   // Scroll by most of a viewport so a nudge advances several tiles, not one.
   const scrollBy = (dir: -1 | 1) =>
@@ -95,12 +105,12 @@ function DayRow({ iso, list }: { iso: string; list: Group[] }) {
 
       <div
         ref={strip}
-        className="[scrollbar-color:theme(colors.neutral.800)_transparent] [scrollbar-width:thin] -mx-4 scroll-px-2 overflow-x-auto overflow-y-hidden px-2 pb-4 pt-5 sm:-mx-8 sm:-mt-1 sm:scroll-px-6 sm:px-6 sm:pb-6"
+        className="[scrollbar-color:theme(colors.neutral.800)_transparent] [scrollbar-width:thin] -mx-4 overflow-x-auto overflow-y-hidden pb-4 pt-4 sm:-mx-8 sm:-mt-1 sm:scroll-px-4 sm:px-4 sm:pb-6"
       >
-        {/* Padding on the scroller leaves room for the hover lift and ring, which it would clip.
-            Tiles carry their own p-2, so posters still line up with the heading. */}
-        <div className="group/row flex snap-x snap-mandatory items-start gap-2">
-          {list.map((g, i) => (
+        {/* Tiles touch: each one's p-4 is the gutter, so a hover panel runs to its neighbours.
+            The scroller's padding plus that p-4 lines the posters up with the heading. */}
+        <div className="group/row flex snap-x snap-mandatory items-start">
+          {ordered.map((g, i) => (
             <Tile key={`${iso}-${g[0].title}-${i}`} group={g} day={iso} />
           ))}
         </div>
@@ -210,7 +220,7 @@ export default function HomePage() {
                 : "bg-transparent text-neutral-400 ring-white/10 hover:text-white"
             }`}
           >
-            <Icon cat={c} className={`h-4 w-4 ${on ? "" : CATEGORY_META[c].text}`} />
+            <Icon cat={c} className={`h-5 w-5 ${on ? "" : CATEGORY_META[c].text}`} />
             {CATEGORY_LABEL[lang][c]}
             <span className="text-neutral-500">{counts[c]}</span>
           </button>

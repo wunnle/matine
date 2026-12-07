@@ -105,11 +105,12 @@ function DayRow({ iso, list }: { iso: string; list: Group[] }) {
 
       <div
         ref={strip}
-        className="[scrollbar-color:theme(colors.neutral.800)_transparent] [scrollbar-width:thin] -mx-4 overflow-x-auto overflow-y-hidden pb-4 pt-4 sm:-mx-8 sm:-mt-1 sm:scroll-px-4 sm:px-4 sm:pb-6"
+        className="[scrollbar-color:theme(colors.neutral.800)_transparent] [scrollbar-width:thin] -mx-4 scroll-px-0.5 overflow-x-auto overflow-y-hidden px-0.5 pb-4 pt-4 sm:-mx-8 sm:-mt-1 sm:scroll-px-[18px] sm:px-[18px] sm:pb-6"
       >
-        {/* Tiles touch: each one's p-4 is the gutter, so a hover panel runs to its neighbours.
-            The scroller's padding plus that p-4 lines the posters up with the heading. */}
-        <div className="group/row flex snap-x snap-mandatory items-start">
+        {/* Tiles overlap by 6px: each one's p-3.5 is the gutter, so a hover panel runs over
+            its neighbours' edge. The scroller's padding plus that p-3.5 lines the posters up
+            with the heading. */}
+        <div className="group/row flex snap-x snap-mandatory items-start -space-x-1.5">
           {ordered.map((g, i) => (
             <Tile key={`${iso}-${g[0].title}-${i}`} group={g} day={iso} />
           ))}

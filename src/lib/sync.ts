@@ -4,6 +4,7 @@ import type { Auth, User } from "firebase/auth";
 import type { Firestore } from "firebase/firestore/lite";
 import { useSyncExternalStore } from "react";
 import { marksOwner, mergeMarks, onMarkChange, replaceMarks, setMarksOwner, type Mark, type Stamped } from "./marks";
+import { friendsFor, setFriends, type Friend } from "./friends";
 import { setTickets, ticketsFor, type Ticket } from "./tickets";
 
 // Signing in with Google mirrors your marks to Firestore (users/{uid}/marks/{key}; rules in
@@ -143,6 +144,21 @@ async function fetchTickets(uid: string) {
   }
 }
 
+/** Your friends' likes (lib/friends.ts), the same way: one private doc, missing for most people. */
+async function fetchFriends(uid: string) {
+  friendsFor(uid);
+  try {
+    const { db } = await firebase();
+    const { doc, getDoc } = await import("firebase/firestore/lite");
+    const snap = await getDoc(doc(db, "users", uid, "private", "friends"));
+    if (user?.uid !== uid) return;
+    const friends = snap.exists() ? (snap.data().friends as Friend[] | undefined) : undefined;
+    setFriends(friends?.length ? { uid, friends } : undefined);
+  } catch {
+    // Offline or refused: keep this device's copy.
+  }
+}
+
 async function pushOne(id: string, entry: Stamped) {
   if (!user || !navigator.onLine) return;
   try {
@@ -210,8 +226,12 @@ function connect() {
       if (signedIn) {
         void syncAll();
         void fetchTickets(u.uid);
+        void fetchFriends(u.uid);
       }
-      if (!u) setTickets(undefined);
+      if (!u) {
+        setTickets(undefined);
+        setFriends(undefined);
+      }
     });
   });
 }
@@ -268,4 +288,5 @@ export async function deleteAccount() {
   }
   setMarksOwner(undefined);
   setTickets(undefined);
+  setFriends(undefined);
 }

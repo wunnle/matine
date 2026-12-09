@@ -25,8 +25,9 @@ service cloud.firestore {
     }
 
     // users/{uid}/private/tickets: tickets the daily job found in your email and calendar
-    // (scripts/push-tickets.mjs, using an admin key, which rules don't apply to). Only you can
-    // read it; no browser can write it.
+    // (scripts/push-tickets.mjs), and users/{uid}/private/friends: friends' likes copied for you
+    // (scripts/push-friends.mjs). Both are written with an admin key, which rules don't apply to.
+    // Only you can read them; no browser can write them.
     match /users/{uid}/private/{doc} {
       allow read, delete: if request.auth != null && request.auth.uid == uid;
     }

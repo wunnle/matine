@@ -4,6 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { useCallback, useEffect, useMemo, useRef, useState, type RefObject } from "react";
 import { useBooked, useLiked } from "@/lib/booked";
+import { useFriendLikes } from "@/lib/friends";
 import { KafagozFooter } from "./kafagoz-footer";
 import {
   showOf,
@@ -126,18 +127,19 @@ export default function HomePage() {
   const today = useToday();
   const isBooked = useBooked();
   const isLiked = useLiked();
+  const friendLikes = useFriendLikes();
   const { lang, t } = useT();
 
   /** Days still to come. Before hydration nothing is dropped, so SSR matches. */
   const days = useMemo(() => (today ? DAYS.filter((d) => d >= today) : DAYS), [today]);
 
-  /** Liked shows and booked listings: what the "Yours" chip narrows to. */
+  /** Liked shows (yours, or a friend's shared with you) and booked listings: what "Yours" narrows to. */
   const isMine = useCallback(
     (e: (typeof EVENTS)[number]) => {
       const slug = showOf(e)?.slug;
-      return (!!slug && isLiked(slug)) || isBooked(e);
+      return (!!slug && (isLiked(slug) || friendLikes(slug).length > 0)) || isBooked(e);
     },
-    [isBooked, isLiked],
+    [isBooked, isLiked, friendLikes],
   );
   const mineCount = useMemo(
     () => EVENTS.filter((e) => e.days.some((d) => !today || d >= today) && isMine(e)).length,

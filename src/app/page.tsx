@@ -144,8 +144,14 @@ export default function HomePage() {
     },
     [isBooked, isLiked, friendLikes],
   );
+  /** Distinct shows, not listings: a play on at three venues counts once. */
   const mineCount = useMemo(
-    () => EVENTS.filter((e) => e.days.some((d) => !today || d >= today) && isMine(e)).length,
+    () =>
+      new Set(
+        EVENTS.filter((e) => e.days.some((d) => !today || d >= today) && isMine(e)).map(
+          (e) => showOf(e)?.slug ?? e.title,
+        ),
+      ).size,
     [isMine, today],
   );
 

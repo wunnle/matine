@@ -9,7 +9,9 @@
  *
  * Reads, both outside the repo:
  *   ~/.config/matine/firebase-admin.json  service account key (never commit)
- *   ~/.config/matine/friends.json         { "uid": "<your uid>", "friends": [ { "uid", "name" } ] }
+ *   ~/.config/matine/friends.json         { "viewers": [ { "uid": "<viewer uid>", "friends": [ { "uid", "name" } ] } ] }
+ *                                         (each viewer sees the listed friends' likes; the old single
+ *                                         { "uid", "friends" } shape still works)
  *
  * Paths can be overridden with MATINE_ADMIN_KEY and MATINE_FRIENDS. The doc is replaced whole, and
  * only when the likes changed, so it can run every few minutes. Prints one line.
@@ -34,11 +36,15 @@ const key = JSON.parse(fs.readFileSync(KEY_FILE, "utf8"));
 if (key.type !== "service_account" || !key.private_key || !key.client_email || !key.project_id)
   fail(`${KEY_FILE} isn't a service account key`);
 const file = JSON.parse(fs.readFileSync(FRIENDS_FILE, "utf8"));
-if (typeof file.uid !== "string" || !UID.test(file.uid)) fail(`${FRIENDS_FILE}: "uid" is missing or odd`);
-if (!Array.isArray(file.friends)) fail(`${FRIENDS_FILE}: "friends" should be a list`);
-for (const [i, f] of file.friends.entries())
-  if (typeof f.uid !== "string" || !UID.test(f.uid) || typeof f.name !== "string" || !f.name.trim())
-    fail(`friend ${i}: needs "uid" and "name"`);
+// { viewers: [ { uid, friends } ] } shares in several directions; a lone { uid, friends } still works.
+const viewers = Array.isArray(file.viewers) ? file.viewers : [file];
+for (const [v, viewer] of viewers.entries()) {
+  if (typeof viewer.uid !== "string" || !UID.test(viewer.uid)) fail(`viewer ${v}: "uid" is missing or odd`);
+  if (!Array.isArray(viewer.friends)) fail(`viewer ${v}: "friends" should be a list`);
+  for (const [i, f] of viewer.friends.entries())
+    if (typeof f.uid !== "string" || !UID.test(f.uid) || typeof f.name !== "string" || !f.name.trim())
+      fail(`viewer ${v}, friend ${i}: needs "uid" and "name"`);
+}
 
 // A short-lived OAuth token from the service account: a signed JWT traded at Google's token endpoint.
 const b64 = (v) => Buffer.from(typeof v === "string" ? v : JSON.stringify(v)).toString("base64url");
@@ -78,38 +84,46 @@ async function likesOf(uid) {
   return slugs.sort();
 }
 
-const friends = [];
-for (const f of file.friends) friends.push({ name: f.name.trim(), likes: await likesOf(f.uid) });
-const summary = friends.map((f) => `${f.name} ${f.likes.length}`).join(", ");
+const likesCache = new Map();
+const lines = [];
+for (const viewer of viewers) {
+  const friends = [];
+  for (const f of viewer.friends) {
+    if (!likesCache.has(f.uid)) likesCache.set(f.uid, await likesOf(f.uid));
+    friends.push({ name: f.name.trim(), likes: likesCache.get(f.uid) });
+  }
+  const summary = `${viewer.uid.slice(0, 6)}… sees ${friends.map((f) => `${f.name} ${f.likes.length}`).join(", ")}`;
 
-const url = `${base}/users/${file.uid}/private/friends`;
-const current = await fetch(url, { headers });
-const was = current.ok ? JSON.stringify(fromFields((await current.json()).fields)) : "";
-if (was === JSON.stringify(friends)) {
-  console.log(`Unchanged: ${summary}`);
-  process.exit(0);
-}
-if (dryRun) {
-  console.log(`Would push: ${summary}`);
-  process.exit(0);
-}
+  const url = `${base}/users/${viewer.uid}/private/friends`;
+  const current = await fetch(url, { headers });
+  const was = current.ok ? JSON.stringify(fromFields((await current.json()).fields)) : "";
+  if (was === JSON.stringify(friends)) {
+    lines.push(`unchanged: ${summary}`);
+    continue;
+  }
+  if (dryRun) {
+    lines.push(`would push: ${summary}`);
+    continue;
+  }
 
-const str = (s) => ({ stringValue: s });
-const doc = {
-  fields: {
-    updatedAt: { timestampValue: new Date().toISOString() },
-    friends: {
-      arrayValue: {
-        values: friends.map((f) => ({
-          mapValue: { fields: { name: str(f.name), likes: { arrayValue: { values: f.likes.map(str) } } } },
-        })),
+  const str = (s) => ({ stringValue: s });
+  const doc = {
+    fields: {
+      updatedAt: { timestampValue: new Date().toISOString() },
+      friends: {
+        arrayValue: {
+          values: friends.map((f) => ({
+            mapValue: { fields: { name: str(f.name), likes: { arrayValue: { values: f.likes.map(str) } } } },
+          })),
+        },
       },
     },
-  },
-};
-const res = await fetch(url, { method: "PATCH", headers, body: JSON.stringify(doc) });
-if (!res.ok) fail(`Write failed: ${res.status} ${await res.text()}`);
-console.log(`Pushed: ${summary}`);
+  };
+  const res = await fetch(url, { method: "PATCH", headers, body: JSON.stringify(doc) });
+  if (!res.ok) fail(`Write failed for ${viewer.uid.slice(0, 6)}…: ${res.status} ${await res.text()}`);
+  lines.push(`pushed: ${summary}`);
+}
+console.log(lines.join(" · "));
 
 /** The stored doc back as [{ name, likes }], to compare with what we'd write. */
 function fromFields(fields) {

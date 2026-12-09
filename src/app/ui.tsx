@@ -1134,8 +1134,8 @@ function TileBody({
               // A friend liked it (lib/friends.ts): only ever drawn for the one viewer they're shared with.
               <span
                 title={friends.join(", ")}
-                // A white rabbit on violet reads on any poster, so no light/dark switch here.
-                className="flex h-7 w-7 items-center justify-center rounded-md bg-violet-600 text-white shadow-[0_2px_8px_rgba(0,0,0,0.35)]"
+                // A white rabbit on near-black, on every poster; the hairline keeps it off dark ones.
+                className="flex h-7 w-7 items-center justify-center rounded-md bg-neutral-900/90 text-white shadow-[0_2px_8px_rgba(0,0,0,0.35)] ring-1 ring-inset ring-white/15"
               >
                 <RabbitIcon className="h-[18px] w-[18px]" />
               </span>

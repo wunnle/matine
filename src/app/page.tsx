@@ -69,15 +69,18 @@ function DayRow({ iso, list }: { iso: string; list: Group[] }) {
   const { lang, t } = useT();
   const label = relativeDay(iso, useToday(), lang);
   const isLiked = useLiked();
+  const friendLikes = useFriendLikes();
 
-  // Liked shows lead the day; the rest keep their order (sort is stable).
+  // Your liked shows lead the day, then ones a friend liked; the rest keep their order
+  // (sort is stable).
   const ordered = useMemo(() => {
-    const liked = (g: Group) => {
+    const rank = (g: Group) => {
       const s = showOf(g[0]);
-      return !!s && isLiked(s.slug);
+      if (!s) return 0;
+      return isLiked(s.slug) ? 2 : friendLikes(s.slug).length > 0 ? 1 : 0;
     };
-    return [...list].sort((a, b) => Number(liked(b)) - Number(liked(a)));
-  }, [list, isLiked]);
+    return [...list].sort((a, b) => rank(b) - rank(a));
+  }, [list, isLiked, friendLikes]);
 
   // Scroll by most of a viewport so a nudge advances several tiles, not one.
   const scrollBy = (dir: -1 | 1) =>

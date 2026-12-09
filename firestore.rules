@@ -1,6 +1,8 @@
 rules_version = '2';
 
-// Paste into Firebase console → Firestore Database → Rules → Publish.
+// Not deployed by Vercel: after changing this file, publish it with
+//   node scripts/publish-rules.mjs firestore.rules
+// (uses ~/.config/matine/firebase-admin.json). Until then the old rules stay live.
 //
 // users/{uid}/marks/{key}: your likes and bought tickets (src/lib/sync.ts). Only you read or write
 // them. A mark document is exactly { mark, at }: mark is "like", "bought" or null (cleared), at is

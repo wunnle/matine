@@ -1,10 +1,10 @@
 {
   "city": "Kadıköy",
   "timezone": "Europe/Istanbul",
-  "lastUpdated": "2026-12-12",
+  "lastUpdated": "2026-12-13",
   "range": {
-    "start": "2026-12-12",
-    "end": "2027-02-09"
+    "start": "2026-12-13",
+    "end": "2027-02-10"
   },
   "preferences": {
     "owned_events_visible": true,
@@ -14,951 +14,6 @@
     "excluded_artists": []
   },
   "events": [
-    {
-      "days": [
-        "2026-12-12"
-      ],
-      "title": "Seni İstiyorum",
-      "kind": "film",
-      "time": "11:00, 23:45",
-      "times": [
-        "11:00",
-        "23:45"
-      ],
-      "venue": "Kadıköy Sineması",
-      "area": "Kadıköy",
-      "price": "price unavailable",
-      "url": "https://biletinial.com/tr-tr/sinema/i-want-your-sex?cinemaBranchId=5603",
-      "availability": "listed",
-      "formats": [
-        "Türkçe Altyazılı"
-      ],
-      "note": "Session times listed; ticket price and seat availability not verified.",
-      "description": "Temiz yüzlü bir genç olan Elliot ünlü, ikonik ve provokatif sanatçı Erika Tracy’nin yanında işe başladığında hayalleri gerçek olur. Erika, Elliot’ı sanat hayatında bir ilham perisi gibi kullanmaya başlar. Ancak çok geçmeden Elliot kendisini boyunu aşan bir maceranın içinde bulur. Erika’nın sunduğu dünyada tutku, güç ve ihanetin yanı sıra cinayet de vardır.",
-      "cast": [
-        "Olivia Wilde",
-        "Cooper Hoffman",
-        "Mason Gooding",
-        "Chase Sui Wonders",
-        "Daveed Diggs",
-        "Charli XCX",
-        "Johnny Knoxville",
-        "Margaret Cho",
-        "Roxane Mesquida"
-      ],
-      "castPhotos": {
-        "Olivia Wilde": "https://b6s54eznn8xq.merlincdn.net/Uploads/People/078c9884-7267-4d80-a80b-3afa093d93cb.jpg",
-        "Cooper Hoffman": "https://b6s54eznn8xq.merlincdn.net/Uploads/People/94f98c8c-3b2b-45f8-9c3f-13f984707789.jpg",
-        "Mason Gooding": "https://b6s54eznn8xq.merlincdn.net/Uploads/People/8387133b-8dce-40b5-b90f-3219dd8556e2.jpg",
-        "Chase Sui Wonders": "https://b6s54eznn8xq.merlincdn.net/Uploads/People/1fa75f29-0bbc-48af-9b88-2afdb56a64bc.jpg",
-        "Daveed Diggs": "https://b6s54eznn8xq.merlincdn.net/Uploads/People/b65c50444bd74db580987308a2d08077.webp",
-        "Charli XCX": "https://b6s54eznn8xq.merlincdn.net/Uploads/People/bc72f10f-6b85-4a52-9361-e396fddd9aa4.jpg",
-        "Johnny Knoxville": "https://b6s54eznn8xq.merlincdn.net/Uploads/People/60508a15-b03b-4036-8d0f-b0b975ce3a83.jpg",
-        "Margaret Cho": "https://b6s54eznn8xq.merlincdn.net/Uploads/People/a333bfa4-e03c-4d32-8a02-cde9f0421cb2.jpg",
-        "Roxane Mesquida": "https://b6s54eznn8xq.merlincdn.net/Uploads/People/7e9b9390e74e47ca8620b32c11d47356.webp"
-      },
-      "director": "Gregg Araki",
-      "genre": "Dram, Romantik, Komedi",
-      "duration": "PT90M",
-      "ageLimit": "18+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/seni-istiyorum-202611915854ecf28f8ecfd64a168851a9b240125824.png",
-      "trailer": "https://www.youtube.com/watch?v=q5oWCPS3akw",
-      "imdbId": "tt32332915",
-      "imdbUrl": "https://www.imdb.com/title/tt32332915/",
-      "imdbRating": "5.8",
-      "imdbYear": 2026,
-      "originalTitle": "I Want Your Sex",
-      "tmdbId": 1288059,
-      "overviewEn": "When a naive young man becomes the sexual muse for a renowned and provocative artist, his dream job quickly turns dangerous as he is drawn into an obsessive world of power, betrayal, and murder.",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/34z9eBtEBv6QoroLuUA55cU3e8Q.jpg",
-      "poster": "https://image.tmdb.org/t/p/w500/ba43MPAO0dsTQExfnNtLds9M5F3.jpg",
-      "genreEn": "Comedy, Thriller, Mystery"
-    },
-    {
-      "days": [
-        "2026-12-12"
-      ],
-      "title": "Küçük Mamut",
-      "kind": "film",
-      "time": "11:30",
-      "venue": "Caddebostan CKM Sineması",
-      "area": "Kadıköy",
-      "price": "price unavailable",
-      "url": "https://biletinial.com/tr-tr/sinema/kucuk-mamut?cinemaBranchId=8773",
-      "availability": "listed",
-      "formats": [
-        "Türkçe Dublaj"
-      ],
-      "note": "Session times listed; ticket price and seat availability not verified.",
-      "description": "Küçük Mamut filmi , buzlarla kaplı topraklardaki uykusundan uyanıp Afrika'daki annesini aramak için yola koyulan sevimli bir mamut yavrusu ile rap yıldızı olma hayali kuran bir civcivin yolculuğunu anlatıyor.\n\nKüçük ve sevimli bir mamut olan Pofuduk, buzlarla kaplı çöldeki uzun uykusundan uyanır. Karşılaştığı hayvan dostları, annesinin çok uzaklarda; gizemli Afrika topraklarında olabileceğini söylerler. Ancak Afrika uzaktır ve oraya ulaşmak çok zordur. Pofuduk’un yol arkadaşı ise, Yetenek Sizsiniz Afrika yarışmasında müthiş rap performansını sergilemenin hayalini kuran DJ Civciv Tupik’tir. İkili, anneciği bulma göreviyle dünyanın bir ucuna doğru macera dolu bir yolculuğa çıkarlar. Birlikte sayısız zorluğun üstesinden gelmeleri gerekecektir.",
-      "director": "Alexander Voytinskiy",
-      "genre": "Macera, Animasyon, Aile",
-      "duration": "PT90M",
-      "ageLimit": "6+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/kucuk-mamut-202610715173005acc2e0fb7740cca9d98239d88a5cb3.jpg"
-    },
-    {
-      "days": [
-        "2026-12-12"
-      ],
-      "title": "2 Aile Arasında",
-      "kind": "film",
-      "time": "11:30, 12:30, 14:30, 15:15, 17:30, 18:15, 20:00, 20:30, 21:15, 21:30, 22:45",
-      "times": [
-        "11:30",
-        "12:30",
-        "14:30",
-        "15:15",
-        "17:30",
-        "18:15",
-        "20:00",
-        "20:30",
-        "21:15",
-        "21:30",
-        "22:45"
-      ],
-      "venue": "Caddebostan CKM Sineması",
-      "area": "Kadıköy",
-      "price": "price unavailable",
-      "url": "https://biletinial.com/tr-tr/sinema/2-aile-arasinda?cinemaBranchId=8773",
-      "availability": "listed",
-      "formats": [
-        "Türkçe"
-      ],
-      "note": "Session times listed; ticket price and seat availability not verified.",
-      "description": "Türkiye’nin en sevilen komedi filmlerinden Aile Arasında, merakla beklenen devam filmi '2 Aile Arasında’ ile beyaz perdeye dönüyor. 5,3 milyonu aşan seyirci sayısıyla gişede büyük bir fenomene dönüşen ilk film Aile Arasında, Türkiye sinema tarihinin en başarılı yapımları arasındaki yerini almıştı.\n\nGülse Birsel’in kaleme aldığı, Ozan Açıktan’ın yönettiği devam filmi, izleyicinin çok sevdiği oyuncu kadrosunu yeniden bir araya getiriyor. Aile bağlarını, aşkı, kahkahayı ve bolca kaosu kendine özgü mizahıyla harmanlayan 2 Aile Arasında bu kez çok daha büyük ve iddialı bir macerayla devam ediyor.\n\nHerkesin özlediği aile yeniden bir arada. Ve bu kez ortalık her zamankinden daha fazla karışacak.",
-      "cast": [
-        "Engin Günaydın",
-        "Demet Evgar",
-        "Erdal Özyağcılar",
-        "Devrim Yakut",
-        "Ayta Sözeri",
-        "Fatih Artman",
-        "Gülse Birsel",
-        "Derya Karadaş",
-        "Şevket Çoruh",
-        "Devin Özgür Çınar",
-        "Deniz Hamzaoğlu",
-        "Su Kutlu",
-        "Erdal Cindoruk",
-        "Ünal Yeter",
-        "Kadir Çermik"
-      ],
-      "castPhotos": {
-        "Engin Günaydın": "https://b6s54eznn8xq.merlincdn.net/Uploads/People/befaf75e-7831-4136-afb9-7387b4bfa7d3.jpg",
-        "Demet Evgar": "https://b6s54eznn8xq.merlincdn.net/Uploads/People/612d71a0-8ab0-4c14-bddc-c6c57a8ef699.jpg",
-        "Erdal Özyağcılar": "https://b6s54eznn8xq.merlincdn.net/Uploads/People/b5359a81-e91f-44cf-adea-674ca6239292.jpg",
-        "Devrim Yakut": "https://b6s54eznn8xq.merlincdn.net/Uploads/People/723d2cf6-6d7a-47b8-8b00-4aedc079fa52.jpg",
-        "Ayta Sözeri": "https://b6s54eznn8xq.merlincdn.net/Uploads/People/c1241055bfaf45bc9fafccfabd41baa3.jpg",
-        "Fatih Artman": "https://b6s54eznn8xq.merlincdn.net/Uploads/People/ad149508-12bb-457d-b0a8-9bced6528a42.jpg",
-        "Gülse Birsel": "https://b6s54eznn8xq.merlincdn.net/Uploads/People/558df2462a204a6ea28740396bbc44f5.webp",
-        "Derya Karadaş": "https://b6s54eznn8xq.merlincdn.net/Uploads/People/ec466417-64f0-4088-a09f-a58fa411b015.jpg",
-        "Şevket Çoruh": "https://b6s54eznn8xq.merlincdn.net/Uploads/People/ad8c042276c9463e9c8722ad29596ff3.jpg",
-        "Deniz Hamzaoğlu": "https://b6s54eznn8xq.merlincdn.net/Uploads/People/02946b00-8f33-4916-b87a-8f9871cf4545.jpg",
-        "Su Kutlu": "https://b6s54eznn8xq.merlincdn.net/Uploads/People/1eb7a11e-b7fc-4405-858b-06b4eaa37e8e.jpg",
-        "Erdal Cindoruk": "https://b6s54eznn8xq.merlincdn.net/Uploads/People/ee8017c9-f36c-4f04-b7de-67d6ad6a9b49.jpg",
-        "Ünal Yeter": "https://b6s54eznn8xq.merlincdn.net/Uploads/People/6571e892-d91d-4e8e-bc0a-d57eb7149f3b.jpg",
-        "Kadir Çermik": "https://b6s54eznn8xq.merlincdn.net/Uploads/People/2636fc7a-babe-4fee-88be-5ff934df1b2c.jpg"
-      },
-      "director": "Ozan Açıktan, Yon Thomas",
-      "genre": "Komedi",
-      "duration": "PT137M",
-      "ageLimit": "10+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/2-aile-arasinda-202610161726187e5f15a5c9c342a88dc05da3bf2bb585.png",
-      "imdbId": "tt43350807",
-      "imdbUrl": "https://www.imdb.com/title/tt43350807/",
-      "imdbYear": 2026,
-      "englishTitle": "Between 2 Families",
-      "tmdbId": 1301248,
-      "overviewEn": "Two families who first crossed paths amid the chaos of a wedding years ago find themselves caught up in chaos once again.",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/5WKLqciaXe14emAGZR8WESRQIr7.jpg",
-      "poster": "https://image.tmdb.org/t/p/w500/yxN4HqPSZxXcThktZNHd7zdInuM.jpg",
-      "genreEn": "Comedy"
-    },
-    {
-      "title": "Burak Onurlu Oyunlu Şarkılar Çocuk Konseri",
-      "days": [
-        "2026-12-12"
-      ],
-      "kind": "theatre",
-      "time": "12:00",
-      "venue": "Kadıköy Barış Manço Kültür Merkezi",
-      "hall": "Kültür Merkezi",
-      "area": "Kadıköy",
-      "price": "1.100 ₺",
-      "url": "https://biletinial.com/tr-tr/tiyatro/burak-onurlu-oyunlusarkilar-cocukkonseri/18917765",
-      "availability": "available",
-      "source": "https://biletinial.com/tr-tr/tiyatro/burak-onurlu-oyunlusarkilar-cocukkonseri",
-      "description": "Burak Onurlu Oyunlu Şarkılar Çocuk Konseri\n\nBurak Onurlu ile Oyunlu Şarkılar Çocuk konseri; Burak Onurlu şarkıları nın eğitici ve eğlenceli hikayelerini, müzikal oyun ve danslar ile canlandırdıkları, “yetişkin – çocuk” katılımlı interaktif bir çocuk konseridir.\n\nHer şarkının kendine özgü bir hikâyesi vardır. Bu hikâyeler, Orff-Schulwerk yaklaşımı ve drama tekniklerinden yararlanılarak müzikle birlikte canlandırılır. Bazen oturduğunuz yerden ritimlere eşlik eder, bazen de tüm salonun katılımıyla şarkıların hikâyelerini birlikte yaşarsınız.\n\nÇocukların olduğu kadar yetişkinlerin de aktif olarak katılabildiği bu konserde; müzik, hareket, ritim, oyun ve dans bir araya geliyor. Çocuğunuzla birlikte şarkılara eşlik edeceğiniz, oynayacağınız ve keyifli anılar biriktireceğiniz Burak Onurlu Oyunlu Şarkılar konserine davetlisiniz!\n\nEtkinlik Kuralları ve Bilgilendirme\n\n-Etkinliğe çocukların ebeveyn veya yasal vasileri eşliğinde katılması zorunludur. Refakatçisi olmayan çocuklar etkinliğe kabul edilmez.\n\n-Ebeveynler ve çocuklar ayrı ayrı bilete tabidir.\n\n-2 yaş dahil, 2 yaşından büyük her birey bilete tabidir.\n\n-2 yaş hariç, 2 yaşından küçük çocuklar, kucakta oturmak koşuluyla ücretsiz katılabilir.\n\n-2 yaşından küçük çocuğa eşlik edecek yetişkin veya yetişkinlerin bilet alması zorunludur.\n\n-Konserdeki şarkıların oyun ve dans içerikleri ağırlıklı olarak 2–9 yaş aralığındaki çocuklara hitap etmektedir.\n\n-Konserin interaktif yapısı gereği, ebeveynlerin de oyunlara ve danslara çocuklarıyla birlikte eşlik etmeleri öneriliyor.",
-      "cast": [
-        "Burak Onurlu"
-      ],
-      "castPhotos": {
-        "Burak Onurlu": "https://b6s54eznn8xq.merlincdn.net/Uploads/People/2ab972b358574b229481b1c1532d9ba5.jpg"
-      },
-      "genre": "Müzikal",
-      "duration": "PT50M",
-      "ageLimit": "2+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/burak-onurlu-oyunlu-sarkilar-cocuk-konseri-20267139242a3c75d09ce2747ce80b10d0d406507a4.jpg"
-    },
-    {
-      "days": [
-        "2026-12-12"
-      ],
-      "title": "İdeal Koca",
-      "kind": "film",
-      "time": "12:30, 16:45",
-      "times": [
-        "12:30",
-        "16:45"
-      ],
-      "venue": "Caddebostan CKM Sineması",
-      "area": "Kadıköy",
-      "price": "price unavailable",
-      "url": "https://biletinial.com/tr-tr/sinema/ideal-koca?cinemaBranchId=8773",
-      "availability": "listed",
-      "formats": [
-        "Türkçe Altyazılı"
-      ],
-      "note": "Session times listed; ticket price and seat availability not verified.",
-      "description": "İdeal Koca filmi , kendisine bir eş yapması için gizemli bir sepetçiyi görevlendiren yalnız bir kadının sıra dışı hikâyesini fantastik bir masal üzerinden anlatıyor.\n\nDeniz kenarındaki bir köyün kıyısında yalnız ve sürekli alay edilen bir balıkçı kadın yaşar. Bir gün dar görüşlü ve bunaltıcı komşularından bıkan kadın, kendisi için bir koca sipariş eder. Hasırdan yapılmış kocanın kapısında belirmesiyle, muhafazakâr kasabada, bu alışılmadık aşk büyük bir öfke, kıskançlık ve kaos dalgasını tetikler.",
-      "cast": [
-        "Olivia Colman",
-        "Alexander Skarsgård",
-        "Peter Dinklage",
-        "Elizabeth Debicki",
-        "Marli Siu",
-        "Nabhaan Rizwan",
-        "Richard E. Grant",
-        "Kiell Smith-Bynoe",
-        "Gustav Lindh"
-      ],
-      "castPhotos": {
-        "Olivia Colman": "https://b6s54eznn8xq.merlincdn.net/Uploads/People/20d0b7ba-a91f-40b9-b694-6daa115d4f6e.jpg",
-        "Alexander Skarsgård": "https://b6s54eznn8xq.merlincdn.net/Uploads/People/1baf5a06-56b0-4414-b867-9a5e6b80046b.jpg",
-        "Peter Dinklage": "https://b6s54eznn8xq.merlincdn.net/Uploads/People/bbab612b-1e29-4d6a-8073-01e250119f1c.jpg",
-        "Elizabeth Debicki": "https://b6s54eznn8xq.merlincdn.net/Uploads/People/2ca67afb-d2f3-43c2-b34c-0426b9727302.jpg",
-        "Marli Siu": "https://b6s54eznn8xq.merlincdn.net/Uploads/People/5435c2d094b74840b6bc6e4338e86022.webp",
-        "Nabhaan Rizwan": "https://b6s54eznn8xq.merlincdn.net/Uploads/People/5613bcf29ddd4670929e2eac5d982a39.webp",
-        "Richard E. Grant": "https://b6s54eznn8xq.merlincdn.net/Uploads/People/f27918b4-fed7-47ca-bfcd-791af7b1bba5.jpg",
-        "Kiell Smith-Bynoe": "https://b6s54eznn8xq.merlincdn.net/Uploads/People/94eaeb7ef7774610b5082e77affe89bc.webp",
-        "Gustav Lindh": "https://b6s54eznn8xq.merlincdn.net/Uploads/People/d8088caf-cbb1-4a45-9f79-5ee609a2b178.jpg"
-      },
-      "director": "Alex Huston Fischer, Eleanor Wilson, Lol Crawley",
-      "genre": "Romantik, Fantastik, Komedi",
-      "duration": "PT105M",
-      "ageLimit": "16+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/ideal-koca-202610301753604dadc4954ef4690b6916830fc4c11e8.png",
-      "trailer": "https://www.youtube.com/watch?v=kA9NfV4pM_Q",
-      "imdbId": "tt29611136",
-      "imdbUrl": "https://www.imdb.com/title/tt29611136/",
-      "imdbRating": "7.4",
-      "imdbYear": 2026,
-      "originalTitle": "Wicker",
-      "tmdbId": 1195803,
-      "overviewEn": "On the outskirts of a village by the sea, lives a Fisherwoman; smelly, single and perpetually ridiculed. One day, fed up with her stuffy, small-minded neighbours, she commissions herself a husband to be made from wicker. In an otherwise conservative town, this unconventional romance sparks outrage, jealousy and chaos.",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/9vVJCgiUJXbUSFOz1P4QOxHYnUU.jpg",
-      "poster": "https://image.tmdb.org/t/p/w500/6FcBZOKvyrLCKGCyBG0ySCR4okt.jpg",
-      "genreEn": "Romance, Fantasy, Comedy"
-    },
-    {
-      "title": "3D Hologram Sirki",
-      "days": [
-        "2026-12-12"
-      ],
-      "kind": "theatre",
-      "time": "13:00",
-      "venue": "Kadıköy Eğitim Sahnesi",
-      "area": "Kadıköy",
-      "price": "550 ₺",
-      "url": "https://biletinial.com/tr-tr/tiyatro/3d-hologram-sirki/18811009",
-      "availability": "available",
-      "source": "https://biletinial.com/tr-tr/tiyatro/3d-hologram-sirki",
-      "description": "3D Hologram Sirki\n\nBİR GÖSTERİDEN ÇOK DAHA FAZLASI Yepyeni bir deneyim Dünyada ilk kez sahnelenen 3D HOLOGRAM SİRKİ 3D ile hologram teknolojisini bir araya getirerek hayal gücünüzü sahneye taşıyor\n\nGösteri başlamadan önce dağıtılan özel 3D gözlüklerle sahneden size doğru uzanan balinaları dinozorları filleri maymunları ve daha nicelerini neredeyse dokunabileceğiniz kadar yakından göreceksiniz Olağanüstü bir gerçeklik hissine hazır olun\n\nHayvanlar ait oldukları doğada özgürce yaşamalı Ama merak etmeyin denizlerin devasa canlıları ormanların güçlü dostları ve tarih öncesinin dinozorları hologram teknolojisiyle sahnede yeniden hayat buluyor\n\nAma hepsi bu değil Nefes kesen akrobatlar sihirli anlar jonglörlerin şaşırtıcı performansları dans ve müzikle dolu büyülü bir atmosfer sizleri bekliyor Üstelik geleneksel Hacivat ve Karagöz de teknolojinin büyüsüyle yeniden doğuyor\n\nHer anı sürprizlerle dolu teknolojinin sınırlarını zorlayan bu eşsiz şovu kaçırmayın",
-      "genre": "Çocuk Oyunu, Animasyon, Sirk Gösterisi",
-      "ageLimit": "2-12",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/3d-hologram-sirki-202595211759369f0719102f4d12979794c377897bb4.png"
-    },
-    {
-      "days": [
-        "2026-12-12"
-      ],
-      "title": "Bir Arada Yalnız",
-      "kind": "film",
-      "time": "13:00",
-      "venue": "Caddebostan CKM Sineması",
-      "area": "Kadıköy",
-      "price": "price unavailable",
-      "url": "https://biletinial.com/tr-tr/sinema/bir-arada-yalniz?cinemaBranchId=8773",
-      "availability": "listed",
-      "formats": [
-        "Türkçe"
-      ],
-      "note": "Session times listed; ticket price and seat availability not verified.",
-      "description": "Bir Arada Yalnız filminde, Bursa’da bir toplu konutun 20. katında ölümün yakınlığı, bir ailenin fertlerini birbirinden koparmıştır. On dokuz yaşındaki ileri evre hasta İzzet’in tek kaçış alanı sanal dünyadır. Oğlunu iyileştirme çabalarıyla sosyal medyada ünlenen Reyhan, mucizevi bir otun peşine düşerken, okul şoförü baba Abdi ise çareyi bir hocaya sığınmakta arar. İzzet sanal chat’te tanıştığı kızı gerçek evine çağırır. Buluşma hüsranla sonuçlanır; İzzet intihara kalkışır. Aile içerisinde gerilen ipler tamamen kopar. Abdi aracını manzaralı bir odaya dönüştürür ve otu bahane ederek oğluyla son bir yolculuğa çıkar. Reyhan evdeki boşluğunu komşularıyla dindirmeye çalışırken, yolda oğluyla gerçek bir bağ kuran Abdi, karar değiştirip otun peşine düşer.",
-      "cast": [
-        "Fatih Al",
-        "Esra Kızıldoğan",
-        "Onur Gözeten",
-        "Yeşim Ceylan",
-        "Eylül Ersöz",
-        "Elif İnci",
-        "Ümmü Putgül",
-        "Toprak Cihan Aslan",
-        "Samet Çetinbaş"
-      ],
-      "castPhotos": {
-        "Fatih Al": "https://b6s54eznn8xq.merlincdn.net/Uploads/People/ccab8633-5fd7-444b-b64b-f97ae8a20289.jpg",
-        "Esra Kızıldoğan": "https://b6s54eznn8xq.merlincdn.net/Uploads/People/c821484d-d466-4e6b-afc9-68ebe5fbfa70.jpg",
-        "Onur Gözeten": "https://b6s54eznn8xq.merlincdn.net/Uploads/People/6a7ae60948f54e5abfcff7b85e951e44.jpg",
-        "Yeşim Ceylan": "https://b6s54eznn8xq.merlincdn.net/Uploads/People/db9141eb4a4c485bb4ba6b2b8750f86a.webp",
-        "Eylül Ersöz": "https://b6s54eznn8xq.merlincdn.net/Uploads/People/9325f7fb-62d5-4409-b6b3-b71170f3361f.jpg",
-        "Elif İnci": "https://b6s54eznn8xq.merlincdn.net/Uploads/People/f885de95c8ea4114b307c337d85099b8.webp",
-        "Ümmü Putgül": "https://b6s54eznn8xq.merlincdn.net/Uploads/People/47253151bbc04236ba2132e7a3731f01.jpg"
-      },
-      "director": "Ali Vatansever, Konstantinos Koukoulios",
-      "genre": "Dram",
-      "duration": "PT115M",
-      "ageLimit": "16+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/bir-arada-yalniz-20261117171789841902a992c4552b126f9d63d61f4d4.jpg",
-      "trailer": "https://www.youtube.com/watch?v=PTJ0iPgTm10",
-      "imdbId": "tt36150770",
-      "imdbUrl": "https://www.imdb.com/title/tt36150770/",
-      "imdbRating": "7.7",
-      "imdbYear": 2026,
-      "englishTitle": "LifeLike",
-      "tmdbId": 1563539,
-      "overviewEn": "For the terminally ill Izzet, time is nearly up. Doctors have given up, prayers and rituals offer little help, and his family's future is now in God's hands. So Izzet spends his time in virtual reality, roaming through the astonishing and otherworldly places of the virtual cosmos. He even meets his girlfriend there…",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/dayOlgRrVv4SIPOjyJU5DIBYtPr.jpg",
-      "poster": "https://image.tmdb.org/t/p/w500/87W6nkKtiieBUbmToqIROwaD9nR.jpg",
-      "genreEn": "Drama"
-    },
-    {
-      "title": "Dağa Küsen Tavşan",
-      "days": [
-        "2026-12-12"
-      ],
-      "kind": "theatre",
-      "time": "13:00",
-      "venue": "Moda Sahnesi",
-      "area": "Kadıköy",
-      "price": "776 ₺",
-      "url": "https://biletinial.com/tr-tr/tiyatro/daga-kusen-tavsan/18797703",
-      "availability": "available",
-      "source": "https://biletinial.com/tr-tr/tiyatro/daga-kusen-tavsan",
-      "description": "Dağa Küsen Tavşan Tiyatro Oyunu\n\nTavşan, ormandaki dağa küsmüştür. Birgün, mağarasinda uyuduğu sirada kendisine bir mektup ulaşir. Dağa olan kirginliği nedeniyşe ormandaki diğer canlilar da onunla iletişimi kesme karari almiştir. Bunun üzerine tavşan, dağla yeniden konuşabilmek amaciyla yola çikar. Yolculuğu boyunca çeşitli canlilarla karşilaşir ve dağa ulaşabilmek için onlardan yardim ister.\n\nBu gittiği yerlerde, karşilaştiği canlilari ve türleri iki performansçi bedenleriyle temsil eder. Performansçilar mim, akrobasi ve hikaye anlaticiliği gibi tekniklerden yararlanirlar. Bedenlerini ve ses maskelerini kullanirlar.\n\nTASARLAYAN ve YÖNETEN Yasin Yürekli YÖNETMEN YARDIMCISI Yaren Teke OYNAYANLAR Elif Uçar, Özlem Nişancı MÜZİK Cantuğ Yavuz IŞIK ve SES OPERATÖRÜ Barış Kuş",
-      "genre": "Çocuk Oyunu",
-      "duration": "PT40M",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/daga-kusen-tavsan-20261026144352ffa971d800c0498dbc14ab379d2f08fc.jpg",
-      "cast": [
-        "Elif Uçar",
-        "Özlem Nişancı"
-      ],
-      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/daga-kusen-tavsan"
-    },
-    {
-      "days": [
-        "2026-12-12"
-      ],
-      "title": "Hayalet Şarkısı",
-      "kind": "film",
-      "time": "13:00",
-      "venue": "Kadıköy Sineması",
-      "area": "Kadıköy",
-      "price": "price unavailable",
-      "url": "https://biletinial.com/tr-tr/sinema/hayalet-sarkisi?cinemaBranchId=5603",
-      "availability": "listed",
-      "formats": [
-        "Türkçe Altyazılı"
-      ],
-      "note": "Session times listed; ticket price and seat availability not verified.",
-      "description": "Dünya prömiyerini San Sebastián Film Festivali’nde yapan Fatih Akın’ın yeni filmi Hayalet Şarkısı , ölümün bile ayıramadığı iki genç aşığın sıra dışı hikayesini anlatıyor. Bir mezuniyet partisinde tanışan Farasha ve Faris, ilk görüşte birbirlerine aşık olur; ancak ayrılıkları da bir o kadar hızlı olacaktır. Farasha, sevdiği adamla yeniden bir araya gelebilmek için ölümle yaşam arasındaki sınırları aşmaya çalışırken, ikiliyi 40 gecelik büyülü bir yolculuk beklemektedir.",
-      "cast": [
-        "Mariam Dawoud",
-        "Eren M. Güvercin",
-        "Carlotta von Falkenhayn",
-        "Gabriel Amorin",
-        "Anna Bederke",
-        "David Schütter",
-        "Lama Alhalabi",
-        "Jale Arıkan",
-        "Aya Samra"
-      ],
-      "castPhotos": {
-        "Mariam Dawoud": "https://b6s54eznn8xq.merlincdn.net/Uploads/People/30c41c563e81481592f9654138caf81a.webp",
-        "Eren M. Güvercin": "https://b6s54eznn8xq.merlincdn.net/Uploads/People/24e9df9afaee4de796a9e4f8053d77fe.webp",
-        "Carlotta von Falkenhayn": "https://b6s54eznn8xq.merlincdn.net/Uploads/People/ecacc55d-9417-44e4-90f6-c035221ec352.jpg",
-        "Anna Bederke": "https://b6s54eznn8xq.merlincdn.net/Uploads/People/69db606988664d0da2bdc4944e4533d7.webp",
-        "David Schütter": "https://b6s54eznn8xq.merlincdn.net/Uploads/People/accf71aee8ac4a7aa59e50bd250097d6.webp",
-        "Jale Arıkan": "https://b6s54eznn8xq.merlincdn.net/Uploads/People/0f1f303c-79c2-45cc-9ce1-c2eb3b238709.jpg",
-        "Aya Samra": "https://b6s54eznn8xq.merlincdn.net/Uploads/People/e0d84b65de81461e90bff464e9479606.webp"
-      },
-      "director": "Fatih Akın, Frank Griebe",
-      "genre": "Dram, Romantik",
-      "duration": "PT105M",
-      "ageLimit": "16+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/hayalet-sarkisi-20261117172549595bfd2a77746d1bb300e99ee1d863e.jpg"
-    },
-    {
-      "title": "Burak Onurlu Oyunlu Şarkılar Çocuk Konseri",
-      "days": [
-        "2026-12-12"
-      ],
-      "kind": "theatre",
-      "time": "14:00",
-      "venue": "Kadıköy Barış Manço Kültür Merkezi",
-      "hall": "Kültür Merkezi",
-      "area": "Kadıköy",
-      "price": "900 ₺",
-      "url": "https://biletinial.com/tr-tr/tiyatro/burak-onurlu-oyunlusarkilar-cocukkonseri/18488252",
-      "availability": "available",
-      "source": "https://biletinial.com/tr-tr/tiyatro/burak-onurlu-oyunlusarkilar-cocukkonseri",
-      "description": "Burak Onurlu Oyunlu Şarkılar Çocuk Konseri\n\nBurak Onurlu ile Oyunlu Şarkılar Çocuk konseri; Burak Onurlu şarkıları nın eğitici ve eğlenceli hikayelerini, müzikal oyun ve danslar ile canlandırdıkları, “yetişkin – çocuk” katılımlı interaktif bir çocuk konseridir.\n\nHer şarkının kendine özgü bir hikâyesi vardır. Bu hikâyeler, Orff-Schulwerk yaklaşımı ve drama tekniklerinden yararlanılarak müzikle birlikte canlandırılır. Bazen oturduğunuz yerden ritimlere eşlik eder, bazen de tüm salonun katılımıyla şarkıların hikâyelerini birlikte yaşarsınız.\n\nÇocukların olduğu kadar yetişkinlerin de aktif olarak katılabildiği bu konserde; müzik, hareket, ritim, oyun ve dans bir araya geliyor. Çocuğunuzla birlikte şarkılara eşlik edeceğiniz, oynayacağınız ve keyifli anılar biriktireceğiniz Burak Onurlu Oyunlu Şarkılar konserine davetlisiniz!\n\nEtkinlik Kuralları ve Bilgilendirme\n\n-Etkinliğe çocukların ebeveyn veya yasal vasileri eşliğinde katılması zorunludur. Refakatçisi olmayan çocuklar etkinliğe kabul edilmez.\n\n-Ebeveynler ve çocuklar ayrı ayrı bilete tabidir.\n\n-2 yaş dahil, 2 yaşından büyük her birey bilete tabidir.\n\n-2 yaş hariç, 2 yaşından küçük çocuklar, kucakta oturmak koşuluyla ücretsiz katılabilir.\n\n-2 yaşından küçük çocuğa eşlik edecek yetişkin veya yetişkinlerin bilet alması zorunludur.\n\n-Konserdeki şarkıların oyun ve dans içerikleri ağırlıklı olarak 2–9 yaş aralığındaki çocuklara hitap etmektedir.\n\n-Konserin interaktif yapısı gereği, ebeveynlerin de oyunlara ve danslara çocuklarıyla birlikte eşlik etmeleri öneriliyor.",
-      "cast": [
-        "Burak Onurlu"
-      ],
-      "castPhotos": {
-        "Burak Onurlu": "https://b6s54eznn8xq.merlincdn.net/Uploads/People/2ab972b358574b229481b1c1532d9ba5.jpg"
-      },
-      "genre": "Müzikal",
-      "duration": "PT50M",
-      "ageLimit": "2+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/burak-onurlu-oyunlu-sarkilar-cocuk-konseri-20267139242a3c75d09ce2747ce80b10d0d406507a4.jpg"
-    },
-    {
-      "days": [
-        "2026-12-12"
-      ],
-      "title": "Delilik: Aklın Sınırlarında Sinema",
-      "kind": "film",
-      "time": "14:00",
-      "venue": "Kadıköy Sineması",
-      "area": "Kadıköy",
-      "price": "1.019 ₺",
-      "url": "https://biletinial.com/tr-tr/etkinlik/delilik-aklin-sinirlarinda-sinema?cinemaBranchId=5603",
-      "availability": "available",
-      "description": "DELİLİK: AKLIN SINIRLARINDA SİNEMA\n\nProf. Dr. Cem Atbaşoğlu & Mehmet Sindel\n\nDelilik nedir?\n\nKim, hangi ölçütlerle normalin sınırlarını belirler?\n\nDelilik ile yaratıcılık, özgürlük, şiddet ve iktidar arasında nasıl ilişkiler vardır?\n\nSinema deliliği nasıl temsil eder, nasıl romantikleştirir, nasıl korku nesnesine dönüştürür?\n\nBu buluşmada, sinema tarihinin unutulmaz filmleri ve karakterleri üzerinden aklın, deliliğin ve normalliğin sınırlarını tartışacağız.",
-      "genre": "Söyleşi",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/delilik-aklin-sinirlarinda-sinema-202611241637537481751018ce42ba840e9dcb3bd78f51.jpg"
-    },
-    {
-      "title": "Timecraft Çocuk Tiyatro Oyunu",
-      "days": [
-        "2026-12-12"
-      ],
-      "kind": "theatre",
-      "time": "14:00",
-      "venue": "Kozzy Kozyatağı Kültür Merkezi",
-      "hall": "Gönül Ülkü Gazanfer Özcan Sahnesi",
-      "area": "Kozyatağı/Kadıköy",
-      "price": "665 ₺",
-      "url": "https://biletinial.com/tr-tr/tiyatro/timecraft-cocuk-tiyatro-oyunu/18711984",
-      "availability": "available",
-      "source": "https://biletinial.com/tr-tr/tiyatro/timecraft-cocuk-tiyatro-oyunu",
-      "description": "Can, zamanını tablete kaptırmış bir çocuktur. Ekran başında geçirdiği saatler arttıkça arkadaşlarına ve derslerine yeterince vakit ayıramaz, hatta çok sevdiği futboldan bile uzaklaşmaya başlar. Tam da zamanın nasıl akıp gittiğini fark edemediği bir anda karşısına neşeli ve sihirli Peri çıkar. Peri, eğlenceli ve interaktif oyunlarla Can’ın zamanın değerini, sorumluluk almayı, gerçek arkadaşlığı ve teknolojiyi daha dengeli kullanmayı öğrenmesine yardımcı olur. Can’ın sınıf arkadaşı Arya’nın da katılmasıyla bu serüven; müzik, dans, sihir, eğlence ve bol kahkahayla öğretici bir maceraya dönüşür.\n\nYıllardır farklı uyarlamalarla karşımıza çıkan klasik çocuk oyunlarından farklı olarak Time Craft, bugünün çocuklarını ve günümüzün en önemli sorunlarından birini sahneye taşıyor: Dijital dünyada kaybolmadan zamanı doğru kullanabilmek.\n\nMetninden müziklerine, dekorundan sahne tasarımına kadar tamamen bu oyun için üretilmiş özgün ve yerli bir yapım olan Time Craft; oyuna özel 3 şarkısı, eğlenceli sihir gösterileri, renkli dekorları, interaktif anları, bol kahkahası ve güçlü prodüksiyonuyla çocuklara yalnızca bir tiyatro oyunu değil, kendilerini de içinde bulacakları yepyeni bir sahne deneyimi sunuyor.\n\nTüm unsurlarıyla yerli üretim olan bu oyunda çocuklar eğlenirken, hem onlar hem de ebeveynler salondan aynı soruyla ayrılıyor:\n\nZamanımızı gerçekten nasıl kullanıyoruz?",
-      "cast": [
-        "Cansu Sabancı",
-        "Gözde Duru",
-        "Günay Aydın",
-        "Didem Kuda"
-      ],
-      "castPhotos": {
-        "Cansu Sabancı": "https://b6s54eznn8xq.merlincdn.net/Uploads/People/5ebee1ee69954a11bab7392ea9529912.jpg",
-        "Gözde Duru": "https://b6s54eznn8xq.merlincdn.net/Uploads/People/458654c67517488b968fcad2da68e612.jpg",
-        "Günay Aydın": "https://b6s54eznn8xq.merlincdn.net/Uploads/People/8cfae56be0ad458a889cecb9b4f0a378.jpg",
-        "Didem Kuda": "https://b6s54eznn8xq.merlincdn.net/Uploads/People/0b14062fd7864187943d9911fe107e09.jpg"
-      },
-      "director": "Ahmet Burak Bacınoğlu",
-      "genre": "Çocuk Oyunu, Çocuk Müzikali",
-      "duration": "PT40M",
-      "ageLimit": "4-12",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/timecraft-cocuk-tiyatro-oyunu-202638121034cd828f664f18451c8ee1798628f1cdd4.jpg"
-    },
-    {
-      "title": "3D Hologram Sirki",
-      "days": [
-        "2026-12-12"
-      ],
-      "kind": "theatre",
-      "time": "15:00",
-      "venue": "Kadıköy Eğitim Sahnesi",
-      "area": "Kadıköy",
-      "price": "550 ₺",
-      "url": "https://biletinial.com/tr-tr/tiyatro/3d-hologram-sirki/18811018",
-      "availability": "available",
-      "source": "https://biletinial.com/tr-tr/tiyatro/3d-hologram-sirki",
-      "description": "3D Hologram Sirki\n\nBİR GÖSTERİDEN ÇOK DAHA FAZLASI Yepyeni bir deneyim Dünyada ilk kez sahnelenen 3D HOLOGRAM SİRKİ 3D ile hologram teknolojisini bir araya getirerek hayal gücünüzü sahneye taşıyor\n\nGösteri başlamadan önce dağıtılan özel 3D gözlüklerle sahneden size doğru uzanan balinaları dinozorları filleri maymunları ve daha nicelerini neredeyse dokunabileceğiniz kadar yakından göreceksiniz Olağanüstü bir gerçeklik hissine hazır olun\n\nHayvanlar ait oldukları doğada özgürce yaşamalı Ama merak etmeyin denizlerin devasa canlıları ormanların güçlü dostları ve tarih öncesinin dinozorları hologram teknolojisiyle sahnede yeniden hayat buluyor\n\nAma hepsi bu değil Nefes kesen akrobatlar sihirli anlar jonglörlerin şaşırtıcı performansları dans ve müzikle dolu büyülü bir atmosfer sizleri bekliyor Üstelik geleneksel Hacivat ve Karagöz de teknolojinin büyüsüyle yeniden doğuyor\n\nHer anı sürprizlerle dolu teknolojinin sınırlarını zorlayan bu eşsiz şovu kaçırmayın",
-      "genre": "Çocuk Oyunu, Animasyon, Sirk Gösterisi",
-      "ageLimit": "2-12",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/3d-hologram-sirki-202595211759369f0719102f4d12979794c377897bb4.png"
-    },
-    {
-      "days": [
-        "2026-12-12"
-      ],
-      "title": "Vahşi At Dokuz",
-      "kind": "film",
-      "time": "15:00",
-      "venue": "Caddebostan CKM Sineması",
-      "area": "Kadıköy",
-      "price": "price unavailable",
-      "url": "https://biletinial.com/tr-tr/sinema/vahsi-at-dokuz?cinemaBranchId=8773",
-      "availability": "listed",
-      "formats": [
-        "Türkçe Altyazılı"
-      ],
-      "note": "Session times listed; ticket price and seat availability not verified.",
-      "description": "1973 Şili darbesinden kısa bir süre önce, CIA ajanları Chris ve Lee, büro şefleri MJ tarafından Santiago'dan Paskalya Adası'na gönderilirler. Adanın ikonik heykelleri arasında, uzun süredir ortak olan ikili karanlık geçmişleriyle ve mevcut komplolarla boğuşurken, Chris'in asi iki öğrenciyle kurduğu yeni bağ, herkesin bu uzak cennete yaptığı yolculuğu alt üst etme tehdidi oluşturur.",
-      "cast": [
-        "John Malkovich",
-        "Sam Rockwell",
-        "Steve Buscemi",
-        "Mariana di Girolamo",
-        "Ailín Salas",
-        "Tom Waits",
-        "Parker Posey",
-        "Paola Giannini",
-        "Samuel Wayt"
-      ],
-      "castPhotos": {
-        "John Malkovich": "https://b6s54eznn8xq.merlincdn.net/Uploads/People/87b03e68-972f-4228-a843-500de6d26299.jpg",
-        "Sam Rockwell": "https://b6s54eznn8xq.merlincdn.net/Uploads/People/9ddc0469-8596-491d-b0c6-7e163c0c1107.jpg",
-        "Steve Buscemi": "https://b6s54eznn8xq.merlincdn.net/Uploads/People/ff79f5c4-0c99-46fb-87a1-435c253ec0e1.jpg",
-        "Mariana di Girolamo": "https://b6s54eznn8xq.merlincdn.net/Uploads/People/f7e3ad24a0be4c95942f6621cb20aa0c.webp",
-        "Ailín Salas": "https://b6s54eznn8xq.merlincdn.net/Uploads/People/5649dcfcb7724a6599e5fec1bd7ca0c2.webp",
-        "Tom Waits": "https://b6s54eznn8xq.merlincdn.net/Uploads/People/5c627444-1b28-4535-be27-6c77326f1b5b.jpg",
-        "Parker Posey": "https://b6s54eznn8xq.merlincdn.net/Uploads/People/86d852b4-d0a3-4707-ba14-413f7daf18ac.jpg",
-        "Paola Giannini": "https://b6s54eznn8xq.merlincdn.net/Uploads/People/5fbd838d8df9457aaaa48c60dda06405.webp"
-      },
-      "director": "Martin McDonagh",
-      "genre": "Dram, Gerilim, Suç, Komedi",
-      "duration": "PT118M",
-      "ageLimit": "16+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/vahsi-at-dokuz-20261027168172e3415de25694f498e0f44c5d99c8f05.png",
-      "trailer": "https://www.youtube.com/watch?v=kqxuamKxRTo",
-      "imdbId": "tt15799564",
-      "imdbUrl": "https://www.imdb.com/title/tt15799564/",
-      "imdbYear": 2026,
-      "originalTitle": "Wild Horse Nine",
-      "tmdbId": 891621,
-      "overviewEn": "Shortly before the 1973 Chilean coup, CIA agents Chris and Lee are dispatched from Santiago to Easter Island by their bureau chief, MJ. Amongst the Island's iconic statues, and as the longtime partners wrestle with their dark pasts and present conspiracies, Chris's newfound bond with a pair of rebellious students threatens to send everyone’s trip to this remote paradise sideways.",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/3uLA0ujne91bkzFStZICCYeqhnt.jpg",
-      "poster": "https://image.tmdb.org/t/p/w500/5gnVAApwKf2bExVDvx07PRgpqUp.jpg",
-      "genreEn": "Comedy, Crime, Thriller"
-    },
-    {
-      "days": [
-        "2026-12-12"
-      ],
-      "title": "2 Aile Arasında",
-      "kind": "film",
-      "time": "15:00, 18:00, 21:00, 23:00",
-      "times": [
-        "15:00",
-        "18:00",
-        "21:00",
-        "23:00"
-      ],
-      "venue": "Kadıköy Sineması",
-      "area": "Kadıköy",
-      "price": "price unavailable",
-      "url": "https://biletinial.com/tr-tr/sinema/2-aile-arasinda?cinemaBranchId=5603",
-      "availability": "listed",
-      "formats": [
-        "Türkçe"
-      ],
-      "note": "Session times listed; ticket price and seat availability not verified.",
-      "description": "Türkiye’nin en sevilen komedi filmlerinden Aile Arasında, merakla beklenen devam filmi '2 Aile Arasında’ ile beyaz perdeye dönüyor. 5,3 milyonu aşan seyirci sayısıyla gişede büyük bir fenomene dönüşen ilk film Aile Arasında, Türkiye sinema tarihinin en başarılı yapımları arasındaki yerini almıştı.\n\nGülse Birsel’in kaleme aldığı, Ozan Açıktan’ın yönettiği devam filmi, izleyicinin çok sevdiği oyuncu kadrosunu yeniden bir araya getiriyor. Aile bağlarını, aşkı, kahkahayı ve bolca kaosu kendine özgü mizahıyla harmanlayan 2 Aile Arasında bu kez çok daha büyük ve iddialı bir macerayla devam ediyor.\n\nHerkesin özlediği aile yeniden bir arada. Ve bu kez ortalık her zamankinden daha fazla karışacak.",
-      "cast": [
-        "Engin Günaydın",
-        "Demet Evgar",
-        "Erdal Özyağcılar",
-        "Devrim Yakut",
-        "Ayta Sözeri",
-        "Fatih Artman",
-        "Gülse Birsel",
-        "Derya Karadaş",
-        "Şevket Çoruh",
-        "Devin Özgür Çınar",
-        "Deniz Hamzaoğlu",
-        "Su Kutlu",
-        "Erdal Cindoruk",
-        "Ünal Yeter",
-        "Kadir Çermik"
-      ],
-      "castPhotos": {
-        "Engin Günaydın": "https://b6s54eznn8xq.merlincdn.net/Uploads/People/befaf75e-7831-4136-afb9-7387b4bfa7d3.jpg",
-        "Demet Evgar": "https://b6s54eznn8xq.merlincdn.net/Uploads/People/612d71a0-8ab0-4c14-bddc-c6c57a8ef699.jpg",
-        "Erdal Özyağcılar": "https://b6s54eznn8xq.merlincdn.net/Uploads/People/b5359a81-e91f-44cf-adea-674ca6239292.jpg",
-        "Devrim Yakut": "https://b6s54eznn8xq.merlincdn.net/Uploads/People/723d2cf6-6d7a-47b8-8b00-4aedc079fa52.jpg",
-        "Ayta Sözeri": "https://b6s54eznn8xq.merlincdn.net/Uploads/People/c1241055bfaf45bc9fafccfabd41baa3.jpg",
-        "Fatih Artman": "https://b6s54eznn8xq.merlincdn.net/Uploads/People/ad149508-12bb-457d-b0a8-9bced6528a42.jpg",
-        "Gülse Birsel": "https://b6s54eznn8xq.merlincdn.net/Uploads/People/558df2462a204a6ea28740396bbc44f5.webp",
-        "Derya Karadaş": "https://b6s54eznn8xq.merlincdn.net/Uploads/People/ec466417-64f0-4088-a09f-a58fa411b015.jpg",
-        "Şevket Çoruh": "https://b6s54eznn8xq.merlincdn.net/Uploads/People/ad8c042276c9463e9c8722ad29596ff3.jpg",
-        "Deniz Hamzaoğlu": "https://b6s54eznn8xq.merlincdn.net/Uploads/People/02946b00-8f33-4916-b87a-8f9871cf4545.jpg",
-        "Su Kutlu": "https://b6s54eznn8xq.merlincdn.net/Uploads/People/1eb7a11e-b7fc-4405-858b-06b4eaa37e8e.jpg",
-        "Erdal Cindoruk": "https://b6s54eznn8xq.merlincdn.net/Uploads/People/ee8017c9-f36c-4f04-b7de-67d6ad6a9b49.jpg",
-        "Ünal Yeter": "https://b6s54eznn8xq.merlincdn.net/Uploads/People/6571e892-d91d-4e8e-bc0a-d57eb7149f3b.jpg",
-        "Kadir Çermik": "https://b6s54eznn8xq.merlincdn.net/Uploads/People/2636fc7a-babe-4fee-88be-5ff934df1b2c.jpg"
-      },
-      "director": "Ozan Açıktan, Yon Thomas",
-      "genre": "Komedi",
-      "duration": "PT137M",
-      "ageLimit": "10+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/2-aile-arasinda-202610161726187e5f15a5c9c342a88dc05da3bf2bb585.png",
-      "imdbId": "tt43350807",
-      "imdbUrl": "https://www.imdb.com/title/tt43350807/",
-      "imdbYear": 2026,
-      "englishTitle": "Between 2 Families",
-      "tmdbId": 1301248,
-      "overviewEn": "Two families who first crossed paths amid the chaos of a wedding years ago find themselves caught up in chaos once again.",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/5WKLqciaXe14emAGZR8WESRQIr7.jpg",
-      "poster": "https://image.tmdb.org/t/p/w500/yxN4HqPSZxXcThktZNHd7zdInuM.jpg",
-      "genreEn": "Comedy"
-    },
-    {
-      "days": [
-        "2026-12-12"
-      ],
-      "title": "Seni İstiyorum",
-      "kind": "film",
-      "time": "15:00, 19:15",
-      "times": [
-        "15:00",
-        "19:15"
-      ],
-      "venue": "Caddebostan CKM Sineması",
-      "area": "Kadıköy",
-      "price": "price unavailable",
-      "url": "https://biletinial.com/tr-tr/sinema/i-want-your-sex?cinemaBranchId=8773",
-      "availability": "listed",
-      "formats": [
-        "Türkçe Altyazılı"
-      ],
-      "note": "Session times listed; ticket price and seat availability not verified.",
-      "description": "Temiz yüzlü bir genç olan Elliot ünlü, ikonik ve provokatif sanatçı Erika Tracy’nin yanında işe başladığında hayalleri gerçek olur. Erika, Elliot’ı sanat hayatında bir ilham perisi gibi kullanmaya başlar. Ancak çok geçmeden Elliot kendisini boyunu aşan bir maceranın içinde bulur. Erika’nın sunduğu dünyada tutku, güç ve ihanetin yanı sıra cinayet de vardır.",
-      "cast": [
-        "Olivia Wilde",
-        "Cooper Hoffman",
-        "Mason Gooding",
-        "Chase Sui Wonders",
-        "Daveed Diggs",
-        "Charli XCX",
-        "Johnny Knoxville",
-        "Margaret Cho",
-        "Roxane Mesquida"
-      ],
-      "castPhotos": {
-        "Olivia Wilde": "https://b6s54eznn8xq.merlincdn.net/Uploads/People/078c9884-7267-4d80-a80b-3afa093d93cb.jpg",
-        "Cooper Hoffman": "https://b6s54eznn8xq.merlincdn.net/Uploads/People/94f98c8c-3b2b-45f8-9c3f-13f984707789.jpg",
-        "Mason Gooding": "https://b6s54eznn8xq.merlincdn.net/Uploads/People/8387133b-8dce-40b5-b90f-3219dd8556e2.jpg",
-        "Chase Sui Wonders": "https://b6s54eznn8xq.merlincdn.net/Uploads/People/1fa75f29-0bbc-48af-9b88-2afdb56a64bc.jpg",
-        "Daveed Diggs": "https://b6s54eznn8xq.merlincdn.net/Uploads/People/b65c50444bd74db580987308a2d08077.webp",
-        "Charli XCX": "https://b6s54eznn8xq.merlincdn.net/Uploads/People/bc72f10f-6b85-4a52-9361-e396fddd9aa4.jpg",
-        "Johnny Knoxville": "https://b6s54eznn8xq.merlincdn.net/Uploads/People/60508a15-b03b-4036-8d0f-b0b975ce3a83.jpg",
-        "Margaret Cho": "https://b6s54eznn8xq.merlincdn.net/Uploads/People/a333bfa4-e03c-4d32-8a02-cde9f0421cb2.jpg",
-        "Roxane Mesquida": "https://b6s54eznn8xq.merlincdn.net/Uploads/People/7e9b9390e74e47ca8620b32c11d47356.webp"
-      },
-      "director": "Gregg Araki",
-      "genre": "Dram, Romantik, Komedi",
-      "duration": "PT90M",
-      "ageLimit": "18+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/seni-istiyorum-202611915854ecf28f8ecfd64a168851a9b240125824.png",
-      "trailer": "https://www.youtube.com/watch?v=q5oWCPS3akw",
-      "imdbId": "tt32332915",
-      "imdbUrl": "https://www.imdb.com/title/tt32332915/",
-      "imdbRating": "5.8",
-      "imdbYear": 2026,
-      "originalTitle": "I Want Your Sex",
-      "tmdbId": 1288059,
-      "overviewEn": "When a naive young man becomes the sexual muse for a renowned and provocative artist, his dream job quickly turns dangerous as he is drawn into an obsessive world of power, betrayal, and murder.",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/34z9eBtEBv6QoroLuUA55cU3e8Q.jpg",
-      "poster": "https://image.tmdb.org/t/p/w500/ba43MPAO0dsTQExfnNtLds9M5F3.jpg",
-      "genreEn": "Comedy, Thriller, Mystery"
-    },
-    {
-      "days": [
-        "2026-12-12"
-      ],
-      "title": "Ben, Rocky",
-      "kind": "film",
-      "time": "17:15",
-      "venue": "Caddebostan CKM Sineması",
-      "area": "Kadıköy",
-      "price": "price unavailable",
-      "url": "https://biletinial.com/tr-tr/sinema/ben-rocky?cinemaBranchId=8773",
-      "availability": "listed",
-      "formats": [
-        "Türkçe Altyazılı"
-      ],
-      "note": "Session times listed; ticket price and seat availability not verified.",
-      "description": "Oyunculuk sektöründe var olma mücadelesi veren ve fiziksel özellikleri nedeniyle başrol için uygun görülmeyen Sylvester Stallone, kendi kariyerini şekillendirmek amacıyla kısa sürede bir senaryo yazar. Yapımcılar senaryoyu beğenmesine rağmen başrolde farklı tanınmış oyuncuları oynatmak ister ve projeyi devretmesi için Stallone'a yüksek para teklifleri sunar. Stallone, bu teklifleri reddederek kendi yazdığı karakteri canlandırmakta ısrar eder ve aktörlük kariyerini başlatma yönünde adım atar.",
-      "cast": [
-        "Anthony Ippolito",
-        "AnnaSophia Robb",
-        "Stephan James",
-        "Matt Dillon",
-        "P.J. Byrne",
-        "Jay Duplass",
-        "Kiki Seto",
-        "Toby Kebbell",
-        "Tracy Letts"
-      ],
-      "castPhotos": {
-        "Anthony Ippolito": "https://b6s54eznn8xq.merlincdn.net/Uploads/People/d46a04a06b7c4380a69d25824f8d2b6b.webp",
-        "AnnaSophia Robb": "https://b6s54eznn8xq.merlincdn.net/Uploads/People/92050e17ae5746e1aae3abda0e2ff058.webp",
-        "Stephan James": "https://b6s54eznn8xq.merlincdn.net/Uploads/People/2d20cc194f61418aa51734f5c83b4701.webp",
-        "Matt Dillon": "https://b6s54eznn8xq.merlincdn.net/Uploads/People/77fdc8c2-e416-418d-896b-eb4bc716c748.jpg",
-        "P.J. Byrne": "https://b6s54eznn8xq.merlincdn.net/Uploads/People/b69de1fa-27e0-4851-a347-35b1177f1fe0.jpg",
-        "Jay Duplass": "https://b6s54eznn8xq.merlincdn.net/Uploads/People/41beca5b511a4932b925b7eb12f4789c.webp",
-        "Kiki Seto": "https://b6s54eznn8xq.merlincdn.net/Uploads/People/964ff8a87685405f916582a7a1358173.webp",
-        "Toby Kebbell": "https://b6s54eznn8xq.merlincdn.net/Uploads/People/1a7ca8e6-68d2-4cdc-8fc9-d88aa01ca6d1.jpg",
-        "Tracy Letts": "https://b6s54eznn8xq.merlincdn.net/Uploads/People/187b8742-9966-4d08-9965-261df174930e.jpg"
-      },
-      "director": "Peter Farrelly",
-      "genre": "Dram, Macera, Biyografi",
-      "duration": "PT128M",
-      "ageLimit": "13+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/ben-rocky-20261191116216fd6e5db97684b6bae36b2290e1c5012.png",
-      "trailer": "https://www.youtube.com/watch?v=jq5oCjhQtIc",
-      "imdbId": "tt11995650",
-      "imdbUrl": "https://www.imdb.com/title/tt11995650/",
-      "imdbYear": 2026,
-      "originalTitle": "I Play Rocky",
-      "tmdbId": 1286656,
-      "overviewEn": "The electrifying true story about an unknown actor with an unshakable belief that he wasn't just meant to write Rocky—he was meant to be Rocky Balboa. Told \"no\" at every turn, Sylvester Stallone bets everything on himself, holding the line on playing the lead against seemingly impossible odds.",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/1lnnjBCRLZzKRhQipK5zm61YkPe.jpg",
-      "poster": "https://image.tmdb.org/t/p/w500/sPID7NqwpNdSAEMhazCvidxxeNo.jpg",
-      "genreEn": "Drama, History"
-    },
-    {
-      "days": [
-        "2026-12-12"
-      ],
-      "title": "Dekalog",
-      "kind": "film",
-      "time": "18:00, 20:30",
-      "times": [
-        "18:00",
-        "20:30"
-      ],
-      "venue": "Kadıköy Sineması",
-      "area": "Kadıköy",
-      "price": "314,99 ₺",
-      "url": "https://biletinial.com/tr-tr/etkinlik/dekalog?cinemaBranchId=5603",
-      "availability": "available",
-      "description": "“Bazen en büyük günah, doğru olduğundan emin olmaktır.”\n\nKrzysztof Kieślowski’nin ölümsüz eseri “Dekalog” bir Othon sunumuyla beyaz perdede!\n\nKrzysztof Kieślowski’nin sinema tarihinin en etkileyici yapıtları arasında yer alan Dekalog, bir apartmanın pencerelerinden süzülen ışıkta, yarım kalmış bir cümlede, geri alınamayacak bir kararda insan ruhunun karanlık odalarını aralıyor.\n\nOn Emir’den hareketle on ayrı hikâye anlatan bu eşsiz dizi; sevmenin, inanmanın, arzulamanın ve kaybetmenin sınırlarında dolaşırken insanın kendi vicdanıyla baş başa kaldığı o görünmez anlara bakıyor.\n\nDekalog, Tanrı’nın sessizliğiyle insanın iç sesi arasındaki mesafede, yaşamın en eski sorularını yeniden soruyor. Çünkü bazen bir hayatı değiştirmek için tek bir an, bir insanı anlamak için ise bütün bir ömür yetmiyor.\n\nPolonya Cumhuriyeti İstanbul Başkonsolosluğu’nun katkılarıyla.",
-      "genre": "Film Gösterimi",
-      "duration": "PT110M",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/dekalog-78-202610231017274b4a3a32f1c74befb89e00d4aaa69a26.png"
-    },
-    {
-      "title": "Kadıköy Komedi Gecesi",
-      "days": [
-        "2026-12-12"
-      ],
-      "kind": "stand-up",
-      "time": "19:00",
-      "venue": "Corner Kadıköy",
-      "area": "Kadıköy",
-      "price": "250 ₺",
-      "url": "https://biletinial.com/tr-tr/tiyatro/kadikoy-komedi-gecesi/18835080",
-      "availability": "available",
-      "source": "https://biletinial.com/tr-tr/tiyatro/kadikoy-komedi-gecesi",
-      "description": "Kadıköy Komedi Gecesi\n\nKadıköy’de kahkahaya doymaya hazır mısınız? Kadıköy’ün yeni stand up sahnesi açıldı! Birbirinden eğlenceli komedyenlerle gülmekten gözlerinizden yaş gelsin istiyorsanız, Corner Kadıköy’de buluşalım!",
-      "genre": "Stand up",
-      "duration": "PT120M",
-      "ageLimit": "18+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/kadikoy-komedi-gecesi-20268493139107fd5e202fc4a149953ead5cb5e2b09.jpg"
-    },
-    {
-      "title": "Özlem Kosif - Hayatım Yanlış Anlama",
-      "days": [
-        "2026-12-12"
-      ],
-      "kind": "stand-up",
-      "time": "20:00",
-      "venue": "Kadıköy Eğitim Sahnesi",
-      "area": "Kadıköy",
-      "price": "750 ₺",
-      "url": "https://biletinial.com/tr-tr/tiyatro/ozlem-kosif-hayatim-yanlis-anlama/18874318",
-      "availability": "available",
-      "source": "https://biletinial.com/tr-tr/tiyatro/ozlem-kosif-hayatim-yanlis-anlama",
-      "description": "Özlem Kosif - Hayatım Yanlış Anlama Stand Up (Tek Kişilik Gösteri)\n\nÖzlem Kosif, sahnedeki muazzam enerjisi ve samimi anlatımıyla hayatın içinden yaşanmış hikayeleri, çarpıcı gözlemleri ve eğlenceli anekdotlarıyla sizlere unutulmaz bir akşam yaşatacak. Mizahı, doğrudan ve içten üslubu ile birleşerek, gerçek hayattan kesitleri birer komedi şölenine dönüştürüyor.",
-      "cast": [
-        "Özlem Kosif"
-      ],
-      "castPhotos": {
-        "Özlem Kosif": "https://b6s54eznn8xq.merlincdn.net/Uploads/People/321b90b4571f4272a399805597efd630.jpg"
-      },
-      "genre": "Stand up",
-      "duration": "PT110M",
-      "ageLimit": "13+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/ozlem-kosif-hayatim-yanlis-anlama-2026108171847705b0c4372b848b6be9fc2e5f69c4c85.jpg"
-    },
-    {
-      "title": "Zambomba Flamenca",
-      "days": [
-        "2026-12-12"
-      ],
-      "kind": "theatre",
-      "time": "20:00",
-      "venue": "Caddebostan Kültür Merkezi",
-      "hall": "Büyük Salon",
-      "area": "Kadıköy",
-      "price": "950 ₺",
-      "url": "https://biletinial.com/tr-tr/tiyatro/zambomba-flamenca/18722853",
-      "availability": "available",
-      "source": "https://biletinial.com/tr-tr/tiyatro/zambomba-flamenca",
-      "description": "Zambomba Flamenca Dans Gösterisi\n\nEndülüs’ün Yeni Yıl Coşkusu İstanbul’da! İspanya’nın kalbinden, Jerez de la Frontera’dan İstanbul’a uzanan büyüleyici bir Flamenko gecesi!\n\nFlamenkonun doğduğu topraklardan, Endülüs ’ün müzik ve dansla yaşayan sokaklarından yükselen Zambomba Flamenca , İspanya’nın köklü yıl sonu kutlama geleneğini İstanbul’a taşıyor.\n\nÖzellikle Flamenkonun önemli merkezlerinden Jerez de la Frontera ile özdeşleşen Zambomba, Endülüs’te ailelerin, dostların ve sanatçıların bir araya gelerek şarkılar söylediği, ritim tuttuğu ve dans ettiği geleneksel bir kutlama. Flamenkonun derin duygusunu, İspanyol müziğinin sıcaklığını ve birlikte kutlamanın neşesini buluşturan bu gelenek, Endülüs kültürünün en canlı ifadelerinden biri.\n\nViaje Cultura tarafından İstanbul'a taşınan bu özel gecede, İspanyol flamenko sanatçıları Patricia Ibáñez Romero (dans), Luis Amador (gitar) ve Sebastián Sánchez (cante), Jerez'in müzikal mirasından ilham alan bir performansla sahnede buluşuyor.\n\nFlamenkonun güçlü ritimleri, gitarın büyüleyici melodileri, Endülüs şarkılarının içtenliği ve dansın etkileyici anlatımı, izleyicileri İspanya’nın güneyine doğru unutulmaz bir yolculuğa davet ediyor.\n\nZambomba Flamenca , yalnızca bir flamenko gösterisi değil; Endülüs’ün coşkusunu, Jerez’in müzik geleneğini ve İspanya’nın kutlama ruhunu İstanbul’da yaşama fırsatı.\n\n12 Aralık 2026 Cumartesi akşamı saat 20.00’de Caddebostan Kültür Merkezi’nde ,İspanya’nın sıcaklığını ve Endülüs’ün eşsiz flamenko atmosferini birlikte yaşamaya davetlisiniz.\n\nDans: Patricia Ibáñez Romero\n\nGitar: Luis Amador\n\nCante: Sebastián Sánchez\n\nOrganizasyon: Viaje Cultura",
-      "genre": "Dans Gösterisi",
-      "duration": "PT75M",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/zambomba-flamenca-2026109172880fcc41b5fdd543c6b63f94b5289d0106.jpg"
-    },
-    {
-      "title": "Evlilikte Ufak Tefek Cinayetler",
-      "days": [
-        "2026-12-12"
-      ],
-      "kind": "theatre",
-      "time": "20:30",
-      "venue": "Kozzy Kozyatağı Kültür Merkezi",
-      "hall": "Gönül Ülkü Gazanfer Özcan Sahnesi",
-      "area": "Kozyatağı/Kadıköy",
-      "price": "1.400 ₺",
-      "url": "https://biletinial.com/tr-tr/tiyatro/evlilikte-ufak-tefek-cinayetler-aysa/18843707",
-      "availability": "available",
-      "source": "https://biletinial.com/tr-tr/tiyatro/evlilikte-ufak-tefek-cinayetler-aysa",
-      "description": "Evlilikte Ufak Tefek Cinayetler Tiyatro Oyunu\n\nTek perde\n\nEvlilikte Ufak Tefek Cinayetler, Dolunay Soysert ve Bülent İnal’ın çarpıcı performanslarıyla, sırların, yalanların ve tehlikeli oyunların gölgesinde evlilik kurumunun çatışmalarla örülü yüzünü sahneye taşıyor.\n\nEric-Emmanuel Schmitt’in oyunu, Ersin Umut Güler’in rejisiyle, bir çiftin geçmişi ve gerçekleri arasında soluksuz bir hesaplaşmaya dönüşüyor. Estetik soyutlamalardan ve çağdaş sanat pratiklerinden ilham alan sahneleme bilinçdışının kaygan zemini üzerinde evliliği bir ritüel, bir labirent ve eksik parçalarını arayan bir deneyime dönüştürüyor. Gerçek ile temsil arasındaki sınırların kaybolduğu bu oyun, seyirciyi yalnızca bir tanık olmaya değil, bu arayışın parçası olmaya davet ediyor.",
-      "director": "Ersin Umut Güler",
-      "cast": [
-        "Dolunay Soysert",
-        "Bülent İnal"
-      ],
-      "castPhotos": {
-        "Dolunay Soysert": "https://b6s54eznn8xq.merlincdn.net/Uploads/People/fbe30c37a06b40559dde4c24b67a02f3.jpg",
-        "Bülent İnal": "https://b6s54eznn8xq.merlincdn.net/Uploads/People/fac7466a8932431eb4d41add7fe38853.jpg"
-      },
-      "genre": "Trajedi, Dram",
-      "duration": "PT80M",
-      "ageLimit": "12+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/evlilikte-ufak-tefek-cinayetler-aysa-202582815335bb8692fb95974464b9f68e0095f62f9e.jpg",
-      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/evlilikte-ufak-tefek-cinayetler-3",
-      "tiyatrolarRating": 7.3,
-      "tiyatrolarVotes": 46
-    },
-    {
-      "title": "Geceyarısı Hayaleti",
-      "days": [
-        "2026-12-12"
-      ],
-      "kind": "theatre",
-      "time": "20:30",
-      "venue": "Tiyatro Akla Kara",
-      "hall": "Kadıköy Sahnesi",
-      "area": "Kadıköy",
-      "price": "1.096 ₺",
-      "url": "https://biletinial.com/tr-tr/tiyatro/geceyarisi-hayaleti/18957381",
-      "availability": "available",
-      "source": "https://biletinial.com/tr-tr/tiyatro/geceyarisi-hayaleti",
-      "description": "Geceyarısı Hayaleti Tiyatro Oyunu\n\nSaat geceyarısını vurduğunda, sıradan bir evin kapıları bilinmeyene açılıyor…\n\n“Geceyarısı Hayaleti” seyirciyi karanlık bir paranormal hikayenin içine sürükleyen gerilim dolu bir tiyatro deneyimi.\n\nTamy ve Fray yeni taşındıkları evde açıklanamayan olaylarla yüzleşirken, Marble ve Frii’nin yemeğe gelmesiyle, dört kişi korkunun sadece gölgelerde değil, kendi geçmişlerinde de saklı olduğunu keşfeder.\n\nBilime olan takıntısıyla her şeyi mantıkla açıklamaya çalışan Fray, artan doğaüstü olaylar karşısında cevapsız kalırken, Tamy evde duyduğu esrarengiz seslerin peşinden giderek inancını sorgular. Marble ve Frii ise geçmişlerinde yaşadıkları doğaüstü deneyimlerin, bu evdeki yansımalarıyla yüz yüze gelirler.\n\nSaatler ilerleyip geceyarısına yaklaşırken, sahnede gerçekleşen paranormal olaylar seyirciyi yoğun ve sarsıcı bir deneyimin içine çekecek.\n\nKorku, gizem ve gerilimi bir araya getiren bu oyun, her sahnede kalp atışlarını hızlandıran bir deneyim sunuyor. Gerçek ile doğaüstü arasındaki sınırın silindiği bu hikayede; Her an yeni bir yüzleşme.\n\nKaranlığın çağrısına kulak ver, yerini ayırtmadan önce cesaretini topla.",
-      "director": "Savaş Özdural",
-      "cast": [
-        "Savaş Özdural",
-        "Ilgın Angın",
-        "Goncagül Sunar",
-        "Özgür Özdural",
-        "Kerem Tataroğlu"
-      ],
-      "castPhotos": {
-        "Savaş Özdural": "https://b6s54eznn8xq.merlincdn.net/Uploads/People/c9893ca5-886d-4302-a673-9ebca39088b2.jpg",
-        "Ilgın Angın": "https://b6s54eznn8xq.merlincdn.net/Uploads/People/4c44ea60-9675-4bea-a765-7ce8fba95402.jpg",
-        "Goncagül Sunar": "https://b6s54eznn8xq.merlincdn.net/Uploads/People/613488d3-a048-40ca-ac27-4aba27c8c79d.jpg",
-        "Özgür Özdural": "https://b6s54eznn8xq.merlincdn.net/Uploads/People/5f7f0171-1aa5-411d-8209-9aa9f2e07d88.jpg"
-      },
-      "genre": "Gerilim",
-      "ageLimit": "13+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/geceyarisi-hayaleti-20261027225546c292a119b48485d8f6084ff47e622c3.jpg",
-      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/geceyarisi-hayaleti"
-    },
-    {
-      "title": "Hype Pro vs Freak Impro: Tarafını Seç",
-      "days": [
-        "2026-12-12"
-      ],
-      "kind": "theatre",
-      "time": "20:30",
-      "venue": "Ka Sahne Kadıköy",
-      "area": "Kadıköy",
-      "price": "448 ₺",
-      "url": "https://biletinial.com/tr-tr/tiyatro/hype-pro-vs-freak-impro-tarafini-sec/18984998",
-      "availability": "available",
-      "source": "https://biletinial.com/tr-tr/tiyatro/hype-pro-vs-freak-impro-tarafini-sec",
-      "description": "Hype Impro atölyeleri kapışıyor! Bir yanda Hype Pro, diğer yanda Hype Impro atölyelerinden çıkan Freak Impro var. Senaryo da prova da yok. Sahneler seyircinin önerileriyle o an kuruluyor, kazananı da salondakiler seçiyor.\n\nNasıl oynanıyor?\n\n• 5'e 4 başlangıç: Freak Impro sahneye bir kişi eksik çıkıyor. • 1. tur: Her ekip kendi seçtiği iki oyunla yarışıyor. Her eşleşmenin kazananını seyirci belirliyor. • Transfer arası: Turu kazanan ekip, rakibinden bir oyuncuyu kendi takımına alıyor. • 2. tur: Yeni kadrolarla, iki ekibin birlikte seçtiği oyunlar oynanıyor.\n\nKim kime geçecek, skor nasıl dönecek? Bunu kimse bilmiyor. Sen bile.\n\nBiletini al, tarafını seç.",
-      "genre": "Doğaçlama",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/hype-pro-vs-freak-impro-tarafini-sec-2026113012151307091d0f81344a418e8d02dfd9adc01a.jpg"
-    },
-    {
-      "title": "Kaydırmalı Aşklar",
-      "days": [
-        "2026-12-12"
-      ],
-      "kind": "theatre",
-      "time": "20:30",
-      "venue": "Kadıköy Barış Manço Kültür Merkezi",
-      "hall": "Kültür Merkezi",
-      "area": "Kadıköy",
-      "price": "784 ₺",
-      "url": "https://biletinial.com/tr-tr/tiyatro/kaydirmali-asklar/18930536",
-      "availability": "available",
-      "source": "https://biletinial.com/tr-tr/tiyatro/kaydirmali-asklar",
-      "description": "Kaydırmalı Aşklar Tiyatro Oyunu\n\n\"Bir toplumu analiz etmek istiyorsan önce ikili ilişkilere bakacaksın\"\n\nBir residence da yaşayan dört bekar kız kardeşin komedi dolu aşk maceraları. Yıllarca Londra'da yaşamış, ülkeye dönüp, erken emekli olmuş, boşanmış ablalarının yanında kalan, biri psikolog biri haber spikeri ve diğeri de influencer güzellik uzmanı olan üç bekar kız kardeş, reel aşk hayatlarında aradıklarını bulamazlar. Değer görmek, sevmek, sevilmek ve eski sevgililerini unutmak ihtiyacı ile bir flört uygulaması indirirler ve birbirini kovalayan bir dizi komik olaylar içerisinde kendilerini bulurlar. Flört uygulamasıyla kaydır-geç hayatlara yelken açtıkları bu evrede, eve gelen bir kurye dört kız kardeşin de hayatının tam merkezine oturuverir, komik ve absürt bir şekilde hayatını alt üst eder.",
-      "director": "Tülin Boz",
-      "genre": "Komedi",
-      "duration": "PT75M",
-      "ageLimit": "16+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/kaydirmali-asklar-20264241546508b3c8c9a237b4ee887a25bc1001aec41.jpg",
-      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/kaydirmali-asklar"
-    },
-    {
-      "title": "Kadıköy Komedi Gecesi",
-      "days": [
-        "2026-12-12"
-      ],
-      "kind": "stand-up",
-      "time": "20:45",
-      "venue": "Corner Kadıköy",
-      "area": "Kadıköy",
-      "price": "300 ₺",
-      "url": "https://biletinial.com/tr-tr/tiyatro/kadikoy-komedi-gecesi/18461078",
-      "availability": "available",
-      "source": "https://biletinial.com/tr-tr/tiyatro/kadikoy-komedi-gecesi",
-      "description": "Kadıköy Komedi Gecesi\n\nKadıköy’de kahkahaya doymaya hazır mısınız? Kadıköy’ün yeni stand up sahnesi açıldı! Birbirinden eğlenceli komedyenlerle gülmekten gözlerinizden yaş gelsin istiyorsanız, Corner Kadıköy’de buluşalım!",
-      "genre": "Stand up",
-      "duration": "PT120M",
-      "ageLimit": "18+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/kadikoy-komedi-gecesi-20268493139107fd5e202fc4a149953ead5cb5e2b09.jpg"
-    },
-    {
-      "title": "Stand up Bekarlar Gecesi",
-      "days": [
-        "2026-12-12"
-      ],
-      "kind": "stand-up",
-      "time": "22:45",
-      "venue": "Corner Kadıköy",
-      "area": "Kadıköy",
-      "price": "250 ₺",
-      "url": "https://biletinial.com/tr-tr/tiyatro/stand-up-bekarlar-gecesi/18460933",
-      "availability": "available",
-      "source": "https://biletinial.com/tr-tr/tiyatro/stand-up-bekarlar-gecesi",
-      "description": "Stand up Bekarlar Gecesi Etkinliği\n\nCorner Kadıköy’de stand up geceleri bitmiyor! Her Cumartesi 22:00’da Stand up Bekarlar Gecesi’nde eğlenceye doyacağız. Sen de hemen bu etkinlikte yerini al!",
-      "genre": "Stand up",
-      "duration": "PT120M",
-      "ageLimit": "18+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/stand-up-bekarlar-gecesi-2026526125197f0055ba2ea244de97525e415e34ac55.png"
-    },
     {
       "days": [
         "2026-12-13"
@@ -1745,7 +800,7 @@
       "time": "20:30",
       "venue": "Kadıköy Eğitim Sahnesi",
       "area": "Kadıköy",
-      "price": "1.096 ₺",
+      "price": "2.192 ₺",
       "url": "https://biletinial.com/tr-tr/tiyatro/ask-hikayen-dusmus/18795719",
       "availability": "available",
       "source": "https://biletinial.com/tr-tr/tiyatro/ask-hikayen-dusmus",
@@ -6442,6 +5497,36 @@
       "genreEn": "Science Fiction, Action, Adventure"
     },
     {
+      "title": "Oz Büyücüsü",
+      "days": [
+        "2026-12-20"
+      ],
+      "kind": "theatre",
+      "time": "12:00",
+      "venue": "Süreyya Operası",
+      "area": "Kadıköy",
+      "price": "627 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/oz-buyucusu-opera/18775411",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/oz-buyucusu-opera",
+      "description": "Oz Büyücüsü Opera Gösterisi\n\nDorothy, küçük köpeği Toto ile birlikte ani bir kasırganın ardından kendini büyülü Oz Diyarı'nda bulur. Evine dönebilmek için Zümrüt Şehir'e gidip büyük Oz Büyücüsü'nden yardım istemesi gerekmektedir. Yolculuğu sırasında bir “beyin” arayan Korkuluk, bir “kalp” arayan Teneke Adam ve “cesaret\" arayan Korkak Aslan ile tanışır. Birlikte çıktıkları bu unutulmaz macerada dostluğun, dayanışmanın ve kişinin aslında aradığı gücün kendi içinde saklı olduğunun farkına varırlar.\n\nPedagog onaylı bu özgün eser, çocuklara özgüvenin, dostluğun, iyiliğin ve birlikte hareket etmenin önemini eğlenceli bir hikâye eşliğinde anlatıyor. Rengârenk karakterleri ve büyülü dünyasıyla seyircileri hayal gücünün sınırlarını zorlayan bir yolculuğa davet ediyor.\n\nÇocuk dansçıların renk katacağı sahnede, en sevilen opera aryaları Türkçe sözlerle canlı olarak seslendiriliyor. Bu büyülü opera atmosferinde yerinizi alın, Dorothy ve arkadaşlarının Oz Diyarı'ndaki unutulmaz macerasına siz de eşlik edin.",
+      "cast": [
+        "Duru Merey",
+        "Irmak Süpürgeci",
+        "Tijda Callak",
+        "Atakan Piyango",
+        "Afra Vurkun",
+        "Sezin Düzci",
+        "Tuğsem Mutlu",
+        "Kayahan Özcan"
+      ],
+      "director": "Can Reha Gün",
+      "genre": "Çocuk Operası",
+      "duration": "PT60M",
+      "ageLimit": "5+",
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/oz-buyucusu-opera-2026981614324c904346b6f74f71a813a76f9849f104.jpeg"
+    },
+    {
       "days": [
         "2026-12-20"
       ],
@@ -7450,6 +6535,25 @@
       "duration": "PT150M",
       "ageLimit": "15+",
       "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/264829f20756435a801fdf5fa58238db.jpg"
+    },
+    {
+      "title": "Gömercin Kuşları Sahnede - Ayşe Balıbey ve Kaan Sekban",
+      "days": [
+        "2026-12-22"
+      ],
+      "kind": "theatre",
+      "time": "20:30",
+      "venue": "Alan Kadıköy",
+      "area": "Kadıköy",
+      "price": "1.355 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/gomercin-kuslari/19042385",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/gomercin-kuslari",
+      "description": "Gömercin Kuşları Sahnede - Ayşe Balıbey ve Kaan Sekban Talk Show\n\nAyşe Balıbey ve Kaan Sekban'ın sevilen programı Gömercin Kuşları sizlerle buluşuyor...\n\nTaklacı gömercinler koltuklarını ve küreklerini alıp bu kez sahnenin tam ortasına oturuyorlar, önlerine geleni gömüp geçiyorlar; üstelik bu sefer seyirciler arasındaki gömercinlerin de katkısıyla! Bu toplu gömü seansını sakın kaçırmayın.",
+      "genre": "Talk Show",
+      "duration": "PT120M",
+      "ageLimit": "12+",
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/gomercin-kuslari-2025912175645cd0aedbd2798496797405c936e4f81a0.jpg"
     },
     {
       "title": "Konken Partisi",
@@ -10184,6 +9288,24 @@
       "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/sahbaz-kadinlar-20261221021353c72d9e3baca4cbb867fc796506cd584.jpg"
     },
     {
+      "title": "Viva la Vita! Aşka, Hayata ve Müziğe!",
+      "days": [
+        "2027-01-05"
+      ],
+      "kind": "concert",
+      "time": "20:30",
+      "venue": "Paribu Art",
+      "hall": "Yan Sahne",
+      "area": "Hasanpaşa/Kadıköy",
+      "price": "1.000 ₺",
+      "url": "https://biletinial.com/tr-tr/muzik/viva-la-vita-aska-hayata-ve-muzige/19041530",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/muzik/viva-la-vita-aska-hayata-ve-muzige",
+      "description": "KLASİK MÜZİK SERİSİ: “VIVA LA VITA! AŞKA, HAYATA VE MÜZİĞE!”\n\nHakan Aysev (Tenor), Gürkan Güleç (Keman), Metin Kiper (Piyano)\n\nTürk opera sanatının uluslararası alandaki önemli temsilcilerinden tenor Hakan Aysev, 5 Ocak’ta Paribu Art’taki Klasik Müzik Serisi’nin ilk konserinde.\n\nAşkı, hayatı ve müziği kutlayarak yeni yıla merhaba diyen bu konserde Hakan Aysev; Napoliten şarkıların coşkusunu, Fransız chansonlarının zarafetini ve Türk müziğinin hafızalara kazınan şarkılarını bir araya getiriyor. Sanatçıya keman sanatçısı Gürkan Güleç ve piyanist Metin Kiper eşlik ediyor.\n\nAnkara Devlet Konservatuvarı’nda başladığı müzik eğitimini Viyana’da sürdüren, Belvedere Şan Yarışması’nda “En İyi Genç Şarkıcı” ödülünü kazanan Hakan Aysev, Viyana Devlet Operası’nın kadrolu sanatçıları arasına girdi. Luciano Pavarotti ile çalışma fırsatı bulan sanatçı, Salzburg Festivali başta olmak üzere Avrupa’nın seçkin opera sahnelerinde başrolleri üstlendi.\n\nYeni yılın ilk günlerinde aşkı, hayatı ve müziği birlikte kutlamak için 5 Ocak’ta Paribu Art’ta buluşalım.",
+      "genre": "Klasik Müzik",
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/viva-la-vita-aska-hayata-ve-muzige-2026121117113109cef4ea27394354b392a320a0d89ef8.jpg"
+    },
+    {
       "title": "Fındıkkıran Bale",
       "days": [
         "2027-01-06"
@@ -10769,40 +9891,6 @@
       "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/elma-labrador-cimen",
       "tiyatrolarRating": 7.7,
       "tiyatrolarVotes": 276
-    },
-    {
-      "title": "Geceyarısı Hayaleti",
-      "days": [
-        "2027-01-08"
-      ],
-      "kind": "theatre",
-      "time": "20:30",
-      "venue": "Tiyatro Akla Kara",
-      "hall": "Kadıköy Sahnesi",
-      "area": "Kadıköy",
-      "price": "1.096 ₺",
-      "url": "https://biletinial.com/tr-tr/tiyatro/geceyarisi-hayaleti/19035662",
-      "availability": "available",
-      "source": "https://biletinial.com/tr-tr/tiyatro/geceyarisi-hayaleti",
-      "description": "Geceyarısı Hayaleti Tiyatro Oyunu\n\nSaat geceyarısını vurduğunda, sıradan bir evin kapıları bilinmeyene açılıyor…\n\n“Geceyarısı Hayaleti” seyirciyi karanlık bir paranormal hikayenin içine sürükleyen gerilim dolu bir tiyatro deneyimi.\n\nTamy ve Fray yeni taşındıkları evde açıklanamayan olaylarla yüzleşirken, Marble ve Frii’nin yemeğe gelmesiyle, dört kişi korkunun sadece gölgelerde değil, kendi geçmişlerinde de saklı olduğunu keşfeder.\n\nBilime olan takıntısıyla her şeyi mantıkla açıklamaya çalışan Fray, artan doğaüstü olaylar karşısında cevapsız kalırken, Tamy evde duyduğu esrarengiz seslerin peşinden giderek inancını sorgular. Marble ve Frii ise geçmişlerinde yaşadıkları doğaüstü deneyimlerin, bu evdeki yansımalarıyla yüz yüze gelirler.\n\nSaatler ilerleyip geceyarısına yaklaşırken, sahnede gerçekleşen paranormal olaylar seyirciyi yoğun ve sarsıcı bir deneyimin içine çekecek.\n\nKorku, gizem ve gerilimi bir araya getiren bu oyun, her sahnede kalp atışlarını hızlandıran bir deneyim sunuyor. Gerçek ile doğaüstü arasındaki sınırın silindiği bu hikayede; Her an yeni bir yüzleşme.\n\nKaranlığın çağrısına kulak ver, yerini ayırtmadan önce cesaretini topla.",
-      "director": "Savaş Özdural",
-      "cast": [
-        "Savaş Özdural",
-        "Ilgın Angın",
-        "Goncagül Sunar",
-        "Özgür Özdural",
-        "Kerem Tataroğlu"
-      ],
-      "castPhotos": {
-        "Savaş Özdural": "https://b6s54eznn8xq.merlincdn.net/Uploads/People/c9893ca5-886d-4302-a673-9ebca39088b2.jpg",
-        "Ilgın Angın": "https://b6s54eznn8xq.merlincdn.net/Uploads/People/4c44ea60-9675-4bea-a765-7ce8fba95402.jpg",
-        "Goncagül Sunar": "https://b6s54eznn8xq.merlincdn.net/Uploads/People/613488d3-a048-40ca-ac27-4aba27c8c79d.jpg",
-        "Özgür Özdural": "https://b6s54eznn8xq.merlincdn.net/Uploads/People/5f7f0171-1aa5-411d-8209-9aa9f2e07d88.jpg"
-      },
-      "genre": "Gerilim",
-      "ageLimit": "13+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/geceyarisi-hayaleti-20261027225546c292a119b48485d8f6084ff47e622c3.jpg",
-      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/geceyarisi-hayaleti"
     },
     {
       "title": "Kefaret",
@@ -11747,6 +10835,24 @@
       "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/bahar-noktasi-sorusturmasi",
       "tiyatrolarRating": 8.2,
       "tiyatrolarVotes": 38
+    },
+    {
+      "title": "Buluşma Konseri",
+      "days": [
+        "2027-01-12"
+      ],
+      "kind": "concert",
+      "time": "20:30",
+      "venue": "Paribu Art",
+      "hall": "Yan Sahne",
+      "area": "Hasanpaşa/Kadıköy",
+      "price": "1.000 ₺",
+      "url": "https://biletinial.com/tr-tr/muzik/bulusma-konseri/19041531",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/muzik/bulusma-konseri",
+      "description": "KLASİK MÜZİK SERİSİ: “BULUŞMA”\n\nÖzgecan Günöz (Keman), Bülent Evcil (Flüt), Tutu Aydınoğlu (Piyano)\n\nKeman sanatçısı Özgecan Günöz, flüt sanatçısı Bülent Evcil ve piyanist Tutu Aydınoğlu, 12 Ocak’ta Paribu Art’taki Klasik Müzik Serisi’nde aynı sahnede.\n\n“Buluşma”, klasik müziğin farklı dönemlerine uzanan repertuvarıyla keman, flüt ve piyanoyu hem ayrı ayrı hem ikili hem de üçlü birliktelikler içinde dinleme fırsatı sunuyor. Programda her enstrümanın teknik ve ifade olanaklarını ortaya koyan virtüöz eserlerin yanında, oda müziğinin inceliklerini öne çıkaran duo ve trio düzenlemeleri yer alıyor.\n\nTürkiye’nin önde gelen keman sanatçılarından başkemancı Özgecan Günöz; dünyaca ünlü flüt virtüözü Sir James Galway’in kuşağının en iyi flütçülerinden biri olarak nitelendirdiği Bülent Evcil ve uluslararası konserleri, akademik çalışmaları ve özgün repertuvarıyla tanınan piyanist Prof. Dr. Tutu Aydınoğlu, bu konserde müzikal birikimlerini bir araya getiriyor.\n\nÜç enstrümanın kendine özgü tınılarını ve bir araya geldiklerinde kurdukları uyumu dinlemek için 12 Ocak’ta Paribu Art’ta buluşalım.",
+      "genre": "Klasik Müzik",
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/bulusma-konseri-202612111719439a0dc3ff3a8c451f8d36358d4d11a6b9.jpg"
     },
     {
       "title": "Oradan Bakınca Mutluyuz",
@@ -12779,6 +11885,25 @@
       "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/bully-bully-cocuk-oyunu-2023114113521.jpg"
     },
     {
+      "title": "Maşa ile Koca Ayı Sürpriz Gösteri",
+      "days": [
+        "2027-01-17"
+      ],
+      "kind": "theatre",
+      "time": "13:00",
+      "venue": "Kadıköy Eğitim Sahnesi",
+      "area": "Kadıköy",
+      "price": "864 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/masa-ile-koca-ayi-muzikali-etkinligi/19042710",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/masa-ile-koca-ayi-muzikali-etkinligi",
+      "description": "Maşa ile Koca Ayı Sürpriz Gösteri Tiyatro Oyunu\n\nHer yaştan izleyici bilete tabiidir.\n\nMaşa ve Koca Ayı'nın Büyülü Doğum Günü Macerasına Davetlisiniz!\n\nMaşa'nın özel günü için Koca Ayı'dan muhteşem bir sürpriz geliyor ve bu sihirli kutlamada siz de yerinizi alın!\n\nBu Etkinlikte Neler Mi Olacak?\n\nMaşa ve Koca Ayı’nın en sevilen şarkılarını canlı canlı söyleyip coşkuyla eğleneceğiz. Koca Ayı'dan nefes kesen bir dans performansı izleyeceğiz. Temizlikten diş sağlığına, eğlenceli şarkılar eşliğinde önemli dersler alacağız. Reçel yapmanın püf noktalarını Maşa ve Koca Ayı'dan öğrenme fırsatı yakalayacağız. \"Sonsuz Arkadaşlık\" melodisiyle dostluğun gücünü birlikte haykıracağız. Ve elbette, Maşa'nın doğum günü pastasını süsleyip ,mumlarını hep birlikte üfleyeceğiz!\n\nKatılım Yaş Sınırı Yoktur - Herkesi Bekleriz! Kontenjanımız Sınırlıdır, Yerlerinizi Hemen Ayırtın.\n\nEtkinlik için Rahat Kıyafetlerinizi ve Ayakkabılarınızı Seçmeyi Unutmayın. Bu Özel Günü Ölümsüzleştirmek İçin Fotoğraf Makinenizi Yanınıza Alın! Maşa ve Koca Ayı ile Birlikte Eğlence Dolu Bir Doğum Gününe Hazır Olun!\n\nLisans:\n\nLisans hakları dahilinde sahneye uyarlanmıştır. Tüm hakları saklıdır. Sinecast firması Maşa ile Koca Ayı biletli ve biletsiz tiyatro , müzikal , canlı gösteri , meet & greet , festival , etkinlik , fotoğraf çekimi , make up etkinlik ve gösterilerininTürkiye’de sahnelemeye ve gerçekleştirmeye yetkili tek firmadır. - Sinecast logosu olmayan Maşa ile Koca Ayı gösterilerine itibar etmeyiniz.",
+      "genre": "Çocuk Oyunu",
+      "duration": "PT45M",
+      "ageLimit": "3-6",
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/masa-ile-koca-ayi-surpriz-gosteri-2026128151659e567277e3144a5c8c4592d7319b0e48.jpg"
+    },
+    {
       "title": "Kar Kraliçesi",
       "days": [
         "2027-01-17"
@@ -13233,36 +12358,6 @@
       "genre": "Anlatı",
       "ageLimit": "8+",
       "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/sesler-salih-bademci-202596142029591985ab928422196f27959cbddfb8a.jpg"
-    },
-    {
-      "title": "\"Şifa Niyetine\"",
-      "days": [
-        "2027-01-19"
-      ],
-      "kind": "theatre",
-      "time": "18:00",
-      "venue": "Moda Sahnesi",
-      "area": "Kadıköy",
-      "price": "776 ₺",
-      "url": "https://biletinial.com/tr-tr/tiyatro/sifa-niyeti-moda-sahnesi/19039784",
-      "availability": "available",
-      "source": "https://biletinial.com/tr-tr/tiyatro/sifa-niyeti-moda-sahnesi",
-      "description": "Geleneksel tiyatro formlarımızdan Ortaoyunu'nun yapısı üzerine kurulan ve öyküsünü Molière’in Zoraki Hekim’inden ödünç alan bir oyun. Gökdelenlerin arasındaki gecekondusunda ailesiyle yaşayan işsiz Karagöz, karısı Selime ile atışır. Kocasına bir ders vermek isteyen Selime, zengin bir müteahhidin dili tutulmuş kızını iyileştirmek için şifacı arayan adamına, Karagöz’ün aslında olağanüstü yetenekli ama bunu gizleyen bir hekim olduğunu söyler. Ve olaylar gelişir… Mimus Oyuncuları",
-      "director": "Uluç Esen",
-      "cast": [
-        "Ali Büyükkartal",
-        "Elif Gizem Aykul",
-        "Cenk Dost Verdi",
-        "Deniz Elmas",
-        "Mehmet Tekatlı"
-      ],
-      "genre": "Komedi",
-      "duration": "PT70M",
-      "ageLimit": "16+",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/sifa-niyeti-moda-sahnesi-202612111432149c2cd42016094384b3b1680457721aba.jpg",
-      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/sifa-niyetine",
-      "tiyatrolarRating": 6.8,
-      "tiyatrolarVotes": 51
     },
     {
       "title": "Stand up Kadıköy Açık Mikrofon Gecesi",
@@ -14495,6 +13590,24 @@
       "tiyatrolarVotes": 156
     },
     {
+      "title": "Rachmaninov",
+      "days": [
+        "2027-01-26"
+      ],
+      "kind": "concert",
+      "time": "20:30",
+      "venue": "Paribu Art",
+      "hall": "Yan Sahne",
+      "area": "Hasanpaşa/Kadıköy",
+      "price": "1.000 ₺",
+      "url": "https://biletinial.com/tr-tr/muzik/rachmaninov/19041532",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/muzik/rachmaninov",
+      "description": "KLASİK MÜZİK SERİSİ: “RACHMANINOV”\n\nGökhan Aybulus (Piyano), Ahmet Kerim Bekcan (Anlatım)\n\nRachmaninov’un tutku, melankoli ve virtüoziteyle örülü piyano dünyası, 26 Ocak’ta Gökhan Aybulus’un yorumu ve Ahmet Kerim Bekcan’ın anlatımıyla Paribu Art’taki Klasik Müzik Serisi’nde.\n\nMoskova Çaykovski Devlet Konservatuvarı’nda aldığı eğitimle Rus piyano geleneğini yakından tanıyan, uluslararası konser kariyeri ve yorumculuğuyla bilinen Gökhan Aybulus, 2017’de Donizetti Klasik Müzik Ödülleri’nde Yılın Piyanisti seçildi. Sanatçı, müzikal yolculuğunda özel bir yere sahip olan Rachmaninov’un Etüt-Tablolar, Prelüdler ve Müzikal Anlar’ından seçkileri ve transkripsiyonlarını Paribu Art sahnesine taşıyor.\n\nKonser boyunca sanat tarihçisi Ahmet Kerim Bekcan, Gökhan Aybulus ile yapacağı sohbetle Rachmaninov’un yaşamına, eserlerinin ardındaki hikâyelere ve Rus piyano geleneğinin izlerine ışık tutuyor. Mimar Sinan Güzel Sanatlar Üniversitesi Sanat Tarihi Bölümü mezunu olan Bekcan, 2024’ten bu yana İstanbul Devlet Opera ve Balesi’nde görev yapıyor.\n\nRachmaninov’un müziğini, ardındaki hikâyelerle birlikte dinlemek için 26 Ocak’ta Paribu Art’ta buluşalım.",
+      "genre": "Klasik Müzik",
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/rachmaninov-20261211179108e865bf9834c4462861ca6a970510666.jpg"
+    },
+    {
       "title": "Stand up Kadıköy Açık Mikrofon Gecesi",
       "days": [
         "2027-01-26"
@@ -14699,6 +13812,26 @@
       "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/korkusuz-salyangoz"
     },
     {
+      "title": "Serhat Abi'nin Bilim Fabrikası",
+      "days": [
+        "2027-01-28"
+      ],
+      "kind": "theatre",
+      "time": "13:00",
+      "venue": "Kadıköy Eğitim Sahnesi",
+      "area": "Kadıköy",
+      "price": "756 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/serhat-abinin-bilim-atolyesi/19042713",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/serhat-abinin-bilim-atolyesi",
+      "description": "Serhat Abi'nin Bilim Fabrikası Tiyatro Oyunu\n\n\"Bilimle Eğlenceye Hazır mısınız?\"\n\nBilimi eğlenceyle buluşturuyoruz! Renkli ve heyecan verici deneyler eşliğinde, bilimin büyüleyici dünyasına adım atmaya hazır olun. Köpüren dev macunlar oluşturacak, havanın gücünü anlatan havalı bovlingle tanışacaksınız. Bu gösteri, çocuklar için olduğu kadar yetişkinler için de eğlenceli ve öğretici olacak. İster bilimle yeni tanışıyor olun, ister meraklı bir kaşif, bu şovda herkes için bir şey var. Eğlenceli gösteriler, interaktif deneyler ve şaşırtıcı sürprizler sizi bekliyor. Hazır olun, çünkü Serhat abinin bilim fabrikası ' nın bu kadar eğlenceli olabileceğini hiç düşünmemiştiniz!\n\nEtkinlik genelinde geçerli olan kurallara ek olarak, seanslara özgü ek düzenlemeler de yapılmıştır. Seans listesinde, katılacağınız seansın kurallarını bulabilirsiniz.",
+      "genre": "Çocuk Oyunu",
+      "duration": "PT50M",
+      "ageLimit": "3-15",
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/serhat-abinin-bilim-fabrikasi-202610610321977ca4c640d884863b453a5e9a93d2121.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/serhat-abinin-bilim-fabrikasi"
+    },
+    {
       "title": "Charlie'nin Çikolata Fabrikasında",
       "days": [
         "2027-01-28"
@@ -14767,6 +13900,26 @@
       "ageLimit": "4+",
       "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/kuzey-kutbu-kralligi-20259161415282ada6266bbd74aa287c9fdff56e27327.jpg",
       "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/kuzey-kutbu-kralligi"
+    },
+    {
+      "title": "Serhat Abi'nin Bilim Fabrikası",
+      "days": [
+        "2027-01-28"
+      ],
+      "kind": "theatre",
+      "time": "15:00",
+      "venue": "Kadıköy Eğitim Sahnesi",
+      "area": "Kadıköy",
+      "price": "756 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/serhat-abinin-bilim-atolyesi/19042714",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/serhat-abinin-bilim-atolyesi",
+      "description": "Serhat Abi'nin Bilim Fabrikası Tiyatro Oyunu\n\n\"Bilimle Eğlenceye Hazır mısınız?\"\n\nBilimi eğlenceyle buluşturuyoruz! Renkli ve heyecan verici deneyler eşliğinde, bilimin büyüleyici dünyasına adım atmaya hazır olun. Köpüren dev macunlar oluşturacak, havanın gücünü anlatan havalı bovlingle tanışacaksınız. Bu gösteri, çocuklar için olduğu kadar yetişkinler için de eğlenceli ve öğretici olacak. İster bilimle yeni tanışıyor olun, ister meraklı bir kaşif, bu şovda herkes için bir şey var. Eğlenceli gösteriler, interaktif deneyler ve şaşırtıcı sürprizler sizi bekliyor. Hazır olun, çünkü Serhat abinin bilim fabrikası ' nın bu kadar eğlenceli olabileceğini hiç düşünmemiştiniz!\n\nEtkinlik genelinde geçerli olan kurallara ek olarak, seanslara özgü ek düzenlemeler de yapılmıştır. Seans listesinde, katılacağınız seansın kurallarını bulabilirsiniz.",
+      "genre": "Çocuk Oyunu",
+      "duration": "PT50M",
+      "ageLimit": "3-15",
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/serhat-abinin-bilim-fabrikasi-202610610321977ca4c640d884863b453a5e9a93d2121.jpg",
+      "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/serhat-abinin-bilim-fabrikasi"
     },
     {
       "title": "Olağanüstü Bir Gece",
@@ -15879,6 +15032,24 @@
       "tiyatrolarUrl": "https://tiyatrolar.com.tr/tiyatro/sihirli-kutuphane"
     },
     {
+      "title": "Beethoven: 200",
+      "days": [
+        "2027-02-02"
+      ],
+      "kind": "concert",
+      "time": "20:30",
+      "venue": "Paribu Art",
+      "hall": "Yan Sahne",
+      "area": "Hasanpaşa/Kadıköy",
+      "price": "1.000 ₺",
+      "url": "https://biletinial.com/tr-tr/muzik/beethoven-ikiyuz/19041533",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/muzik/beethoven-ikiyuz",
+      "description": "KLASİK MÜZİK SERİSİ: “BEETHOVEN: 200”\n\nElvin Hoxha Ganiyev (Keman), Cem Esen (Piyano), Ahmet Kerim Bekcan (Anlatım)\n\nLudwig van Beethoven, ölümünün 200. yılında, 2 Şubat’ta Paribu Art’taki Klasik Müzik Serisi’nde özel bir konserle anılıyor.\n\nKeman sanatçısı Elvin Hoxha Ganiyev ve piyanist, besteci Cem Esen, Beethoven’ın farklı bestecilik dönemlerinden üç keman sonatını seslendiriyor: erken dönem yaratıcılığını yansıtan 2. Keman Sonatı, lirik anlatımıyla öne çıkan “İlkbahar” Sonatı ve güçlü dramatik yapısıyla keman repertuvarının başyapıtlarından “Kreutzer” Sonatı. Sanat tarihçisi Ahmet Kerim Bekcan ise anlatımıyla Beethoven’ın yaşamını ve eserlerinin ortaya çıktığı dönemin kültürel ve sanatsal atmosferini ele alıyor.\n\nHenüz 10 yaşında Moskova Virtüözleri ile Kremlin Sarayı’nda sahneye çıkan Elvin Hoxha Ganiyev, Carnegie Hall ve Berlin Filarmoni Salonu gibi dünyanın prestijli konser mekânlarında çaldı. Sanatçı, 2019 İKSV Aydın Gün Teşvik Ödülü’nün ve 2023 Karol Szymanowski Uluslararası Müzik Yarışması ikincilik ödülünün sahibi. Ulusal ve uluslararası piyano yarışmalarında kazandığı ödüllerle dikkat çeken Cem Esen ise solistliğinin yanı sıra besteci kimliğiyle de öne çıkıyor ve 2020’de JCI Kültürel Başarı Ödülü’ne layık görüldü. İki sanatçı daha önce ortak kayıt projelerinde de bir araya geldi.\n\nBeethoven’ın müzikal mirasını sanat, tarih ve müziğin buluştuğu bir konserde dinlemek için 2 Şubat’ta Paribu Art’ta buluşalım.",
+      "genre": "Klasik Müzik",
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/beethoven-200-20261211176439d8faa4d80674ecab40ff858beeabd4d.jpg"
+    },
+    {
       "title": "Kaç Baba Kaç",
       "days": [
         "2027-02-02"
@@ -16441,165 +15612,207 @@
       "duration": "PT120M",
       "ageLimit": "18+",
       "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/kadikoy-acik-mikrofon-stand-up-202691617056c1c32864b7dd43d1850f2b52414d48ae.jpeg"
+    },
+    {
+      "title": "Stand up Kadıköy Açık Mikrofon Gecesi",
+      "days": [
+        "2027-02-10"
+      ],
+      "kind": "stand-up",
+      "time": "20:30",
+      "venue": "Corner Kadıköy",
+      "area": "Kadıköy",
+      "price": "200 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/kadikoy-acik-mikrofon-stand-up/18991232",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/kadikoy-acik-mikrofon-stand-up",
+      "description": "Stand up Kadıköy Açık Mikrofon Gecesi\n\nKadıköy Açık Mikrofon etkinliğinde birbirinden eğlenceli komedyenlerle harika bir gece geçirmeye hazır olun. Dilersen sahneye çıkıp şaka yapabilir ya da seyirci koltuğunda kalarak komedyenlerin yeni şakalarını dinleyebilirsin. Her Salı ve Çarşamba Kadıköy Coner’da buluşalım!",
+      "genre": "Stand up",
+      "duration": "PT120M",
+      "ageLimit": "18+",
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/kadikoy-acik-mikrofon-stand-up-202691617056c1c32864b7dd43d1850f2b52414d48ae.jpeg"
+    },
+    {
+      "title": "Cristina Mariani Stand-up",
+      "days": [
+        "2027-02-10"
+      ],
+      "kind": "stand-up",
+      "time": "21:30",
+      "venue": "DasDas Ataşehir",
+      "area": "Ataşehir",
+      "price": "1.500 ₺",
+      "url": "https://biletinial.com/tr-tr/tiyatro/cristina-mariani-stand-up/18063339",
+      "availability": "available",
+      "source": "https://biletinial.com/tr-tr/tiyatro/cristina-mariani-stand-up",
+      "description": "Cristina Mariani Stand-up Gösterisi\n\n[TR] Dünyanın yükselen stand-up komedyenlerinden Cristina Mariani, 10 Şubat 2027’de İstanbul’da seyirciyle buluşuyor!\n\nKendine has karanlık mizahı, absürt hikâyeleri ve enerjik sahne performansıyla kısa sürede dikkat çeken Cristina Mariani; Austin, Texas’taki efsane kulüp The Comedy Mothership’te düzenli olarak sahne almakta ve uluslararası stand-up sahnesinin yükselen isimleri arasında gösterilmektedir.\n\n“Kill Tony” programındaki performansları ve milyonlarca izlenen stand-up videolarıyla geniş bir hayran kitlesine ulaşan komedyen, şimdi İstanbul’da ilk kez seyirciyle buluşmaya hazırlanıyor.\n\nİngilizce gerçekleşecek bu özel gösteride Cristina Mariani; kimsenin yüksek sesle söylemeye cesaret edemediği gözlemlerini filtresiz mizah anlayışıyla sahneye taşıyacak.\n\n[EN] One of the rising names in stand-up comedy, Cristina Mariani is coming to Istanbul on February 10, 2027!\n\nWith her unique dark humor, absurd storytelling, and energetic stage presence, Cristina Mariani has quickly gained attention as a regular performer at the legendary Comedy Mothership in Austin, Texas, and is considered one of the rising voices of the international stand-up scene.\n\nKnown for her appearances on “Kill Tony” and stand-up clips that have garnered millions of views online, Cristina Mariani is now preparing to meet the Istanbul audience for the first time.\n\nIn this special English-language performance, Cristina Mariani will bring her unfiltered sense of humor and the kind of observations most people would never dare to say out loud to the stage.",
+      "cast": [
+        "Cristina Mariani"
+      ],
+      "castPhotos": {
+        "Cristina Mariani": "https://b6s54eznn8xq.merlincdn.net/Uploads/People/4a9d30f558f74fde9eda3d44243eedd6.jpg"
+      },
+      "genre": "Stand up",
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/cristina-mariani-stand-up-2026524185959a670c640e20c4d8fb59ffd5af7d521a3.jpg"
     }
   ],
   "cinemas": [],
-  "omitted_records": 32,
-  "research_note": "Biletinial preferred venues swept by scripts/scrape.mjs on 2026-12-12. Regular cinema sessions are listed times; their price and seat availability are not verified. 2 records from other sources were carried over from the previous payload without re-checking. ",
+  "omitted_records": 25,
+  "research_note": "Biletinial preferred venues swept by scripts/scrape.mjs on 2026-12-13. Regular cinema sessions are listed times; their price and seat availability are not verified. 2 records from other sources were carried over from the previous payload without re-checking. ",
   "sources": [
     {
       "provider": "Biletinial",
       "kind": "venue",
       "venue": "Moda Sahnesi",
       "url": "https://biletinial.com/tr-tr/tiyatro/istanbul-anadolu?loc=15880",
-      "checkedAt": "2026-12-12"
+      "checkedAt": "2026-12-13"
     },
     {
       "provider": "Biletinial",
       "kind": "venue",
       "venue": "Bostancı Gösteri Merkezi",
       "url": "https://biletinial.com/tr-tr/tiyatro/istanbul-anadolu?loc=17011",
-      "checkedAt": "2026-12-12"
+      "checkedAt": "2026-12-13"
     },
     {
       "provider": "Biletinial",
       "kind": "venue",
       "venue": "Tiyatro Akla Kara",
       "url": "https://biletinial.com/tr-tr/tiyatro/istanbul-anadolu?loc=15863",
-      "checkedAt": "2026-12-12"
+      "checkedAt": "2026-12-13"
     },
     {
       "provider": "Biletinial",
       "kind": "venue",
       "venue": "Caddebostan Kültür Merkezi",
       "url": "https://biletinial.com/tr-tr/tiyatro/istanbul-anadolu?loc=15738",
-      "checkedAt": "2026-12-12"
+      "checkedAt": "2026-12-13"
     },
     {
       "provider": "Biletinial",
       "kind": "venue",
       "venue": "Özgürlük Parkı",
       "url": "https://biletinial.com/tr-tr/tiyatro/istanbul-anadolu?loc=15866",
-      "checkedAt": "2026-12-12"
+      "checkedAt": "2026-12-13"
     },
     {
       "provider": "Biletinial",
       "kind": "venue",
       "venue": "Kadıköy Eğitim Sahnesi",
       "url": "https://biletinial.com/tr-tr/tiyatro/istanbul-anadolu?loc=18051",
-      "checkedAt": "2026-12-12"
+      "checkedAt": "2026-12-13"
     },
     {
       "provider": "Biletinial",
       "kind": "venue",
       "venue": "Kozzy Kozyatağı Kültür Merkezi",
       "url": "https://biletinial.com/tr-tr/tiyatro/istanbul-anadolu?loc=15767",
-      "checkedAt": "2026-12-12"
+      "checkedAt": "2026-12-13"
     },
     {
       "provider": "Biletinial",
       "kind": "venue",
       "venue": "Kadıköy Barış Manço Kültür Merkezi",
       "url": "https://biletinial.com/tr-tr/tiyatro/istanbul-anadolu?loc=15834",
-      "checkedAt": "2026-12-12"
+      "checkedAt": "2026-12-13"
     },
     {
       "provider": "Biletinial",
       "kind": "venue",
       "venue": "Alan Kadıköy",
       "url": "https://biletinial.com/tr-tr/tiyatro/istanbul-anadolu?loc=16823",
-      "checkedAt": "2026-12-12"
+      "checkedAt": "2026-12-13"
     },
     {
       "provider": "Biletinial",
       "kind": "venue",
       "venue": "Corner Kadıköy",
       "url": "https://biletinial.com/tr-tr/tiyatro/istanbul-anadolu?loc=35155",
-      "checkedAt": "2026-12-12"
+      "checkedAt": "2026-12-13"
     },
     {
       "provider": "Biletinial",
       "kind": "venue",
       "venue": "Süreyya Operası",
       "url": "https://biletinial.com/tr-tr/tiyatro/istanbul-anadolu?loc=11406",
-      "checkedAt": "2026-12-12"
+      "checkedAt": "2026-12-13"
     },
     {
       "provider": "Biletinial",
       "kind": "venue",
       "venue": "Altı Üstü Kabare",
       "url": "https://biletinial.com/tr-tr/tiyatro/istanbul-anadolu?loc=11390",
-      "checkedAt": "2026-12-12"
+      "checkedAt": "2026-12-13"
     },
     {
       "provider": "Biletinial",
       "kind": "venue",
       "venue": "Kadıköy Entropi Sahne",
       "url": "https://biletinial.com/tr-tr/tiyatro/istanbul-anadolu?loc=21568",
-      "checkedAt": "2026-12-12"
+      "checkedAt": "2026-12-13"
     },
     {
       "provider": "Biletinial",
       "kind": "venue",
       "venue": "Ka Sahne Kadıköy",
       "url": "https://biletinial.com/tr-tr/tiyatro/istanbul-anadolu?loc=29286",
-      "checkedAt": "2026-12-12"
+      "checkedAt": "2026-12-13"
     },
     {
       "provider": "Biletinial",
       "kind": "venue",
       "venue": "Babil Sahne",
       "url": "https://biletinial.com/tr-tr/tiyatro/istanbul-anadolu?loc=26614",
-      "checkedAt": "2026-12-12"
+      "checkedAt": "2026-12-13"
     },
     {
       "provider": "Biletinial",
       "kind": "venue",
       "venue": "Fil Sahne",
       "url": "https://biletinial.com/tr-tr/tiyatro/istanbul-anadolu?loc=40721",
-      "checkedAt": "2026-12-12"
+      "checkedAt": "2026-12-13"
     },
     {
       "provider": "Biletinial",
       "kind": "venue",
       "venue": "DasDas Ataşehir",
       "url": "https://biletinial.com/tr-tr/tiyatro/istanbul-anadolu?loc=27434",
-      "checkedAt": "2026-12-12"
+      "checkedAt": "2026-12-13"
     },
     {
       "provider": "Biletinial",
       "kind": "venue",
       "venue": "Zorlu PSM",
       "url": "https://biletinial.com/tr-tr/tiyatro/istanbul-avrupa?loc=5736",
-      "checkedAt": "2026-12-12"
+      "checkedAt": "2026-12-13"
     },
     {
       "provider": "Biletinial",
       "kind": "venue",
       "venue": "Kadıköy Sineması",
       "url": "https://biletinial.com/tr-tr/mekan/kadikoy-sinemasi",
-      "checkedAt": "2026-12-12"
+      "checkedAt": "2026-12-13"
     },
     {
       "provider": "Biletinial",
       "kind": "venue",
       "venue": "Caddebostan CKM Sineması",
       "url": "https://biletinial.com/tr-tr/mekan/caddebostan-ckm-sinemasi",
-      "checkedAt": "2026-12-12"
+      "checkedAt": "2026-12-13"
     },
     {
       "provider": "Biletinial",
       "kind": "venue",
       "venue": "İstanbul Yelken Kulübü Açık Hava Sineması",
       "url": "https://biletinial.com/tr-tr/mekan/istanbul-yelken-kulubu-acik-hava-sinemasi",
-      "checkedAt": "2026-12-12"
+      "checkedAt": "2026-12-13"
     },
     {
       "provider": "Biletinial",
       "kind": "venue",
       "venue": "Paribu Art",
       "url": "https://biletinial.com/tr-tr/mekan/paribu-art",
-      "checkedAt": "2026-12-12"
+      "checkedAt": "2026-12-13"
     },
     {
       "provider": "Biletix",
